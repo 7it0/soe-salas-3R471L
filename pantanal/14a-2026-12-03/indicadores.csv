@@ -1,0 +1,26 @@
+﻿instituicao;local;indicador;valor;unidade;data_referencia;periodo;tipo;pagina_fonte;fonte_url;observacoes
+CEMADEN;Ladário;Cota observada;103;cm;2026-10-31;Observação diária;observado;5;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=5;Cota e não percentil
+CEMADEN;Ladário;Cota observada;95;cm;2026-11-30;Observação diária;observado;5;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=5;Cota e não percentil
+CEMADEN;Ladário;Cota observada;103;cm;2026-12-02;Observação diária;observado;5;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=5;69% da média histórica do dia
+CEMADEN;Ladário;Média mensal de cota;54;% da MLT;2026-11;Média de novembro;observado;5;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=5;MLT 1991-2020
+CEMADEN;Porto Murtinho;Cota observada;258;cm;2026-10-31;Observação diária;observado;5;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=5;Cota e não percentil
+CEMADEN;Porto Murtinho;Cota observada;566;cm;2026-11-30;Observação diária;observado;5;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=5;Cota e não percentil
+CEMADEN;Porto Murtinho;Cota observada;573;cm;2026-12-02;Observação diária;observado;5;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=5;180% da média histórica do dia
+CEMADEN;Porto Murtinho;Média mensal de cota;89;% da MLT;2026-11;Média de novembro;observado;5;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=5;MLT 1991-2020
+CEMADEN;Ladário;TSI-12;-1,50;adimensional;2026-11;Janela de 12 meses;indice_diagnostico;7;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=7;Seca hidrológica severa
+CEMADEN;Porto Murtinho;TSI-12;-1,42;adimensional;2026-11;Janela de 12 meses;indice_diagnostico;7;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=7;Seca hidrológica severa
+CEMADEN;Ladário;TSI-6;-1,26;adimensional;2026-11;Janela de 6 meses;indice_diagnostico;7;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=7;Seca hidrológica severa
+CEMADEN;Porto Murtinho;TSI-6;-1,02;adimensional;2026-11;Janela de 6 meses;indice_diagnostico;7;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=7;Seca hidrológica moderada
+CEMADEN;Bacia do Rio Paraguai;Precipitação acumulada desde dez/2024;93;% da MLT;2026-12-02;Acumulado;observado;4;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=4;
+CEMADEN;Bacia do Alto Paraguai;Chuva prevista (GEFS, média);92;mm;2026-12-03;14 dias;previsao;9;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=9;Média de área
+CEMADEN;Sub-bacia de Ladário;Chuva prevista (GEFS, média);69;mm;2026-12-03;14 dias;previsao;10;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=10;Média de área
+CEMADEN;Ladário;Cota prevista (GloFAS);140;cm;2026-12-31;Horizonte até 31/12;previsao;12;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=12;Valor aproximado
+CEMADEN;Porto Murtinho;Cota prevista (GloFAS);715;cm;2026-12-31;Horizonte até 31/12;previsao;12;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=12;Valor aproximado
+CEMADEN;Pacífico Equatorial;Anomalia de TSM;2,4;°C;2026-11-29;NOAA Coral Reef Watch;observado;13;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/cemaden.pdf#page=13;El Niño
+ONS;Bacia do Rio Paraguai;Energia armazenada (EAR);68;%;2026-12-01;Dados até 01/12;observado;6;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/ons.pdf#page=6;
+ONS;UHE Manso;Volume útil observado;69,7;% VU;2026-12-01;Dados até 01/12;observado;11;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/ons.pdf#page=11;Página 19 marca 69,8% no início da simulação
+ONS;UHE Manso;Defluência;101;m³/s;2026-12-01;Último registro;observado;11;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/ons.pdf#page=11;
+ONS;UHE Manso;Afluência natural média simulada;99;m³/s;2026-12-02/2027-01-01;Horizonte da simulação;cenario;18;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/ons.pdf#page=18;SMAP/ONS com ECMWF
+ONS;UHE Manso;Defluência média simulada;92,7;m³/s;2026-12-02/2027-01-01;Horizonte da simulação;cenario;18;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/ons.pdf#page=18;
+ONS;UHE Manso;Volume útil ao fim da simulação;70,8;% VU;2027-01-01;Cenário inferior;cenario;19;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/ons.pdf#page=19;
+ONS;UHE Manso;Defluência mínima;80;m³/s;permanente;FSARH 5645/2024;restricao;18;https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/fontes/ons.pdf#page=18;
