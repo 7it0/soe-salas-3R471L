@@ -1,10 +1,10 @@
 {
-  "publication_version": "0.1",
+  "publication_version": "0.2",
   "status": "andamento",
   "meeting": "2026-12-03 / 14ª Pantanal",
-  "generated_at_utc": "2026-12-03T18:10:24.189586+00:00",
+  "generated_at_utc": "2026-12-03T18:23:51.337684+00:00",
   "figure_count": 18,
-  "indicator_rows": 25,
+  "indicator_rows": 50,
   "sources": {
     "inmet": {
       "institution": "INMET/INPE",
