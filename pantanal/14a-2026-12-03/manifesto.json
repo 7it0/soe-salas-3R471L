@@ -1,13 +1,13 @@
 {
-  "publication_version": "0.3",
-  "version": "0.3",
+  "publication_version": "0.4",
+  "version": "0.4",
   "date": "2026-12-03",
   "status": "Versão preliminar · reunião em andamento",
-  "catalog_description": "INMET/INPE, CEMADEN e ONS: cheia localizada em Porto Murtinho (573 cm), seca hidrológica persistente em Ladário e Manso em 69,7%. 18 figuras originais, 9 cruzamentos e 50 registros no Anexo I. Apresentação do SGB não recebida.",
+  "catalog_description": "INMET/INPE, CEMADEN e ONS: cheia localizada em Porto Murtinho (573 cm), seca hidrológica persistente em Ladário e Manso em 69,7%. 18 figuras originais, 9 cruzamentos e 63 registros no Anexo I. Inclui SGB (16 estações).",
   "meeting": "2026-12-03 / 14ª Pantanal",
-  "generated_at_utc": "2026-12-03T18:36:02.880333+00:00",
-  "figure_count": 18,
-  "indicator_rows": 50,
+  "generated_at_utc": "2026-12-03T18:51:32.468705+00:00",
+  "figure_count": 24,
+  "indicator_rows": 63,
   "sources": {
     "inmet": {
       "institution": "INMET/INPE",
@@ -22,6 +22,13 @@
       "sha256": "abd78b065d0e0991296af0741fe41f5ccc7ffa8dfa008ef096d15ca003040ab1",
       "pages": 17,
       "bytes": 4723762
+    },
+    "sgb": {
+      "institution": "SGB",
+      "filename": "20261203_SGB_CPRM_PARAGUAI.pdf",
+      "sha256": "80458ed7cd19279f448456633eac53f0676b995638c4ea6f24d48d298c889949",
+      "pages": 14,
+      "bytes": 2083045
     },
     "ons": {
       "institution": "ONS",

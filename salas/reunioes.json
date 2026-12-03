@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:36:33.083526+00:00",
+  "updated_at": "2026-12-03T18:51:32.869939+00:00",
   "scope": "Reuniões publicadas neste repositório",
   "meetings": 15,
   "basins": 8,
@@ -29,8 +29,8 @@
       "title": "14ª Reunião de Avaliação das Condições Hidrometeorológicas da Bacia do Alto Paraguai (Pantanal)",
       "page": "pantanal/14a-2026-12-03/index.html",
       "state": "Versão preliminar · reunião em andamento",
-      "edition": "Versão 0.3",
-      "description": "INMET/INPE, CEMADEN e ONS: cheia localizada em Porto Murtinho (573 cm), seca hidrológica persistente em Ladário e Manso em 69,7%. 18 figuras originais, 9 cruzamentos e 50 registros no Anexo I. Apresentação do SGB não recebida.",
+      "edition": "Versão 0.4",
+      "description": "INMET/INPE, CEMADEN e ONS: cheia localizada em Porto Murtinho (573 cm), seca hidrológica persistente em Ladário e Manso em 69,7%. 18 figuras originais, 9 cruzamentos e 63 registros no Anexo I. Inclui SGB (16 estações).",
       "read_page": "pantanal/14a-2026-12-03/index.html",
       "pdf": null,
       "csv": "pantanal/14a-2026-12-03/indicadores.csv",
