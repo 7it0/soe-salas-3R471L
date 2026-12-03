@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-03T18:11:32.567615+00:00",
   "scope": "Reuniões publicadas neste repositório",
-  "meetings": 15,
+  "meetings": 14,
   "basins": 8,
   "hosted_pdfs": 12,
   "records": [
@@ -180,22 +180,6 @@
       "csv": "regiao-sul/10a-2026-11-24/indicadores.csv",
       "annex": "regiao-sul/10a-2026-11-24/index.html#anexo-i",
       "date_br": "24/11/2026"
-    },
-    {
-      "group": "São Francisco",
-      "slug": "sao-francisco",
-      "date": "2026-12-01",
-      "number": "12ª",
-      "title": "12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico do Rio São Francisco",
-      "page": "sao-francisco/12a-2026-12-01/index.html",
-      "state": "Síntese documental · reunião em andamento",
-      "edition": "Versão 0.1",
-      "description": "Três verticais documentais INMET, CEMADEN e ONS, gráficos de indicadores reconstituídos e Anexo I. Registro oral e originais gráficos pendentes.",
-      "read_page": "sao-francisco/12a-2026-12-01/index.html",
-      "pdf": null,
-      "csv": "sao-francisco/12a-2026-12-01/indicadores.csv",
-      "annex": "sao-francisco/12a-2026-12-01/index.html#anexo-i",
-      "date_br": "01/12/2026"
     },
     {
       "group": "São Francisco",
