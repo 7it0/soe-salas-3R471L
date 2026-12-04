@@ -52,3 +52,9 @@ ONS;UHE Balbina (Uatumã);Vazão natural média de dezembro — cenário inferio
 ONS;UHE Balbina;Volume útil;30;% VU;2026-12-02;Dados consolidados;observado;18;https://7it0.github.io/soe-salas-prototipo/regiao-norte/1a-sala-crise-2026-12-04/fontes/ons.pdf#page=18;~55% na 4ª reunião
 ONS;UHE Balbina;Defluência;1183;m³/s;2026-12-02;Último registro;observado;18;https://7it0.github.io/soe-salas-prototipo/regiao-norte/1a-sala-crise-2026-12-04/fontes/ons.pdf#page=18;
 ONS;UHE Balbina;Afluência;116;m³/s;2026-12-02;Último registro;observado;18;https://7it0.github.io/soe-salas-prototipo/regiao-norte/1a-sala-crise-2026-12-04/fontes/ons.pdf#page=18;
+Norte Energia;Rio Bacajá;Vazão mínima de outubro;3,6;m³/s;2026-10;Mínima mensal;observado;6;;Mínima histórica do mês: 5,5 m³/s (−35%)
+Norte Energia;Rio Bacajá;Temperatura da água;31,7–33,1;°C;2026-10-29;Pontos amostrados;observado;6;;
+Norte Energia;Rio Bacajá;Extensão monitorada com floração;40;km da foz;2026-12;Monitoramento oficial;observado;2;;Relatos indígenas a mais de 200 km da foz
+Norte Energia;Rio Bacajá;Densidade de cianobactérias;< 20.000;células/mL;2026-10/2026-12;Campanhas semanais;observado;8;;Cianotoxinas abaixo do VMP, segundo a empresa
+Norte Energia;Rio Bacajá;Duração da floração;7 a 12;dias;2026-10/2026-12;Dissipação;observado;8;;Sem sinal da pluma 5 km a jusante da foz no Xingu
+Norte Energia;Bacia do Bacajá;Área de drenagem;61.000;km²;—;Característica;cadastro;5;;"82% formação florestal; 15% pastagem"

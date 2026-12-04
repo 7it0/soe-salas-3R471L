@@ -1,13 +1,13 @@
 {
-  "publication_version": "0.1",
-  "version": "0.1",
+  "publication_version": "0.2",
+  "version": "0.2",
   "date": "2026-12-04",
   "status": "Versão preliminar · reunião em andamento",
-  "catalog_description": "Primeira reunião como Sala de Crise. INPE/INMET, CEMADEN, SGB, CENSIPAM e ONS: Boa Vista em 14 cm (7% MLT), rio Branco em seca excepcional, Manaus em anomalia extrema, Balbina em 30% e EAR Norte em 50%. 47 figuras originais, 12 cruzamentos e 53 registros no Anexo I.",
+  "catalog_description": "Primeira reunião como Sala de Crise. INPE/INMET, CEMADEN, SGB, CENSIPAM, ONS e Norte Energia: Boa Vista em 14 cm (7% MLT), rio Branco em seca excepcional, Manaus em anomalia extrema, Balbina em 30%, EAR Norte em 50% e floração de cianobactérias no rio Bacajá. 47 figuras originais, 13 cruzamentos e 59 registros no Anexo I.",
   "meeting": "2026-12-04 / 1ª Sala de Crise Região Norte",
-  "generated_at_utc": "2026-12-04T18:15:03.364639+00:00",
+  "generated_at_utc": "2026-12-04T18:17:32.108128+00:00",
   "figure_count": 47,
-  "indicator_rows": 53,
+  "indicator_rows": 59,
   "sources": {
     "inmet": {
       "institution": "INPE/INMET",
@@ -43,9 +43,18 @@
       "sha256": "cdd335cd4f7ce9aa1748c05816c04d3dba0c0edd968cc74855fa84f6180df892",
       "pages": 19,
       "bytes": 2435820
+    },
+    "norte": {
+      "institution": "Norte Energia (UHE Belo Monte)",
+      "filename": "20261204_Cianobacterias_no_Bacaja.pdf",
+      "sha256": null,
+      "pages": 9,
+      "hosted": false,
+      "note": "Aviso de informação restrita na apresentação; não hospedada nem reproduzida."
     }
   },
-  "missing_sources": [
-    "6ª apresentação (instituição a confirmar)"
+  "missing_sources": [],
+  "not_hosted_sources": [
+    "norte"
   ]
 }
