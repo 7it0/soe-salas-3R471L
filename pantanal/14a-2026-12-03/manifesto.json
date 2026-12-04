@@ -1,11 +1,11 @@
 {
-  "publication_version": "0.4",
-  "version": "0.4",
+  "publication_version": "1.0",
+  "version": "1.0",
   "date": "2026-12-03",
-  "status": "Versão preliminar · reunião em andamento",
+  "status": "NT final da reunião",
   "catalog_description": "INMET/INPE, CEMADEN e ONS: cheia localizada em Porto Murtinho (573 cm), seca hidrológica persistente em Ladário e Manso em 69,7%. 18 figuras originais, 9 cruzamentos e 63 registros no Anexo I. Inclui SGB (16 estações).",
   "meeting": "2026-12-03 / 14ª Pantanal",
-  "generated_at_utc": "2026-12-03T18:51:32.468705+00:00",
+  "generated_at_utc": "2026-12-04T14:12:03.937994+00:00",
   "figure_count": 24,
   "indicator_rows": 63,
   "sources": {
