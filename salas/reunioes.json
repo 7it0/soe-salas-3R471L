@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T14:13:01.920670+00:00",
+  "updated_at": "2026-12-04T18:15:21.455410+00:00",
   "scope": "Reuniões publicadas neste repositório",
-  "meetings": 15,
+  "meetings": 16,
   "basins": 8,
   "hosted_pdfs": 13,
   "records": [
@@ -164,6 +164,22 @@
       "csv": null,
       "annex": null,
       "date_br": "25/09/2026"
+    },
+    {
+      "group": "Região Norte",
+      "slug": "regiao-norte",
+      "date": "2026-12-04",
+      "number": "1ª",
+      "title": "1ª Reunião da Sala de Crise da Região Norte",
+      "page": "regiao-norte/1a-sala-crise-2026-12-04/index.html",
+      "state": "Versão preliminar · reunião em andamento",
+      "edition": "Versão 0.1",
+      "description": "Primeira reunião como Sala de Crise. INPE/INMET, CEMADEN, SGB, CENSIPAM e ONS: Boa Vista em 14 cm (7% MLT), rio Branco em seca excepcional, Manaus em anomalia extrema, Balbina em 30% e EAR Norte em 50%. 47 figuras originais, 12 cruzamentos e 53 registros no Anexo I.",
+      "read_page": "regiao-norte/1a-sala-crise-2026-12-04/index.html",
+      "pdf": null,
+      "csv": "regiao-norte/1a-sala-crise-2026-12-04/indicadores.csv",
+      "annex": "regiao-norte/1a-sala-crise-2026-12-04/index.html#anexo-i",
+      "date_br": "04/12/2026"
     },
     {
       "group": "Região Sul",
