@@ -3,7 +3,7 @@
   "date": "2026-10-27",
   "version": "0.2",
   "status": "Prévia documental; INMET não recebido; encerramento não informado",
-  "generated_at": "2026-10-27T18:25:26.264750+00:00",
+  "generated_at": "2026-12-08T17:49:56.508360+00:00",
   "sources": {
     "cemaden": {
       "sha256": "e0d660058def8d84b03c168399bf2b0250671a10c5a6fd49b78f7f941b4acaf4",
@@ -20,8 +20,8 @@
   "annex_pages": 3,
   "figure_count": 28,
   "indicator_rows": 72,
-  "pdf_sha256": "125d88fcda06da7ee61fa976ac99544b6f6115ecff294ecb076dfe633bab0bbb",
-  "annex_sha256": "628f1af3be8d515aa7300baec04d7f47d4cd3418e1cd54011d027606fa8dfc00",
+  "pdf_sha256": "57bcf474539c289cfd539da634b7b9e105de80fac29da62b5a6de9e9bda54c12",
+  "annex_sha256": "d6966e8b217d211f458cb114f80cbd5b27ec551f440b1d37467f7e372dc8e6c6",
   "csv_sha256": "24007df219c1af24505ca04e81f760ebcd2dc9814cc6d6345eaba550575099e9",
   "toc": [
     [
