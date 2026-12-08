@@ -5,14 +5,14 @@ from pathlib import Path
 from datetime import datetime, timezone
 import pymupdf as fitz
 
-REPO = Path('/home/claude/soe-salas-3R471L')
+REPO = Path('/home/claude/soe-salas-prototipo')
 W = REPO / 'pantanal/14a-2026-12-03'
 REF = (REPO / 'pantanal/13a-2026-10-21/index.html').read_text(encoding='utf-8')
 STYLES = ''.join(re.findall(r'<style[^>]*>.*?</style>', REF, re.S))
 SCRIPT = re.findall(r'<script>(.*?)</script>', REF, re.S)[0]
 VERSION = sys.argv[1] if len(sys.argv) > 1 else '0.1'
 STATUS = sys.argv[2] if len(sys.argv) > 2 else 'andamento'
-BASEURL = 'https://7it0.github.io/soe-salas-3R471L/pantanal/14a-2026-12-03/'
+BASEURL = 'https://7it0.github.io/soe-salas-prototipo/pantanal/14a-2026-12-03/'
 e = html.escape
 
 SOURCES = {

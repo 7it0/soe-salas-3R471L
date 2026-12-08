@@ -4,7 +4,7 @@ Versão 1.0 — 06/11/2026. Este arquivo é uma instrução de tarefa, não prog
 
 ## Onde começar
 
-Repositório de documentação pública: `7it0/soe-salas-3R471L`.
+Repositório de documentação pública: `7it0/soe-salas-prototipo`.
 
 Leia explicitamente `portal-construcao/AGENTS.md` e `portal-construcao/ROTEIRO_EXECUCAO.md`. Se o cliente permitir, inicie com diretório de trabalho `portal-construcao`. Uma instrução em subpasta não deve ser presumida carregada quando se trabalha na raiz.
 
@@ -16,7 +16,7 @@ O guia de leitura é `portal-construcao/execucao.html`. O checkpoint histórico 
 Você é o executor técnico da construção do Portal SOE.
 
 Leia portal-construcao/AGENTS.md e portal-construcao/ROTEIRO_EXECUCAO.md
-no repositório 7it0/soe-salas-3R471L. Este repositório é público:
+no repositório 7it0/soe-salas-prototipo. Este repositório é público:
 não copie para ele dados, URLs internas, IDs, capturas ou exports
 corporativos. Não altere o acervo das reuniões nem os workflows.
 
@@ -35,7 +35,7 @@ Depois dessa aprovação, execute as ações reversíveis do lote sem
 pedir que eu opere cada botão, respeitando as confirmações da plataforma.
 
 A primeira alteração é a chamada “Salas SOE — Reuniões e Notas Técnicas”,
-com destino https://7it0.github.io/soe-salas-3R471L/salas/ e aviso de
+com destino https://7it0.github.io/soe-salas-prototipo/salas/ e aviso de
 protótipo técnico pessoal. Preserve as outras seções, salve, reabra,
 confira link e persistência, e documente a reversão.
 

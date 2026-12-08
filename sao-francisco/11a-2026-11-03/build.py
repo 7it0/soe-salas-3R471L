@@ -15,7 +15,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import BaseDocTemplate, SimpleDocTemplate, PageTemplate, Frame, Paragraph, Spacer, Table, TableStyle, PageBreak, NextPageTemplate, Image
 from reportlab.platypus.tableofcontents import TableOfContents
 ROOT=Path(__file__).resolve().parent
-SITE='https://7it0.github.io/soe-salas-3R471L/sao-francisco/11a-2026-11-03/'
+SITE='https://7it0.github.io/soe-salas-prototipo/sao-francisco/11a-2026-11-03/'
 TITLE='11ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico do Rio São Francisco'
 PDF='NT_Sao_Francisco_11a_03-11-2026_CONSOLIDADA.pdf'
 ANNEX='Anexo_I_Sao_Francisco_03-11-2026.pdf'

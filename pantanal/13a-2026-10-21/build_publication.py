@@ -26,7 +26,7 @@ BASE = 'https://www.gov.br/ana/pt-br/assuntos/monitoramento-e-eventos-criticos/e
 LISTING = BASE + 'apresentacoes-das-reunioes'
 DATA = json.loads((ROOT / 'publicacao.json').read_text(encoding='utf-8'))
 SESSION = requests.Session()
-SESSION.headers.update({'User-Agent': 'SOE-publication-source-check/2.0 (+https://7it0.github.io/soe-salas-3R471L/)'})
+SESSION.headers.update({'User-Agent': 'SOE-publication-source-check/2.0 (+https://7it0.github.io/soe-salas-prototipo/)'})
 SESSION.mount('https://', HTTPAdapter(max_retries=Retry(total=2, backoff_factor=1, status_forcelist=[429, 500, 502, 503, 504])))
 
 CSS = '''

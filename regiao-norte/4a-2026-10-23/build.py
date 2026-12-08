@@ -20,7 +20,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import BaseDocTemplate,PageTemplate,Frame,Paragraph,Spacer,Table,TableStyle,PageBreak,NextPageTemplate,Image,KeepTogether
 from reportlab.platypus.tableofcontents import TableOfContents
 ROOT=Path(__file__).resolve().parent
-SITE='https://7it0.github.io/soe-salas-3R471L/regiao-norte/4a-2026-10-23/'
+SITE='https://7it0.github.io/soe-salas-prototipo/regiao-norte/4a-2026-10-23/'
 PDF='NT_Regiao_Norte_4a_23-10-2026.pdf'
 NAME='José Aguiar de Lima Jr.'
 ROLE='Especialista em Geoprocessamento'

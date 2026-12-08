@@ -15,7 +15,7 @@ Este pacote é um roteiro operacional, não um aplicativo já implantado. A leit
 ## 2. Como iniciar no Codex
 
 1. Usar o cliente e o workspace de IA admitidos pela instituição. Para edição visual, verificar disponibilidade real de navegador autorizado; para operações estruturadas, verificar integração/API e suas ações efetivas. Não instalar novas ferramentas sem aprovação.
-2. Disponibilizar o repositório `7it0/soe-salas-3R471L` ao Codex. Não transferir documentos institucionais para esse repositório público.
+2. Disponibilizar o repositório `7it0/soe-salas-prototipo` ao Codex. Não transferir documentos institucionais para esse repositório público.
 3. Trabalhar na pasta `portal-construcao`, ou mandar ler explicitamente seu `AGENTS.md`. A descoberta automática de instruções depende do diretório de trabalho; um arquivo de subpasta não é necessariamente carregado a partir da raiz. [R1]
 4. Ler `INICIAR_CODEX.md` e executar E00. O agente deve identificar o que consegue ler e escrever antes de pedir autenticação ou prometer execução.
 5. Quando necessário, fazer login na interface oficial, conferir a conta e autorizar o escopo. O agente não recebe senhas, códigos ou sessões por mensagem.
@@ -102,7 +102,7 @@ Título: Salas SOE — Reuniões e Notas Técnicas.
 
 Descrição: Consulte as reuniões por bacia e sistema hídrico, com notas técnicas em HTML, PDFs e indicadores disponíveis. Protótipo técnico em ambiente pessoal — não constitui publicação institucional da ANA.
 
-Destino público: https://7it0.github.io/soe-salas-3R471L/salas/
+Destino público: https://7it0.github.io/soe-salas-prototipo/salas/
 
 Salva, reabre, testa o destino, confere leitura em computador e tablet, e verifica que as seções anteriores continuam intactas. Miniatura técnica pode vir depois; não usar conteúdo ou gráfico inventado.
 
