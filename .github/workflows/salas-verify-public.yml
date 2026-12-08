@@ -24,7 +24,7 @@ jobs:
           python - <<'PY'
           import hashlib,json,re,time,urllib.request
           from pathlib import Path
-          BASE='https://7it0.github.io/soe-salas-prototipo/'
+          BASE='https://7it0.github.io/soe-salas-3R471L/'
           MEETING='gaops/116a-2026-11-10/'
           out=Path('/tmp/salas-public-check');out.mkdir(exist_ok=True)
           def get(path):

@@ -7,7 +7,7 @@ import hashlib
 import fitz
 
 ROOT=Path(__file__).resolve().parent
-SITE='https://7it0.github.io/soe-salas-prototipo/paranapanema/10a-2026-10-22/'
+SITE='https://7it0.github.io/soe-salas-3R471L/paranapanema/10a-2026-10-22/'
 spec=importlib.util.spec_from_file_location('paranapanema_build',ROOT/'build.py')
 assert spec and spec.loader
 module=importlib.util.module_from_spec(spec)

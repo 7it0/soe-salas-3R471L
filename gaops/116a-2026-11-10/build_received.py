@@ -15,7 +15,7 @@ from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, Paragraph, 
 from reportlab.platypus.tableofcontents import TableOfContents
 ROOT=Path(__file__).resolve().parent
 BASE='https://www.gov.br/ana/pt-br/assuntos/monitoramento-e-eventos-criticos/eventos-criticos/apresentacoes-das-reunioes/'
-SITE='https://7it0.github.io/soe-salas-prototipo/gaops/116a-2026-11-10/'
+SITE='https://7it0.github.io/soe-salas-3R471L/gaops/116a-2026-11-10/'
 PDF='NT_GAOPS_116_10-11-2026_PREVIA.pdf'
 ANNEX='Anexo_I_GAOPS_116_10-11-2026.pdf'
 NAME='José Aguiar de Lima Jr.'

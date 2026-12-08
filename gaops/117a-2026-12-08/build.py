@@ -16,7 +16,7 @@ STYLES = ''.join(re.findall(r'<style[^>]*>.*?</style>', REF, re.S))
 SCRIPT = re.findall(r'<script>(.*?)</script>', REF, re.S)[0]
 VERSION = sys.argv[1] if len(sys.argv) > 1 else '0.1'
 STATUS = sys.argv[2] if len(sys.argv) > 2 else 'andamento'
-BASEURL = 'https://7it0.github.io/soe-salas-prototipo/gaops/117a-2026-12-08/'
+BASEURL = 'https://7it0.github.io/soe-salas-3R471L/gaops/117a-2026-12-08/'
 DATE_BR = '08/12/2026'
 e = html.escape
 

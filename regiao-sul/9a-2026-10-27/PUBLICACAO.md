@@ -2,7 +2,7 @@
 
 ## Publicação disponibilizada
 
-Página: https://7it0.github.io/soe-salas-prototipo/regiao-sul/9a-2026-10-27/
+Página: https://7it0.github.io/soe-salas-3R471L/regiao-sul/9a-2026-10-27/
 
 O responsável informou ter conferido a prévia e autorizou sua disponibilização na página durante o debate final da reunião. Informou também que não esperava novidades além do material apresentado. Isso não constitui confirmação de encerramento nem de aprovação formal de recomendações pelas instituições.
 

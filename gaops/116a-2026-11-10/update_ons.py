@@ -7,7 +7,7 @@ import argparse, csv, hashlib, html, json, re, shutil, types
 import fitz, requests
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parent
-SITE='https://7it0.github.io/soe-salas-prototipo/gaops/116a-2026-11-10/'
+SITE='https://7it0.github.io/soe-salas-3R471L/gaops/116a-2026-11-10/'
 BASE='https://www.gov.br/ana/pt-br/assuntos/monitoramento-e-eventos-criticos/eventos-criticos/apresentacoes-das-reunioes/'
 ONS_SHA='7bef207e667eb08c522fe046e2ac9fbdaa618e7b3d1b00c803a82c310b1d9e29'
 ONS_FIGS=[

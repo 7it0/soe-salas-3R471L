@@ -1,4 +1,4 @@
-Contexto: estou no repositório 7it0/soe-salas-prototipo. Quero fazer um piloto pequeno e isolado com o pacote Python geocodebr, sem alterar outras páginas ou produtos existentes.
+Contexto: estou no repositório 7it0/soe-salas-3R471L. Quero fazer um piloto pequeno e isolado com o pacote Python geocodebr, sem alterar outras páginas ou produtos existentes.
 
 Objetivo do piloto:
 1. trabalhar apenas dentro da pasta tutoriais/geocodebr/;

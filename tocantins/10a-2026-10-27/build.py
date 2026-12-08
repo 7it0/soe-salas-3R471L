@@ -15,7 +15,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import BaseDocTemplate,SimpleDocTemplate,PageTemplate,Frame,Paragraph,Spacer,Table,TableStyle,PageBreak,NextPageTemplate,Image,KeepTogether
 from reportlab.platypus.tableofcontents import TableOfContents
 ROOT=Path(__file__).resolve().parent
-SITE='https://7it0.github.io/soe-salas-prototipo/tocantins/10a-2026-10-27/'
+SITE='https://7it0.github.io/soe-salas-3R471L/tocantins/10a-2026-10-27/'
 TITLE='10ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico do Rio Tocantins'
 PDF='NT_Tocantins_10a_27-10-2026_PREVIA.pdf'
 ANNEX='Anexo_I_Tocantins_27-10-2026_PREVIA.pdf'

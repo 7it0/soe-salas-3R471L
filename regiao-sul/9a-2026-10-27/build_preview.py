@@ -16,7 +16,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import BaseDocTemplate,SimpleDocTemplate,PageTemplate,Frame,Paragraph,Spacer,Table,TableStyle,PageBreak,NextPageTemplate,Image
 from reportlab.platypus.tableofcontents import TableOfContents
 ROOT=Path(__file__).resolve().parent
-SITE='https://7it0.github.io/soe-salas-prototipo/regiao-sul/9a-2026-10-27/'
+SITE='https://7it0.github.io/soe-salas-3R471L/regiao-sul/9a-2026-10-27/'
 PDF='NT_Regiao_Sul_9a_27-10-2026_PREVIA.pdf'
 ANNEX='Anexo_I_Regiao_Sul_27-10-2026_PREVIA.pdf'
 NAME='José Aguiar de Lima Jr.'
