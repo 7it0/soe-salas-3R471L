@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:36:00.807300+00:00",
+  "updated_at": "2026-12-08T17:39:54.613647+00:00",
   "scope": "Reuniões publicadas neste repositório",
   "meetings": 17,
   "basins": 8,
@@ -77,8 +77,8 @@
       "title": "117ª Reunião do GAOPS",
       "page": "gaops/117a-2026-12-08/index.html",
       "state": "Versão preliminar · reunião em andamento",
-      "edition": "Versão 0.1",
-      "description": "INPE/INMET e ONS (CEMADEN aguardado): armazenamento equivalente em 65,49%, Santa Cecília em 239% da MLT em novembro, chuva prevista para as próximas duas semanas e curva de segurança 2027. 20 figuras originais, 6 cruzamentos e 29 registros no Anexo I.",
+      "edition": "Versão 0.2",
+      "description": "INPE/INMET, CEMADEN e ONS: excesso hídrico excepcional no TSI-3 dos seis recortes, armazenamento equivalente em 65,49%, Santa Cecília em 239% da MLT em novembro, ~181 mm previstos em 14 dias e curva de segurança 2027. 33 figuras originais, 11 cruzamentos e 47 registros no Anexo I.",
       "read_page": "gaops/117a-2026-12-08/index.html",
       "pdf": null,
       "csv": "gaops/117a-2026-12-08/indicadores.csv",
