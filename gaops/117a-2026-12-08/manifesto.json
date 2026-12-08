@@ -1,13 +1,13 @@
 {
-  "publication_version": "0.1",
-  "version": "0.1",
+  "publication_version": "0.2",
+  "version": "0.2",
   "date": "2026-12-08",
   "status": "Versão preliminar · reunião em andamento",
-  "catalog_description": "INPE/INMET e ONS (CEMADEN aguardado): armazenamento equivalente em 65,49%, Santa Cecília em 239% da MLT em novembro, chuva prevista para as próximas duas semanas e curva de segurança 2027. 20 figuras originais, 6 cruzamentos e 29 registros no Anexo I.",
+  "catalog_description": "INPE/INMET, CEMADEN e ONS: excesso hídrico excepcional no TSI-3 dos seis recortes, armazenamento equivalente em 65,49%, Santa Cecília em 239% da MLT em novembro, ~181 mm previstos em 14 dias e curva de segurança 2027. 33 figuras originais, 11 cruzamentos e 47 registros no Anexo I.",
   "meeting": "2026-12-08 / 117ª Reunião do GAOPS",
-  "generated_at_utc": "2026-12-08T17:34:34.967444+00:00",
-  "figure_count": 20,
-  "indicator_rows": 29,
+  "generated_at_utc": "2026-12-08T17:39:05.557129+00:00",
+  "figure_count": 33,
+  "indicator_rows": 47,
   "sources": {
     "inpe": {
       "institution": "INPE/INMET",
@@ -15,6 +15,13 @@
       "sha256": "79cbde2db0d24e2dc27217275cb17a90693897751d3cd9683e169431b7651d44",
       "pages": 14,
       "bytes": 3537160
+    },
+    "cemaden": {
+      "institution": "CEMADEN",
+      "filename": "Apres._CEMADEN_Paraiba_do_Sul-081226.pdf",
+      "sha256": "ef30e2af6010e290deb8525f84208c3f939af4825752450433db93fca75f9b2e",
+      "pages": 18,
+      "bytes": 4710264
     },
     "ons": {
       "institution": "ONS",
