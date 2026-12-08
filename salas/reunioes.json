@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T18:18:40.430239+00:00",
+  "updated_at": "2026-12-08T17:36:00.807300+00:00",
   "scope": "Reuniões publicadas neste repositório",
-  "meetings": 16,
+  "meetings": 17,
   "basins": 8,
   "hosted_pdfs": 13,
   "records": [
@@ -68,6 +68,22 @@
       "csv": "gaops/116a-2026-11-10/indicadores.csv",
       "annex": "gaops/116a-2026-11-10/index.html#anexo-i",
       "date_br": "10/11/2026"
+    },
+    {
+      "group": "Paraíba do Sul · GAOPS",
+      "slug": "paraiba-do-sul",
+      "date": "2026-12-08",
+      "number": "117ª",
+      "title": "117ª Reunião do GAOPS",
+      "page": "gaops/117a-2026-12-08/index.html",
+      "state": "Versão preliminar · reunião em andamento",
+      "edition": "Versão 0.1",
+      "description": "INPE/INMET e ONS (CEMADEN aguardado): armazenamento equivalente em 65,49%, Santa Cecília em 239% da MLT em novembro, chuva prevista para as próximas duas semanas e curva de segurança 2027. 20 figuras originais, 6 cruzamentos e 29 registros no Anexo I.",
+      "read_page": "gaops/117a-2026-12-08/index.html",
+      "pdf": null,
+      "csv": "gaops/117a-2026-12-08/indicadores.csv",
+      "annex": "gaops/117a-2026-12-08/index.html#anexo-i",
+      "date_br": "08/12/2026"
     },
     {
       "group": "Paraná · Região Hidrográfica",
