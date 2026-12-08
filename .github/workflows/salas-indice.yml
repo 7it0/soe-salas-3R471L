@@ -53,14 +53,18 @@ jobs:
                   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2')
                   cards=page.locator('#paraiba-do-sul .meeting')
                   assert cards.count()>=2
-                  assert '116ª' in cards.nth(0).inner_text()
-                  assert '115ª' in cards.nth(1).inner_text()
-                  assert 'NT final da reunião' in cards.nth(0).inner_text()
-                  pdf=cards.nth(0).locator('a.pdf').get_attribute('href')
+                  first=cards.nth(0).inner_text()
+                  # Reunião mais recente sempre no topo da seção; 116ª final preservada logo abaixo quando houver 117ª.
+                  pos=1 if '117ª' in first else 0
+                  g116=cards.nth(pos)
+                  assert '116ª' in g116.inner_text()
+                  assert '115ª' in cards.nth(pos+1).inner_text()
+                  assert 'NT final da reunião' in g116.inner_text()
+                  pdf=g116.locator('a.pdf').get_attribute('href')
                   assert pdf.endswith('NT_GAOPS_116_10-11-2026_FINAL.pdf'),pdf
                   doc=(root/'salas'/pdf).resolve()
                   with doc.open('rb') as f:assert f.read(5)==b'%PDF-'
-                  assert 'gaops/116a-2026-11-10/index.html' in cards.nth(0).locator('a.read').get_attribute('href')
+                  assert 'gaops/116a-2026-11-10/index.html' in g116.locator('a.read').get_attribute('href')
                   page.locator('#paraiba-do-sul').screenshot(path=str(qa/'indice-paraiba-do-sul.png'))
                   page.screenshot(path=str(qa/'indice-computador.png'),full_page=True)
                   page.locator('#busca').fill('116ª')

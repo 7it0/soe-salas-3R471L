@@ -1,0 +1,29 @@
+{
+  "publication_version": "0.1",
+  "version": "0.1",
+  "date": "2026-12-08",
+  "status": "Versão preliminar · reunião em andamento",
+  "catalog_description": "INPE/INMET e ONS (CEMADEN aguardado): armazenamento equivalente em 65,49%, Santa Cecília em 239% da MLT em novembro, chuva prevista para as próximas duas semanas e curva de segurança 2027. 20 figuras originais, 6 cruzamentos e 29 registros no Anexo I.",
+  "meeting": "2026-12-08 / 117ª Reunião do GAOPS",
+  "generated_at_utc": "2026-12-08T17:34:34.967444+00:00",
+  "figure_count": 20,
+  "indicator_rows": 29,
+  "sources": {
+    "inpe": {
+      "institution": "INPE/INMET",
+      "filename": "REUNIAO_ANA_GAOPS_08122026.pptx.pdf",
+      "sha256": "79cbde2db0d24e2dc27217275cb17a90693897751d3cd9683e169431b7651d44",
+      "pages": 14,
+      "bytes": 3537160
+    },
+    "ons": {
+      "institution": "ONS",
+      "filename": "117ª_Reunião_GAOPS-08-12-2026-Apresentação_ONS_FINAL.pdf",
+      "sha256": "15b05967da2ce9e2c08c0558b30c9d9458d1db75c4a53ec1143144f0489dab68",
+      "pages": 26,
+      "bytes": 2203177
+    }
+  },
+  "missing_sources": [],
+  "not_hosted_sources": []
+}
