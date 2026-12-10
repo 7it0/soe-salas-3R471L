@@ -42,7 +42,7 @@ SOURCES = {
 NOT_HOSTED = {}
 INI = {'inpe': 'I', 'inmet': 'I', 'cemaden': 'C', 'ons': 'O', 'sp-aguas': 'SP', 'ana': 'A', 'sgb': 'S'}
 NAVL = {'inpe': 'INPE/INMET', 'inmet': 'INPE/INMET', 'cemaden': 'CEMADEN', 'ons': 'ONS', 'sp-aguas': 'SP Águas', 'ana': 'ANA', 'sgb': 'SGB'}
-PENDING = ''
+PENDING = 'Encaminhamento informado no encerramento: próxima reunião da Sala marcada para 15/01/2027.'
 
 # (chave, título, [parágrafos], [(página, título da figura, legenda)])
 SECTIONS = [
@@ -167,6 +167,7 @@ CROSS = [
  ('Itapetininga · Rio Turvo', 'Telemetria ANA/SNIRH (PCH Jorda-Flor Jusante, 64007000): ≈ 105 mm de 1º a 10/12; nível entre 2,2 e 2,3 m na semana e 1,78 m às 10h de 10/12 (consulta da equipe).', 'Imprensa (10/12): alagamentos pontuais por chuva em 9/12 em Itapetininga, sem menção a subida do rio.', 'Complementar', 'Sem sinal de pulso de cheia no Turvo até a manhã de 10/12; posto de Porto Velho (5E-006) sem telemetria recente.'),
 ]
 FOLLOW = [
+ ('Decisão da reunião', 'Próxima reunião da Sala de Acompanhamento do Sistema Hídrico do Rio Paranapanema marcada para 15/01/2027.'),
  ('ONS', 'Explicar a diferença entre o armazenamento simulado na 11ª para 10/12 e o verificado no IPDO de 09/12 (4–6 p.p. abaixo).'),
  ('ONS', 'Confirmar a trajetória vigente do volume de espera de Jurumirim e Chavantes no fim de dezembro (≈ 85% e ≈ 75% hoje; ≈ 90,2% e ≈ 86% na 11ª).'),
  ('ONS', 'Acompanhar as defluências de Capivara e o hidrograma a jusante durante a chuva prevista para 11 a 13/12.'),
