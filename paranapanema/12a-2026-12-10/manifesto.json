@@ -1,13 +1,13 @@
 {
-  "publication_version": "0.1",
-  "version": "0.1",
+  "publication_version": "0.2",
+  "version": "0.2",
   "date": "2026-12-10",
   "status": "Versão preliminar · reunião em andamento",
-  "catalog_description": "Versão preliminar com INPE/INMET e ONS: energia armazenada na bacia em 81%, ENA em 235% da MLT, reservatórios perto de 80% do volume útil, chuva forte prevista para 11/12 e volume de espera mais baixo no fim de dezembro. 24 figuras originais, 7 cruzamentos e 58 registros no Anexo I.",
+  "catalog_description": "INPE/INMET, CEMADEN e ONS: energia armazenada na bacia em 81%, ENA em 235% da MLT, TSI-3 em excesso excepcional (2,37 a 2,55), ≈ 158 mm previstos em 14 dias e volume de espera mais baixo no fim de dezembro. 41 figuras originais, 12 cruzamentos e 78 registros no Anexo I.",
   "meeting": "2026-12-10 / 12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico do Rio Paranapanema",
-  "generated_at_utc": "2026-12-10T17:33:24.625786+00:00",
-  "figure_count": 24,
-  "indicator_rows": 58,
+  "generated_at_utc": "2026-12-10T17:44:32.966268+00:00",
+  "figure_count": 41,
+  "indicator_rows": 78,
   "sources": {
     "inpe": {
       "institution": "INPE/INMET",
@@ -15,6 +15,13 @@
       "sha256": "bd5bea0bfa888168acbc95f7abdccf436b9a0de2e60ac0926a46f5df85ead9a9",
       "pages": 17,
       "bytes": 3630697
+    },
+    "cemaden": {
+      "institution": "CEMADEN",
+      "filename": "Apres._CEMADEN_Paranapanema-101226_1.pdf",
+      "sha256": "6fcc2f9a0d484bee0c18ac482fb218861ab3075feba775b400598ac8763111b7",
+      "pages": 22,
+      "bytes": 5909207
     },
     "ons": {
       "institution": "ONS",
