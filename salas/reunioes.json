@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T17:50:06.484663+00:00",
+  "updated_at": "2026-12-10T17:34:53.188783+00:00",
   "scope": "Reuniões publicadas neste repositório",
-  "meetings": 17,
+  "meetings": 18,
   "basins": 8,
   "hosted_pdfs": 13,
   "records": [
@@ -148,6 +148,22 @@
       "csv": "paranapanema/11a-2026-11-26/indicadores.csv",
       "annex": "paranapanema/11a-2026-11-26/index.html#anexo-i",
       "date_br": "26/11/2026"
+    },
+    {
+      "group": "Paranapanema",
+      "slug": "paranapanema",
+      "date": "2026-12-10",
+      "number": "12ª",
+      "title": "12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico do Rio Paranapanema",
+      "page": "paranapanema/12a-2026-12-10/index.html",
+      "state": "Versão preliminar · reunião em andamento",
+      "edition": "Versão 0.1",
+      "description": "Versão preliminar com INPE/INMET e ONS: energia armazenada na bacia em 81%, ENA em 235% da MLT, reservatórios perto de 80% do volume útil, chuva forte prevista para 11/12 e volume de espera mais baixo no fim de dezembro. 24 figuras originais, 7 cruzamentos e 58 registros no Anexo I.",
+      "read_page": "paranapanema/12a-2026-12-10/index.html",
+      "pdf": null,
+      "csv": "paranapanema/12a-2026-12-10/indicadores.csv",
+      "annex": "paranapanema/12a-2026-12-10/index.html#anexo-i",
+      "date_br": "10/12/2026"
     },
     {
       "group": "Região Norte",
