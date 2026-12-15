@@ -30,7 +30,7 @@ H1 = '12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico do Rio
 LEAD = 'Nota Técnica — Paranapanema'
 PAGE_TITLE = 'Paranapanema · 12ª Reunião · Nota Técnica'
 META_DESC = '12ª Reunião da Sala de Acompanhamento do Sistema Hídrico do Rio Paranapanema, 10/12/2026: Nota Técnica web com as apresentações das instituições.'
-PDFNAME = 'NT_Paranapanema_12a_10-12-2026.pdf'
+PDFNAME = 'NT_Paranapanema_12a_10-12-2026_FINAL.pdf'
 YOUTUBE = '<a href="https://www.youtube.com/@anagovbr" target="_blank" rel="noopener">canal da ANA no YouTube</a>'
 
 # chave -> (instituição, nome do arquivo recebido). Só entram as apresentações efetivamente recebidas.
@@ -42,7 +42,7 @@ SOURCES = {
 NOT_HOSTED = {}
 INI = {'inpe': 'I', 'inmet': 'I', 'cemaden': 'C', 'ons': 'O', 'sp-aguas': 'SP', 'ana': 'A', 'sgb': 'S'}
 NAVL = {'inpe': 'INPE/INMET', 'inmet': 'INPE/INMET', 'cemaden': 'CEMADEN', 'ons': 'ONS', 'sp-aguas': 'SP Águas', 'ana': 'ANA', 'sgb': 'SGB'}
-PENDING = 'Encaminhamento informado no encerramento: próxima reunião da Sala marcada para 15/01/2027.'
+PENDING = 'Reunião encerrada. Decisão informada no encerramento: próxima reunião da Sala marcada para 15/01/2027. Apresentações recebidas: INPE/INMET, CEMADEN e ONS.'
 
 # (chave, título, [parágrafos], [(página, título da figura, legenda)])
 SECTIONS = [
@@ -203,8 +203,8 @@ IND = [
  ('CEMADEN','Bacia do Paranapanema','Precipitação acumulada — ano hidrológico','472,3','mm','2026-12-09','01/10–09/12','observado','cemaden',4,'Climatologia OND: 392,1 mm; rótulo 122% da MLT'),
  ('CEMADEN','Bacia do Paranapanema','Precipitação diária','11,9','mm','2026-12-09','Dia 09/12','observado','cemaden',4,''),
  ('CEMADEN','Bacia do Paranapanema','Precipitação mensal','177','mm','2026-11','Mensal','observado','cemaden',4,'Leitura aproximada do gráfico'),
- ('CEMADEN','Região do Paranapanema','IIS-3 e IIS-6 — municípios em seca','0 de 285','municípios','2026-11','Mensal','indice_diagnostico','cemaden',6,'Todos em condição normal'),
- ('CEMADEN','Região do Paranapanema','IARA — municípios semissaturados','214 (75,1%)','municípios','2026-12','Dezembro parcial','indice_diagnostico','cemaden',7,'Muito úmido 45 (15,8%); saturado 26 (9,1%)'),
+ ('CEMADEN','Região do Paranapanema','IIS-3 e IIS-6 — municípios em seca','0','municípios (de 285)','2026-11','Mensal','indice_diagnostico','cemaden',6,'Todos em condição normal'),
+ ('CEMADEN','Região do Paranapanema','IARA — municípios semissaturados','214','municípios (75,1% de 285)','2026-12','Dezembro parcial','indice_diagnostico','cemaden',7,'Muito úmido 45 (15,8%); saturado 26 (9,1%)'),
  ('CEMADEN','UHE Rosana','TSI-3','2,49','—','2026-11','3 meses','indice_diagnostico','cemaden',10,'Excesso excepcional; outubro 2,04'),
  ('CEMADEN','UHE Capivara','TSI-3','2,55','—','2026-11','3 meses','indice_diagnostico','cemaden',10,'Excesso excepcional; outubro 2,10'),
  ('CEMADEN','UHE Jurumirim','TSI-3','2,37','—','2026-11','3 meses','indice_diagnostico','cemaden',10,'Excesso excepcional; outubro 1,26'),
