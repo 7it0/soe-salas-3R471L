@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T19:37:45.822689+00:00",
+  "updated_at": "2026-12-15T13:11:25.947076+00:00",
   "scope": "Reuniões publicadas neste repositório",
-  "meetings": 18,
+  "meetings": 19,
   "basins": 8,
   "hosted_pdfs": 13,
   "records": [
@@ -244,6 +244,22 @@
       "csv": "regiao-sul/10a-2026-11-24/indicadores.csv",
       "annex": "regiao-sul/10a-2026-11-24/index.html#anexo-i",
       "date_br": "24/11/2026"
+    },
+    {
+      "group": "Região Sul",
+      "slug": "regiao-sul",
+      "date": "2026-12-15",
+      "number": "11ª",
+      "title": "11ª Reunião em 2026 da Sala de Crise da Região Sul",
+      "page": "regiao-sul/11a-2026-12-15/index.html",
+      "state": "Versão preliminar · reunião em andamento",
+      "edition": "Versão 0.1",
+      "description": "INMET, CEMADEN, ONS e SGB: rio Uruguai acima da inundação em São Borja (pico ≈ 10,5 m previsto) e com cheia prevista em Uruguaiana; GEFS com 148 a 178 mm em 14 dias nas bacias do Sul. 43 figuras originais, 10 cruzamentos e 65 registros no Anexo I.",
+      "read_page": "regiao-sul/11a-2026-12-15/index.html",
+      "pdf": null,
+      "csv": "regiao-sul/11a-2026-12-15/indicadores.csv",
+      "annex": "regiao-sul/11a-2026-12-15/index.html#anexo-i",
+      "date_br": "15/12/2026"
     },
     {
       "group": "São Francisco",
