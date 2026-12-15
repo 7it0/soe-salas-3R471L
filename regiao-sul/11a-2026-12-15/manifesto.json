@@ -1,13 +1,15 @@
 {
-  "publication_version": "0.1",
-  "version": "0.1",
+  "publication_version": "0.2",
+  "version": "0.2",
   "date": "2026-12-15",
   "status": "Versão preliminar · reunião em andamento",
   "catalog_description": "INMET, CEMADEN, ONS e SGB: rio Uruguai acima da inundação em São Borja (pico ≈ 10,5 m previsto) e com cheia prevista em Uruguaiana; GEFS com 148 a 178 mm em 14 dias nas bacias do Sul. 43 figuras originais, 10 cruzamentos e 65 registros no Anexo I.",
   "meeting": "2026-12-15 / 11ª Reunião em 2026 da Sala de Crise da Região Sul",
-  "generated_at_utc": "2026-12-15T13:09:18.892987+00:00",
+  "generated_at_utc": "2026-12-15T13:47:19.914590+00:00",
   "figure_count": 43,
   "indicator_rows": 65,
+  "indicators_csv": "indicadores.csv",
+  "indicators_json": "indicadores.json",
   "sources": {
     "inmet": {
       "institution": "INMET",

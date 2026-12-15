@@ -34,6 +34,38 @@ def render():
             page = pdf[p-1]; z = 1800/page.rect.width
             page.get_pixmap(matrix=fitz.Matrix(z, z), alpha=False).save(W/'assets'/f'{key}_{p:02d}.png')
 
+SALA_SLUG = BASEURL.rstrip('/').split('/')[-2]
+REUNIAO_NUM = re.search(r'(\d+)ª', H1).group(1)
+
+def _num(txt):
+    t = str(txt).strip().replace('≈', '').replace('~', '').replace('\u2212', '-').replace('+', '').replace('%', '').strip()
+    lim = t[:1] if t[:1] in '<>' else ''
+    t = re.sub(r'^[<>]=?\s*', '', t)
+    def conv(x):
+        x = x.strip().replace('.', '').replace(',', '.')
+        return float(x) if re.fullmatch(r'-?\d+(\.\d+)?', x) else None
+    m = re.fullmatch(r'(-?[\d.,]+)\s*(?:a|–|-|até)\s*(-?[\d.,]+)', t)
+    if m:
+        a, b = conv(m.group(1)), conv(m.group(2))
+        return (None, a, b) if a is not None and b is not None else (None, None, None)
+    v = conv(t)
+    if v is None: return (None, None, None)
+    if lim == '>': return (None, v, None)
+    if lim == '<': return (None, None, v)
+    return (v, v, v)
+
+def machine_rows():
+    out = []
+    for i, r in enumerate(IND, 1):
+        v, vmin, vmax = _num(r[3])
+        aprox = ('≈' in str(r[3])) or ('aproximad' in str(r[10]).lower())
+        out.append({'id': f'{SALA_SLUG}-{REUNIAO_NUM}a-{DATE_ISO}-{i:03d}', 'sala': SALA_SLUG, 'reuniao': int(REUNIAO_NUM), 'data_reuniao': DATE_ISO,
+                    'instituicao': r[0], 'local': r[1], 'indicador': r[2], 'valor': r[3], 'valor_num': v, 'valor_min': vmin, 'valor_max': vmax,
+                    'aproximado': aprox, 'unidade': r[4], 'data_referencia': r[5], 'periodo': r[6], 'tipo': r[7],
+                    'fonte': SOURCES[r[8]][0] if r[8] in SOURCES else r[8], 'fonte_chave': r[8], 'pagina_fonte': r[9],
+                    'fonte_url': ('' if r[8] in NOT_HOSTED else f'{BASEURL}fontes/{r[8]}.pdf#page={r[9]}'), 'observacoes': r[10]})
+    return out
+
 def build():
     from PIL import Image
     used = {f'assets/{k}_{p:02d}.png' for k,_,_,figs in SECTIONS for p,_,_ in figs}
@@ -73,10 +105,10 @@ def build():
     comp = tbl(COMP_HEAD, COMP_ROWS(lk)) if COMP_ROWS(lk) else ''
     annex_tables = ''.join(f'<h3>I.{i} {e(t)}</h3>' + tbl(h, r(lk)) + (f'<p class="small">{e(nt)}</p>' if nt else '') for i,(t,h,r,nt) in enumerate(ANNEX,1))
     nbase = len(ANNEX)+1
-    anexo = f'<section class="chapter" id="anexo-i"><div class="section-tag">Anexo</div><h2>ANEXO I — Resumo para o Relatório Anual / Reunião em números</h2><p>Quadro de consulta por variável, período e fonte. Observações, índices, previsões, cenários e impactos citados permanecem separados. Referências: {REFS}, com a página da apresentação. A base completa ({len(IND)} registros) está no <a href="indicadores.csv" download>CSV de indicadores</a>.</p>{annex_tables}<h3>I.{nbase} Base completa</h3><div class="tablewrap"><table><thead><tr><th>Instituição</th><th>Local</th><th>Indicador</th><th>Valor</th><th>Unidade</th><th>Data</th><th>Tipo</th><th>Fonte</th><th>Observação</th></tr></thead><tbody>{rows}</tbody></table></div><p><a href="#topo">Voltar ao início ↑</a></p></section>'
+    anexo = f'<section class="chapter" id="anexo-i"><div class="section-tag">Anexo</div><h2>ANEXO I — Reunião em números</h2><p>Quadro de consulta por variável, período e fonte, também para o Relatório Anual e a Conjuntura. Observações, índices, previsões, simulações e restrições permanecem separados. Referências: {REFS}, com a página da apresentação.</p><div class="note"><strong>Dados para automação.</strong> A base completa ({len(IND)} registros) está em <a href="indicadores.csv" download>CSV</a> (separador “;”, UTF-8) e em <a href="indicadores.json">JSON</a>. Cada registro tem identificador estável, sala, número e data da reunião, tipo (observado, previsão, simulação, índice, histórico, restrição, cadastro), valor como na fonte e <code>valor_num</code> com ponto decimal, faixa (<code>valor_min</code>/<code>valor_max</code>), marca de valor aproximado e link para a página da apresentação de origem.</div>{annex_tables}<h3>I.{nbase} Base completa</h3><div class="tablewrap"><table><thead><tr><th>Instituição</th><th>Local</th><th>Indicador</th><th>Valor</th><th>Unidade</th><th>Data</th><th>Tipo</th><th>Fonte</th><th>Observação</th></tr></thead><tbody>{rows}</tbody></table></div><p><a href="#topo">Voltar ao início ↑</a></p></section>'
     nav = ''.join(f'<a href="#{k}">{NAVL[k]}</a>' for k,_,_,_ in SECTIONS)
     doc = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(META_DESC)}"><title>{e(PAGE_TITLE)}</title>{STYLES}<style>header a.back{{display:inline-block;border:0;padding:0;margin:0 0 18px;font:600 14px system-ui;color:#cce9ed;text-decoration:underline;text-underline-offset:3px;background:none}}header a.back:hover{{color:#fff}}@media print{{header a.back{{display:none}}}}</style></head><body id="topo"><header><a class="back" href="../../salas/#regiao-sul">← Sumário geral — Salas SOE</a><div class="eyebrow">SOE/ANA · Gabinete | Acompanhamento técnico</div><h1>{e(H1)}</h1><p class="lead"><strong>{e(LEAD)}</strong></p><p>{DATE_LONG} · {state}</p><p class="hero-meta">{len(SECTIONS)} verticais · {n} figuras originais · Edição web {VERSION}</p>{credit}{buttons}</header><nav aria-label="Navegação da Nota Técnica"><a href="#executivo">Síntese</a>{nav}<a href="#cruzamentos">Cruzamentos</a><a href="#encaminhamentos">Acompanhamento</a><a href="#fontes">Fontes</a><a href="#anexo-i">Anexo I</a></nav><main>
-<section class="chapter" id="executivo"><div class="section-tag">Leitura executiva</div><h2>{e(EXEC_TITLE)}</h2>{"".join("<p>"+e(x)+"</p>" for x in EXEC_PARAS)}<div class="metrics">{"".join(f'<div class="metric"><span>{e(a)}</span><b>{e(b)}</b><small>{e(c)}</small></div>' for a,b,c in METRICS)}</div><div class="note{"" if final else " warning"}"><strong>Escopo e registro.</strong> {e(status_note)}</div>{f'<h3>{e(COMP_TITLE)}</h3>'+comp+COMP_NOTE if comp else ""}</section>
+<section class="chapter" id="executivo"><div class="section-tag">Síntese</div><h2>Síntese executiva</h2><h3>{e(EXEC_TITLE)}</h3>{"".join("<p>"+e(x)+"</p>" for x in EXEC_PARAS)}<div class="metrics">{"".join(f'<div class="metric"><span>{e(a)}</span><b>{e(b)}</b><small>{e(c)}</small></div>' for a,b,c in METRICS)}</div><div class="note{"" if final else " warning"}"><strong>Escopo e registro.</strong> {e(status_note)}</div>{f'<h3>{e(COMP_TITLE)}</h3>'+comp+COMP_NOTE if comp else ""}</section>
 {"".join(secs)}
 <section class="chapter" id="cruzamentos"><div class="section-tag">Integração entre instituições</div><h2>Cruzamentos técnicos e consequências operacionais</h2>{"".join("<p>"+e(x)+"</p>" for x in CROSS_PARAS)}<h3>Confronto de dados entre instituições</h3><p>Referências: {REFS}, com a página da apresentação.</p><div class="tablewrap"><table><thead><tr><th>Tema</th><th>Dado A</th><th>Dado B</th><th>Tipo</th><th>Leitura</th></tr></thead><tbody>{cross}</tbody></table></div></section>
 <section class="chapter" id="encaminhamentos"><div class="section-tag">Acompanhamento</div><h2>Quadro de acompanhamento</h2><div class="tablewrap"><table><thead><tr><th>Referência</th><th>Acompanhamento proposto</th><th>Status</th></tr></thead><tbody>{follow}</tbody></table></div></section>
@@ -85,13 +117,21 @@ def build():
 </main><footer>{credit}<p>{DATE_LONG} · {H1} · Edição web {VERSION}.<br/>Protótipo técnico em ambiente pessoal, sem valor de publicação institucional da ANA. Esta publicação não substitui ato administrativo, ata ou manifestação institucional formal.</p><p><a href="../../salas/#regiao-sul">← Sumário geral — Salas SOE (Região Sul)</a> · <a href="#topo">Voltar ao início</a></p></footer><dialog id="zoom" aria-label="Figura ampliada"><button type="button">Fechar ×</button><img alt="Figura ampliada"><p id="zoom-caption"></p></dialog><script>{SCRIPT}</script></body></html>'''
     (W/'index.html').write_text(doc, encoding='utf-8')
     with open(W/'indicadores.csv','w',encoding='utf-8-sig',newline='') as f:
-        wr = csv.writer(f, delimiter=';'); wr.writerow(['instituicao','local','indicador','valor','unidade','data_referencia','periodo','tipo','fonte','pagina_fonte','fonte_url','observacoes'])
-        for r in IND: wr.writerow([*r[:8], SOURCES[r[8]][0] if r[8] in SOURCES else r[8], r[9], ('' if r[8] in NOT_HOSTED else f'{BASEURL}fontes/{r[8]}.pdf#page={r[9]}'), r[10]])
+        cols = ['instituicao','local','indicador','valor','unidade','data_referencia','periodo','tipo','fonte','pagina_fonte','fonte_url','observacoes',
+                'valor_num','valor_min','valor_max','aproximado','sala','reuniao','data_reuniao','id']
+        wr = csv.writer(f, delimiter=';'); wr.writerow(cols)
+        fmt = lambda x: '' if x is None else (('%g' % x) if isinstance(x, float) else ('sim' if x is True else 'nao' if x is False else x))
+        for m in machine_rows(): wr.writerow([fmt(m[c]) for c in cols])
+    (W/'indicadores.json').write_text(json.dumps({'schema':'soe-salas/indicadores/1.0','sala':SALA_SLUG,'reuniao':int(REUNIAO_NUM),'data_reuniao':DATE_ISO,
+      'titulo':H1,'versao':VERSION,'estado':('NT final da reunião' if final else 'Versão preliminar · reunião em andamento'),
+      'campos':{'valor':'texto como na fonte','valor_num':'número com ponto decimal (vazio se não numérico ou faixa)','valor_min/valor_max':'limites de faixas; iguais a valor_num em valores simples',
+                'aproximado':'true quando lido de gráfico ou mapa','tipo':'observado | previsao | simulacao | indice_diagnostico | historico | restricao | cadastro'},
+      'registros':machine_rows()},ensure_ascii=False,indent=1),encoding='utf-8')
     (W/'manifesto.json').write_text(json.dumps({'publication_version':VERSION,'version':VERSION,'date':DATE_ISO,
       'status':('NT final da reunião' if final else 'Versão preliminar · reunião em andamento'),
       'catalog_description':CATALOG(n,len(CROSS),len(IND)),
       'meeting':DATE_ISO+' / '+H1,'generated_at_utc':datetime.now(timezone.utc).isoformat(),
-      'figure_count':n,'indicator_rows':len(IND),'sources':meta,'missing_sources':[],'not_hosted_sources':list(NOT_HOSTED)},ensure_ascii=False,indent=2),encoding='utf-8')
+      'figure_count':n,'indicator_rows':len(IND),'indicators_csv':'indicadores.csv','indicators_json':'indicadores.json','sources':meta,'missing_sources':[],'not_hosted_sources':list(NOT_HOSTED)},ensure_ascii=False,indent=2),encoding='utf-8')
     print('ok', n, 'figs', len(IND), 'ind')
 
 if __name__ == '__main__':
