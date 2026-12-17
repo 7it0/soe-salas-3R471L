@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T14:18:52.225632+00:00",
+  "updated_at": "2026-12-17T13:10:21.099330+00:00",
   "scope": "Reuniões publicadas neste repositório",
-  "meetings": 19,
+  "meetings": 20,
   "basins": 8,
   "hosted_pdfs": 14,
   "records": [
@@ -308,6 +308,22 @@
       "csv": "tocantins/10a-2026-10-27/indicadores.csv",
       "annex": "tocantins/10a-2026-10-27/index.html#anexo-i",
       "date_br": "27/10/2026"
+    },
+    {
+      "group": "Tocantins",
+      "slug": "tocantins",
+      "date": "2026-12-17",
+      "number": "12ª",
+      "title": "12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico do Rio Tocantins",
+      "page": "tocantins/12a-2026-12-17/index.html",
+      "state": "Versão preliminar · reunião em andamento",
+      "edition": "Versão 0.1",
+      "description": "INMET/INPE, CEMADEN e ONS: dezembro seco (57,9 mm no Tocantins até 16/12), Tucuruí em 34,58% e Serra da Mesa em 40,51% do volume útil, com projeção de 40% em 31/12. 39 figuras originais, 13 cruzamentos e 83 registros no Anexo I.",
+      "read_page": "tocantins/12a-2026-12-17/index.html",
+      "pdf": null,
+      "csv": "tocantins/12a-2026-12-17/indicadores.csv",
+      "annex": "tocantins/12a-2026-12-17/index.html#anexo-i",
+      "date_br": "17/12/2026"
     }
   ]
 }
