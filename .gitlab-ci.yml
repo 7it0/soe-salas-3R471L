@@ -1,0 +1,16 @@
+# Usado só no GitLab da ANA (o GitHub ignora este arquivo).
+# Teste do GitLab Pages: publica o sumário e a NT da 12ª Tocantins (≈ 40 MB).
+# Roda apenas quando acionado à mão: Build → Pipelines → job "pages" → botão ▶.
+# O site completo tem ≈ 734 MB e pode passar do limite do Pages da instância.
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public/tocantins
+    - cp -r salas public/
+    - cp -r tocantins/12a-2026-12-17 public/tocantins/
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+      when: manual
