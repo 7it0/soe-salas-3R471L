@@ -1,0 +1,38 @@
+{
+  "publication_version": "0.1",
+  "version": "0.1",
+  "date": "2026-12-17",
+  "status": "Versão preliminar · reunião em andamento",
+  "catalog_description": "INMET/INPE, CEMADEN e ONS: dezembro seco (57,9 mm no Tocantins até 16/12), Tucuruí em 34,58% e Serra da Mesa em 40,51% do volume útil, com projeção de 40% em 31/12. 39 figuras originais, 13 cruzamentos e 83 registros no Anexo I.",
+  "meeting": "2026-12-17 / 12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico do Rio Tocantins",
+  "generated_at_utc": "2026-12-17T13:09:14.948954+00:00",
+  "figure_count": 39,
+  "indicator_rows": 83,
+  "indicators_csv": "indicadores.csv",
+  "indicators_json": "indicadores.json",
+  "sources": {
+    "inmet": {
+      "institution": "INMET/INPE",
+      "filename": "Bacia_do_Rio_Tocantins_INMET_17.12.2026.pdf",
+      "sha256": "a5132645a86cb1eb041d6ae2f5a0c76d161f0ea7089b2118cb8a79673b28ab77",
+      "pages": 17,
+      "bytes": 3310300
+    },
+    "cemaden": {
+      "institution": "CEMADEN",
+      "filename": "Apres-CEMADEN-Tocantins-161226_1.pdf",
+      "sha256": "84d3349e8774b3ac73e4ed63f37e9a1d935792c960c8f6c7212aaddaae0f76e5",
+      "pages": 22,
+      "bytes": 4636646
+    },
+    "ons": {
+      "institution": "ONS",
+      "filename": "Bacia_do_rio_Tocantins_-_Apresentação__ONS_17_12_2026_1.pdf",
+      "sha256": "a7cf2ce9f3319da633156ffb7499dfb990ed85eef141b82e2c5ce80e1928c61a",
+      "pages": 20,
+      "bytes": 2811417
+    }
+  },
+  "missing_sources": [],
+  "not_hosted_sources": []
+}
