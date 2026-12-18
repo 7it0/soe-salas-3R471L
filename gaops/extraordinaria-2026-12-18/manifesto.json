@@ -1,16 +1,16 @@
 {
-  "publication_version": "0.2",
-  "version": "0.2",
+  "publication_version": "0.3",
+  "version": "0.3",
   "date": "2026-12-18",
   "status": "Em preparação",
   "editorial_state": "preparation",
-  "state_label": "PROVISÓRIA — reunião ainda não realizada",
-  "edition_label": "Página provisória · versão 0.2",
-  "catalog_description": "PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12. INPE/INMET e CEMADEN: 141,6 mm na bacia até 17/12, GEFS com ≈ 81 mm em 14 dias (abaixo da climatologia) e vazões em recessão após o pico de meados de dezembro. 18 figuras originais, 16 cruzamentos e 30 registros no Anexo I.",
+  "state_label": "PROVISÓRIA — reunião em andamento",
+  "edition_label": "Página provisória · versão 0.3",
+  "catalog_description": "PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari até 19/12. ANA: Jaguari em 98,27% do volume útil (afluência 97, defluência 8 m³/s) e equivalente em 70,06% em 17/12. INPE/INMET e CEMADEN: pouca chuva até o fim de dezembro. 19 figuras originais, 18 cruzamentos e 47 registros no Anexo I.",
   "meeting": "2026-12-18 / 2ª Reunião Extraordinária em 2026 do GAOPS — 18/12/2026",
-  "generated_at_utc": "2026-12-18T18:02:04.437177+00:00",
-  "figure_count": 18,
-  "indicator_rows": 30,
+  "generated_at_utc": "2026-12-18T18:27:05.035426+00:00",
+  "figure_count": 19,
+  "indicator_rows": 47,
   "indicators_csv": "indicadores.csv",
   "indicators_json": "indicadores.json",
   "sources": {
@@ -21,6 +21,13 @@
       "pages": 1,
       "hosted": false,
       "note": "Ofício de usuário com dados cadastrais da empresa; citado, não hospedado nem reproduzido."
+    },
+    "ana": {
+      "institution": "ANA — Acompanhamento do Sistema Hidráulico Paraíba do Sul (boletim de 18/12/2026)",
+      "filename": "boletim_ANA_PBS_18-12-2026.png",
+      "sha256": "55f54afbff103fc12bf91c60d202520bd8c82a00b39499f63ac2fe5b67dc39cd",
+      "pages": 1,
+      "bytes": 669158
     },
     "inpe": {
       "institution": "INPE/INMET",

@@ -359,3 +359,91 @@ SPAGUAS_PLAN = ('spaguas', 'SP Águas — outorga e usos no rio Jaguari (trecho 
  'temporária e anuência prevista no art. 1º, §2º, e no art. 4º da Res. Conjunta 1.382/2015.'])
 # Para ativar quando chegar o PDF: SOURCES['spaguas'] = ('SP Águas', '<arquivo>.pdf') e
 # SECTIONS.insert(1, SPAGUAS_PLAN + ([(página, título, legenda), ...],)). Falas só com OK.
+
+# ===================== VERSÃO 0.3 PROVISÓRIA — boletim ANA (situação em 17/12) =====================
+SOURCES = {'ambev': SOURCES['ambev'], 'ana': ('ANA — Acompanhamento do Sistema Hidráulico Paraíba do Sul (boletim de 18/12/2026)', 'boletim_ANA_PBS_18-12-2026.png'),
+           'inpe': SOURCES['inpe'], 'cemaden': SOURCES['cemaden']}
+ANA_SECTION = ('ana', 'ANA — situação do Sistema Hidráulico Paraíba do Sul em 17/12', [
+ 'O boletim da ANA de 18/12 (situação em 17/12) mostra o reservatório equivalente em 70,06% do volume útil (2.962,76 hm³), contra 65,49% '
+ 'em 06/12 registrados na 117ª [A, p. 1; 117ª, O, p. 5].',
+ 'Jaguari está em 98,27% do volume útil, com afluência de 97 m³/s e defluência de 8 m³/s, e a transposição para o Sistema Cantareira '
+ '(PBS/SC) está em 0,00 m³/s [A, p. 1]. Com o volume útil de 792 hm³ informado nos boletins mensais da ANA, restam cerca de 13,7 hm³ '
+ 'até 100%. Com saldo de 89 m³/s (afluência menos defluência), esse espaço se esgota em cerca de 1,8 dia, ou seja, por volta de 19/12, '
+ 'se a afluência se mantiver (cálculo desta NT, indicativo). Reduzir a defluência para a mínima de 4 m³/s acrescentaria só '
+ '0,35 hm³ por dia ao armazenamento e anteciparia o enchimento. A partir daí, a vazão a jusante passaria a depender do vertimento, '
+ 'sem controle fino.',
+ 'Nos demais reservatórios, em 17/12: Paraibuna com 60,55% (afluência 292 m³/s, defluência 33 m³/s), Santa Branca com 78,67% (70 e 32 m³/s) '
+ 'e Funil com 70,16% (508 e 160 m³/s). Santa Cecília liberava 993 m³/s para jusante, com 119 m³/s bombeados; Pereira Passos, 202 m³/s; '
+ 'e Ilha dos Pombos, 1.557 m³/s [A, p. 1].',
+ 'A vazão natural média de dezembro, até a data do boletim, está muito acima da MLT em todos os aproveitamentos: Paraibuna 156 m³/s (195%), '
+ 'Santa Branca 176 m³/s (192%), Jaguari 68 m³/s (206%), Funil 572 m³/s (212%) e Santa Cecília 834 m³/s (327%) [A, p. 1]. Na 117ª, '
+ 'o parcial de Santa Cecília até 08/12 era de 236% [117ª, O, p. 3]. O boletim informa que os dados consistidos estão sujeitos a revisão.'],
+ [(1,'Acompanhamento do Sistema Hidráulico Paraíba do Sul — situação em 17/12/2026','Esquema da ANA com volume útil (verde, %), afluência (azul, m³/s) e defluência (vermelho, m³/s) por aproveitamento. Jaguari em 98,27% com defluência de 8 m³/s; transposição PBS/SC em 0,00. Como ler: triângulo = usina com reservatório; círculo = usina a fio d’água; quadrado = usina de bombeamento.')])
+SECTIONS = [s + ([],) for s in SECTIONS_PLAN if s[0] == 'ambev'] + [ANA_SECTION, INPE_SECTION, CEMADEN_SECTION]
+
+EXEC_TITLE = 'Jaguari está em 98,27% do volume útil e deve encher por volta de 19/12; reduzir a defluência a pedido da Ambev anteciparia o vertimento, num cenário de pouca chuva prevista até o fim de dezembro'
+EXEC_PARAS = [
+ 'A 2ª Reunião Extraordinária em 2026 do GAOPS (18/12/2026) foi convocada para avaliar o pedido emergencial da Ambev (Cervejaria do Vale, '
+ 'Jacareí/SP) de redução da vazão no rio Jaguari até 19/12. A balsa flutuante da captação foi danificada em 15/12, com risco de parada geral '
+ 'da cervejaria [ofício da Ambev].',
+ 'O boletim da ANA (situação em 17/12) mostra Jaguari em 98,27% do volume útil, com afluência de 97 m³/s, defluência de 8 m³/s e transposição '
+ 'para o Cantareira em zero [A, p. 1]. Nesse ritmo, o reservatório chega a 100% em cerca de 1,8 dia, por volta de 19/12 (cálculo desta NT, '
+ 'indicativo, com volume útil de 792 hm³). Reduzir a defluência para a mínima de 4 m³/s anteciparia esse momento, e a partir daí a vazão '
+ 'no trecho da captação dependeria do vertimento. Esse é o principal ponto de atenção para o pedido.',
+ 'INPE/INMET e CEMADEN convergem para pouca chuva até o fim de dezembro: o GEFS prevê cerca de 81 mm em 14 dias, abaixo da climatologia '
+ '(≈ 140 mm) [C, p. 6], e o BAM indica a semana de 23 a 29/12 abaixo da média [I, p. 9]. O MHD mostra recessão das vazões após o pico de '
+ 'meados de dezembro [C, p. 8]. A queda da afluência a Jaguari daria algum fôlego, mas não altera o fato de o reservatório estar praticamente cheio.',
+ 'O armazenamento equivalente subiu para 70,06% em 17/12 [A, p. 1], e a vazão natural de dezembro em Santa Cecília está em 327% da MLT.',
+ 'Página provisória: a reunião está em andamento, e as falas e decisões só entram após o seu encerramento e aprovação.']
+METRICS = [
+ ('UHE Jaguari · volume útil', '98,27%', 'ANA · 17/12 · afluência 97 / defluência 8 m³/s'),
+ ('Jaguari · tempo até 100%', '≈ 1,8 dia', 'Cálculo desta NT, indicativo · mantida a afluência de 17/12'),
+ ('Armazenamento equivalente', '70,06%', 'ANA · 17/12 · 65,49% em 06/12 (117ª)'),
+ ('GEFS · 14 dias', '≈ 81 mm', 'CEMADEN · até 01/01 · climatologia ≈ 140 mm'),
+]
+PREV = [r for r in PREV if r[2] not in ('ons',)] + [
+ ('Armazenamento equivalente', '65,49% (06/12) [117ª, O, p. 5]', 'ana', 1, '70,06% (17/12)', 'Alta de 4,6 pontos em 11 dias'),
+ ('Jaguari · volume útil', '≈ 90% (06/12) [117ª, O, p. 11]', 'ana', 1, '98,27% (17/12)', 'Praticamente cheio'),
+ ('Jaguari · afluência / defluência', 'defluência ≈ 4–6 m³/s [117ª, O, p. 11]', 'ana', 1, '97 / 8 m³/s (17/12)', 'Saldo de 89 m³/s'),
+ ('Paraibuna · volume útil', '≈ 55% (06/12) [117ª, O, p. 9]', 'ana', 1, '60,55% (17/12)', 'Em alta'),
+ ('Santa Branca · volume útil', '≈ 69% (06/12) [117ª, O, p. 10]', 'ana', 1, '78,67% (17/12)', 'Em alta'),
+ ('Funil · volume útil', '75–80%, volume de espera ~79% [117ª, O, p. 12]', 'ana', 1, '70,16% (17/12); defluência 160 m³/s', 'Abaixo do volume de espera'),
+ ('Santa Cecília · vazão natural de dezembro', '236% MLT (até 08/12) [117ª, O, p. 3]', 'ana', 1, '834 m³/s · 327% MLT', 'Dezembro ainda mais úmido que o parcial da 117ª'),
+]
+CROSS = [c for c in CROSS if not c[0].startswith('Jaguari')] + [
+ ('Jaguari: redução × mínima', 'Ambev: pede vazão reduzida no rio Jaguari até 19/12 [ofício].', 'ANA: defluência de 8 m³/s em 17/12; mínima de 4 m³/s (Res. Conjunta 1.382/2015) [A, p. 1].', 'Atenção operacional', 'Margem de redução de no máximo 4 m³/s'),
+ ('Jaguari: espaço para reter', 'ANA: 98,27% do volume útil; afluência 97 m³/s [A, p. 1].', 'Cálculo desta NT: ≈ 13,7 hm³ livres, que se esgotam em ≈ 1,8 dia com saldo de 89 m³/s.', 'Atenção operacional', 'Risco de vertimento por volta de 19/12; reduzir a defluência antecipa o vertimento'),
+ ('Transposição Jaguari–Atibainha', 'ANA: transposição PBS/SC em 0,00 m³/s em 17/12 [A, p. 1].', '117ª: até 5,13 m³/s considerado na curva de 2027 [117ª, O, p. 21].', 'Complementar', 'Bombear para o Cantareira poderia aliviar Jaguari; a confirmar com SABESP e ONS'),
+ ('Vazão natural de dezembro', 'ANA: Santa Cecília 327% MLT; Jaguari 206% MLT [A, p. 1].', 'CEMADEN: chuva de 141,6 mm até 17/12 [C, p. 3].', 'Convergência', 'Dezembro muito úmido em vazão'),
+]
+IND = IND + [
+ ('ANA','Reservatório equivalente','Volume útil','70,06','%','2026-12-17','Diário','observado','ana',1,'2.962,76 hm³'),
+ ('ANA','UHE Jaguari','Volume útil','98,27','%','2026-12-17','Diário','observado','ana',1,''),
+ ('ANA','UHE Jaguari','Vazão afluente','97','m³/s','2026-12-17','Diário','observado','ana',1,''),
+ ('ANA','UHE Jaguari','Vazão defluente','8','m³/s','2026-12-17','Diário','observado','ana',1,'Mínima de 4 m³/s (Res. Conjunta 1.382/2015)'),
+ ('ANA','Transposição PBS/SC (Jaguari–Atibainha)','Vazão transposta','0,00','m³/s','2026-12-17','Diário','observado','ana',1,''),
+ ('ANA','UHE Paraibuna','Volume útil','60,55','%','2026-12-17','Diário','observado','ana',1,'Afluência 292; defluência 33 m³/s'),
+ ('ANA','UHE Santa Branca','Volume útil','78,67','%','2026-12-17','Diário','observado','ana',1,'Afluência 70; defluência 32 m³/s'),
+ ('ANA','UHE Funil','Volume útil','70,16','%','2026-12-17','Diário','observado','ana',1,'Afluência 508; defluência 160 m³/s'),
+ ('ANA','UHE Santa Cecília','Vazão defluente para jusante','993','m³/s','2026-12-17','Diário','observado','ana',1,'Bombeamento 119 m³/s'),
+ ('ANA','UHE Pereira Passos','Vazão defluente','202','m³/s','2026-12-17','Diário','observado','ana',1,''),
+ ('ANA','UHE Ilha dos Pombos','Vazão defluente','1.557','m³/s','2026-12-17','Diário','observado','ana',1,'Afluência 1.408 m³/s'),
+ ('ANA','UHE Lajes','Volume útil','84,70','%','2026-12-17','Diário','observado','ana',1,'Defluência 56 m³/s'),
+ ('ANA','UHE Paraibuna','Vazão natural média de dezembro','195','% MLT','2026-12-17','Dezembro parcial','observado','ana',1,'156 m³/s'),
+ ('ANA','UHE Santa Branca','Vazão natural média de dezembro','192','% MLT','2026-12-17','Dezembro parcial','observado','ana',1,'176 m³/s'),
+ ('ANA','UHE Jaguari','Vazão natural média de dezembro','206','% MLT','2026-12-17','Dezembro parcial','observado','ana',1,'68 m³/s'),
+ ('ANA','UHE Funil','Vazão natural média de dezembro','212','% MLT','2026-12-17','Dezembro parcial','observado','ana',1,'572 m³/s'),
+ ('ANA','UHE Santa Cecília','Vazão natural média de dezembro','327','% MLT','2026-12-17','Dezembro parcial','observado','ana',1,'834 m³/s'),
+]
+ANNEX = [a for a in ANNEX if not a[0].startswith('Referências da 117ª')] + [
+ ('Reservatórios em 17/12/2026 — boletim ANA', ['Aproveitamento','Volume útil','Afluência (m³/s)','Defluência (m³/s)','117ª (06/12)','Fonte'],
+  lambda lk: [['Jaguari','<strong>98,27%</strong>','97','8','≈ 90%',lk('ana',1)],['Paraibuna','60,55%','292','33','≈ 55%',lk('ana',1)],
+              ['Santa Branca','78,67%','70','32','≈ 69%',lk('ana',1)],['Funil','70,16%','508','160','75–80%',lk('ana',1)],
+              ['Equivalente','<strong>70,06%</strong> (2.962,76 hm³)','—','—','65,49%',lk('ana',1)],['Transposição PBS/SC','—','—','0,00','—',lk('ana',1)]],
+  'Tempo até 100% em Jaguari (≈ 1,8 dia) é cálculo desta NT, indicativo, com volume útil de 792 hm³ (boletins mensais da ANA) e afluência constante.'),
+]
+def CATALOG(n_fig, n_cross, n_ind):
+    return ('PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari até 19/12. ANA: Jaguari em 98,27% do volume útil '
+            '(afluência 97, defluência 8 m³/s) e equivalente em 70,06% em 17/12. INPE/INMET e CEMADEN: pouca chuva até o fim de dezembro. '
+            f'{n_fig} figuras originais, {n_cross} cruzamentos e {n_ind} registros no Anexo I.')
+FOLLOW = FOLLOW + [('ONS / Axia Energia · Jaguari', 'Informar a afluência prevista e a data estimada de enchimento de Jaguari (98,27% em 17/12), a regra de vertimento e se a transposição para o Cantareira (0,00 m³/s em 17/12) pode ser usada para aliviar o reservatório durante o reparo.')]

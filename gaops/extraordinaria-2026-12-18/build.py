@@ -93,8 +93,8 @@ def build():
     final = STATUS == 'final'
     prep = STATUS == 'preparacao'
     REFS = ', '.join(f'{INI[k]} = {SOURCES[k][0]}' for k in SOURCES)
-    state = 'NT final da reunião · reunião encerrada' if final else (f'PROVISÓRIA · versão {VERSION} · reunião prevista para 18/12, às 15h, ainda não realizada' if prep else 'Versão preliminar · reunião em andamento')
-    status_note = ('NT final da reunião — versão '+VERSION+'. ' if final else ('Página provisória (versão '+VERSION+'), publicada antes da reunião a partir do ofício que a motivou, dos dados da 117ª reunião e das apresentações já recebidas (' + ', '.join(SOURCES[x][0] for x in SOURCES if x not in NOT_HOSTED) + '); as demais serão incorporadas conforme o recebimento. ') if prep else 'Versão preliminar publicada durante a reunião, a partir das apresentações recebidas (' + ', '.join(SOURCES[x][0] for x in SOURCES) + '). ') + PENDING + ' O quadro de acompanhamento traz recomendações analíticas, não deliberações. Sujeita à revisão da equipe.'
+    state = 'NT final da reunião · reunião encerrada' if final else (f'PROVISÓRIA · versão {VERSION} · reunião em andamento (18/12, 15h)' if prep else 'Versão preliminar · reunião em andamento')
+    status_note = ('NT final da reunião — versão '+VERSION+'. ' if final else ('Página provisória (versão '+VERSION+'), publicada durante a reunião a partir do ofício que a motivou, dos dados da 117ª reunião e das apresentações já recebidas (' + ', '.join(SOURCES[x][0] for x in SOURCES if x not in NOT_HOSTED) + '); as demais serão incorporadas conforme o recebimento. ') if prep else 'Versão preliminar publicada durante a reunião, a partir das apresentações recebidas (' + ', '.join(SOURCES[x][0] for x in SOURCES) + '). ') + PENDING + ' O quadro de acompanhamento traz recomendações analíticas, não deliberações. Sujeita à revisão da equipe.'
     credit = '<div aria-label="Supervisão técnica e suporte de IA" class="supervision-credit"><p class="credit-name">Supervisionado por <strong>José Aguiar de Lima Jr.</strong></p><p>Especialista em Geoprocessamento<br/>Gabinete da Superintendência de Operações e Eventos Críticos — SOE/ANA</p><p class="credit-ai">Elaboração com suporte de inteligência artificial (IA).</p></div>'
     pdfname = PDFNAME
     pdfbtn = f'<a class="button primary" download="{pdfname}" href="documentos/{pdfname}">Baixar NT completa · PDF</a>' if (W/'documentos'/pdfname).exists() else ''
@@ -134,7 +134,7 @@ def build():
       'registros':machine_rows()},ensure_ascii=False,indent=1),encoding='utf-8')
     (W/'manifesto.json').write_text(json.dumps({'publication_version':VERSION,'version':VERSION,'date':DATE_ISO,
       'status':('NT final da reunião' if final else ('Em preparação' if prep else 'Versão preliminar · reunião em andamento')),
-      **({'editorial_state':'preparation','state_label':'PROVISÓRIA — reunião ainda não realizada','edition_label':'Página provisória · versão '+VERSION} if prep else {}),
+      **({'editorial_state':'preparation','state_label':'PROVISÓRIA — reunião em andamento','edition_label':'Página provisória · versão '+VERSION} if prep else {}),
       'catalog_description':CATALOG(n,len(CROSS),len(IND)),
       'meeting':DATE_ISO+' / '+H1,'generated_at_utc':datetime.now(timezone.utc).isoformat(),
       'figure_count':n,'indicator_rows':len(IND),'indicators_csv':'indicadores.csv','indicators_json':'indicadores.json','sources':meta,'missing_sources':[],'not_hosted_sources':list(NOT_HOSTED)},ensure_ascii=False,indent=2),encoding='utf-8')
