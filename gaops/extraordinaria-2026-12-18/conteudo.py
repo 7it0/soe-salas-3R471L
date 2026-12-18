@@ -447,3 +447,46 @@ def CATALOG(n_fig, n_cross, n_ind):
             '(afluência 97, defluência 8 m³/s) e equivalente em 70,06% em 17/12. INPE/INMET e CEMADEN: pouca chuva até o fim de dezembro. '
             f'{n_fig} figuras originais, {n_cross} cruzamentos e {n_ind} registros no Anexo I.')
 FOLLOW = FOLLOW + [('ONS / Axia Energia · Jaguari', 'Informar a afluência prevista e a data estimada de enchimento de Jaguari (98,27% em 17/12), a regra de vertimento e se a transposição para o Cantareira (0,00 m³/s em 17/12) pode ser usada para aliviar o reservatório durante o reparo.')]
+
+# ===================== VERSÃO 0.4 PROVISÓRIA — só dados e pontos de atenção; quem decide =====================
+# Orientação do usuário: a NT não apresenta manobra (transposição, redução etc.) como solução ou recomendação;
+# registra os dados e o risco de vertimento como ponto de atenção. A decisão é da ANA, por regulação.
+REGULACAO = ('A decisão sobre o pedido cabe à ANA, por regulação, construída em acordo no âmbito do GAOPS e dentro dos limites '
+             'da Política Nacional de Recursos Hídricos (Lei nº 9.433/1997) e das regras de operação do sistema '
+             '(Res. Conjunta ANA/DAEE/IGAM/INEA nº 1.382/2015). Esta NT registra dados e pontos de atenção e não recomenda manobras.')
+ANA_SECTION = (ANA_SECTION[0], ANA_SECTION[1], [
+ ANA_SECTION[2][0],
+ 'Jaguari está em 98,27% do volume útil, com afluência de 97 m³/s e defluência de 8 m³/s; a transposição para o Sistema Cantareira '
+ '(PBS/SC) registra 0,00 m³/s [A, p. 1]. Com o volume útil de 792 hm³ informado nos boletins mensais da ANA, restam cerca de 13,7 hm³ '
+ 'até 100%. Com saldo de 89 m³/s (afluência menos defluência), esse espaço se esgota em cerca de 1,8 dia, ou seja, por volta de 19/12, '
+ 'se a afluência se mantiver (cálculo desta NT, indicativo). O risco de vertimento em Jaguari dentro do prazo pedido pela Ambev é '
+ 'um ponto de atenção.',
+ ] + ANA_SECTION[2][2:], ANA_SECTION[3])
+SECTIONS = [s + ([],) for s in SECTIONS_PLAN if s[0] == 'ambev'] + [ANA_SECTION, INPE_SECTION, CEMADEN_SECTION]
+
+EXEC_TITLE = 'Ambev pede redução emergencial de vazão no rio Jaguari até 19/12; Jaguari está em 98,27% do volume útil, com risco de vertimento por volta de 19/12, e a previsão é de pouca chuva até o fim de dezembro'
+EXEC_PARAS = [
+ EXEC_PARAS[0],
+ 'O boletim da ANA (situação em 17/12) mostra Jaguari em 98,27% do volume útil, com afluência de 97 m³/s e defluência de 8 m³/s, '
+ 'e a transposição para o Cantareira em 0,00 m³/s [A, p. 1]. Nesse ritmo, o reservatório chega a 100% em cerca de 1,8 dia, por volta '
+ 'de 19/12 (cálculo desta NT, indicativo, com volume útil de 792 hm³). O risco de vertimento dentro do prazo pedido é o principal ponto de atenção.',
+ 'INPE/INMET e CEMADEN convergem para pouca chuva até o fim de dezembro: o GEFS prevê cerca de 81 mm em 14 dias, abaixo da climatologia '
+ '(≈ 140 mm) [C, p. 6], e o BAM indica a semana de 23 a 29/12 abaixo da média [I, p. 9]. O MHD mostra recessão das vazões após o pico de '
+ 'meados de dezembro [C, p. 8].',
+ 'O armazenamento equivalente subiu para 70,06% em 17/12 [A, p. 1], e a vazão natural de dezembro em Santa Cecília está em 327% da MLT.',
+ REGULACAO,
+ 'Página provisória: a reunião está em andamento, e as falas e decisões só entram após o seu encerramento e aprovação.']
+CROSS_PARAS = ['Confronto dos dados recebidos até agora com o pedido da Ambev e com a 117ª. As leituras registram dados e pontos de '
+               'atenção, sem recomendar manobras. ' + REGULACAO.split(' Esta NT')[0]]
+_neutro = {
+ 'Jaguari: redução × mínima': 'Defluência de 17/12 está 4 m³/s acima da mínima',
+ 'Jaguari: espaço para reter': 'Ponto de atenção: risco de vertimento por volta de 19/12',
+}
+CROSS = [(t, a, b, k, _neutro.get(t, l)) for t, a, b, k, l in CROSS if not t.startswith('Transposição')] + [
+ ('Transposição PBS/SC (Jaguari–Atibainha)', 'ANA: 0,00 m³/s em 17/12 [A, p. 1].', '117ª: até 5,13 m³/s considerado na curva de 2027 [117ª, O, p. 21].', 'Referência', 'Registro do dado'),
+]
+FOLLOW = [
+ ('Ambev', 'Informar a vazão compatível com o reparo, o cronograma da contenção e o aviso de retorno à operação normal.'),
+ ('ONS / Axia Energia · Jaguari', 'Informar a afluência prevista, a data estimada de enchimento de Jaguari (98,27% em 17/12) e a condição de vertimento.'),
+ ('ANA', REGULACAO.split(' Esta NT')[0]),
+]
