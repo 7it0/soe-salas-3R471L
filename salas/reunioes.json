@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:20:29.938359+00:00",
+  "updated_at": "2026-12-18T17:31:06.382044+00:00",
   "scope": "Reuniões publicadas neste repositório",
   "meetings": 22,
   "basins": 8,
@@ -92,8 +92,8 @@
       "number": "2ª",
       "title": "2ª Reunião Extraordinária em 2026 do GAOPS — 18/12/2026",
       "page": "gaops/extraordinaria-2026-12-18/index.html",
-      "state": "Em preparação — aguardando apresentações",
-      "edition": "Versão 0.0 · preparação",
+      "state": "PROVISÓRIA — reunião ainda não realizada",
+      "edition": "Página provisória",
       "description": "Página provisória: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, após avaria na captação em 15/12; Jaguari perto de 90% do volume útil e da defluência mínima de 4 m³/s. Apresentações aguardadas.",
       "read_page": "gaops/extraordinaria-2026-12-18/index.html",
       "pdf": null,
