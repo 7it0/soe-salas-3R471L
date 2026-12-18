@@ -1,0 +1,28 @@
+{
+  "publication_version": "0.0",
+  "version": "0.0",
+  "date": "2026-12-18",
+  "status": "Em preparação",
+  "editorial_state": "preparation",
+  "catalog_description": "Página provisória: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, após avaria na captação em 15/12; Jaguari perto de 90% do volume útil e da defluência mínima de 4 m³/s. Apresentações aguardadas.",
+  "meeting": "2026-12-18 / 2ª Reunião Extraordinária de 2026 do GAOPS",
+  "generated_at_utc": "2026-12-18T16:08:47.550678+00:00",
+  "figure_count": 0,
+  "indicator_rows": 2,
+  "indicators_csv": "indicadores.csv",
+  "indicators_json": "indicadores.json",
+  "sources": {
+    "ambev": {
+      "institution": "Ambev S/A — Cervejaria do Vale (ofício de 16/12/2026)",
+      "filename": "AMBEV.pdf",
+      "sha256": null,
+      "pages": 1,
+      "hosted": false,
+      "note": "Ofício de usuário com dados cadastrais da empresa; citado, não hospedado nem reproduzido."
+    }
+  },
+  "missing_sources": [],
+  "not_hosted_sources": [
+    "ambev"
+  ]
+}
