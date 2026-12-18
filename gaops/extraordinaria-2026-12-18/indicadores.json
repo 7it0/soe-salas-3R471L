@@ -1,9 +1,9 @@
 {
  "schema": "soe-salas/indicadores/1.0",
  "sala": "gaops",
- "reuniao": 2,
+ "reuniao": "extraordinaria",
  "data_reuniao": "2026-12-18",
- "titulo": "2ª Reunião Extraordinária de 2026 do GAOPS",
+ "titulo": "Reunião Extraordinária do GAOPS — 18/12/2026",
  "versao": "0.0",
  "estado": "Em preparação",
  "campos": {
@@ -15,9 +15,9 @@
  },
  "registros": [
   {
-   "id": "gaops-2a-2026-12-18-001",
+   "id": "gaops-extraordinaria-2026-12-18-001",
    "sala": "gaops",
-   "reuniao": 2,
+   "reuniao": "extraordinaria",
    "data_reuniao": "2026-12-18",
    "instituicao": "Ambev",
    "local": "Rio Jaguari · captação (Jacareí/SP)",
@@ -38,9 +38,9 @@
    "observacoes": "Uma bomba submersa e outra perto de alagar"
   },
   {
-   "id": "gaops-2a-2026-12-18-002",
+   "id": "gaops-extraordinaria-2026-12-18-002",
    "sala": "gaops",
-   "reuniao": 2,
+   "reuniao": "extraordinaria",
    "data_reuniao": "2026-12-18",
    "instituicao": "Ambev",
    "local": "Rio Jaguari · captação (Jacareí/SP)",

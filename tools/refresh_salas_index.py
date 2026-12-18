@@ -47,6 +47,7 @@ def main():
             heading = soup.find('h1')
             title = heading.get_text(' ', strip=True) if heading else manifest.get('meeting', '')
             number = re.search(r'\b\d+\s*ª', title)
+            number = number.group().replace(' ', '') if number else ('Extraordinária' if 'extraordinária' in title.lower() else None)
             date = manifest.get('date', '')
             if not number or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(date)):
                 print('Not added: incomplete explicit meeting metadata:', relative, flush=True)
@@ -81,7 +82,7 @@ def main():
             description += 'Consulte a NT para o escopo e as ressalvas documentais.'
             if preparing:
                 description = manifest.get('description') or 'Apresentações aguardadas. Análises e documentos serão incorporados conforme o recebimento dos materiais.'
-            item = dict(group=group, slug=slug, date=date, number=number.group().replace(' ', ''),
+            item = dict(group=group, slug=slug, date=date, number=number,
                         title=title, page=relative, state=state, edition=edition,
                         description=manifest.get('catalog_description') or description)
             catalog.append(item)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build 2ª Reunião Extraordinária de 2026 do GAOPS — Paraíba do Sul (18/12/2026) web NT.
+"""Build Reunião Extraordinária do GAOPS — Paraíba do Sul (18/12/2026) web NT.
 Mesmo pipeline do padrão atual (regiao-sul/11a-2026-12-15), que reutiliza o CSS/JS da 13ª Pantanal.
 Conteúdo em conteudo.py.
 Usage: python3 build.py [VERSION] [andamento|final]
@@ -16,7 +16,7 @@ STYLES = ''.join(re.findall(r'<style[^>]*>.*?</style>', REF, re.S))
 SCRIPT = re.findall(r'<script>(.*?)</script>', REF, re.S)[0]
 VERSION = sys.argv[1] if len(sys.argv) > 1 else '0.1'
 STATUS = sys.argv[2] if len(sys.argv) > 2 else 'andamento'
-BASEURL = 'https://7it0.github.io/soe-salas-3R471L/gaops/2a-extraordinaria-2026-12-18/'
+BASEURL = 'https://7it0.github.io/soe-salas-3R471L/gaops/extraordinaria-2026-12-18/'
 DATE_BR = '18/12/2026'
 e = html.escape
 
@@ -35,7 +35,10 @@ def render():
             page.get_pixmap(matrix=fitz.Matrix(z, z), alpha=False).save(W/'assets'/f'{key}_{p:02d}.png')
 
 SALA_SLUG = BASEURL.rstrip('/').split('/')[-2]
-REUNIAO_NUM = re.search(r'(\d+)ª', H1).group(1)
+_m = re.search(r'(\d+)ª', H1)
+REUNIAO_NUM = _m.group(1) if _m else None   # extraordinária sem número
+REUNIAO_ID = f'{REUNIAO_NUM}a' if REUNIAO_NUM else 'extraordinaria'
+REUNIAO_VAL = int(REUNIAO_NUM) if REUNIAO_NUM else 'extraordinaria'
 
 def _num(txt):
     t = str(txt).strip().replace('≈', '').replace('~', '').replace('\u2212', '-').replace('+', '').replace('%', '').strip()
@@ -59,7 +62,7 @@ def machine_rows():
     for i, r in enumerate(IND, 1):
         v, vmin, vmax = _num(r[3])
         aprox = ('≈' in str(r[3])) or ('aproximad' in str(r[10]).lower())
-        out.append({'id': f'{SALA_SLUG}-{REUNIAO_NUM}a-{DATE_ISO}-{i:03d}', 'sala': SALA_SLUG, 'reuniao': int(REUNIAO_NUM), 'data_reuniao': DATE_ISO,
+        out.append({'id': f'{SALA_SLUG}-{REUNIAO_ID}-{DATE_ISO}-{i:03d}', 'sala': SALA_SLUG, 'reuniao': REUNIAO_VAL, 'data_reuniao': DATE_ISO,
                     'instituicao': r[0], 'local': r[1], 'indicador': r[2], 'valor': r[3], 'valor_num': v, 'valor_min': vmin, 'valor_max': vmax,
                     'aproximado': aprox, 'unidade': r[4], 'data_referencia': r[5], 'periodo': r[6], 'tipo': r[7],
                     'fonte': SOURCES[r[8]][0] if r[8] in SOURCES else r[8], 'fonte_chave': r[8], 'pagina_fonte': r[9],
@@ -123,7 +126,7 @@ def build():
         wr = csv.writer(f, delimiter=';'); wr.writerow(cols)
         fmt = lambda x: '' if x is None else (('%g' % x) if isinstance(x, float) else ('sim' if x is True else 'nao' if x is False else x))
         for m in machine_rows(): wr.writerow([fmt(m[c]) for c in cols])
-    (W/'indicadores.json').write_text(json.dumps({'schema':'soe-salas/indicadores/1.0','sala':SALA_SLUG,'reuniao':int(REUNIAO_NUM),'data_reuniao':DATE_ISO,
+    (W/'indicadores.json').write_text(json.dumps({'schema':'soe-salas/indicadores/1.0','sala':SALA_SLUG,'reuniao':REUNIAO_VAL,'data_reuniao':DATE_ISO,
       'titulo':H1,'versao':VERSION,'estado':('NT final da reunião' if final else ('Em preparação' if prep else 'Versão preliminar · reunião em andamento')),
       'campos':{'valor':'texto como na fonte','valor_num':'número com ponto decimal (vazio se não numérico ou faixa)','valor_min/valor_max':'limites de faixas; iguais a valor_num em valores simples',
                 'aproximado':'true quando lido de gráfico ou mapa','tipo':'observado | previsao | simulacao | indice_diagnostico | historico | restricao | cadastro'},
