@@ -4,8 +4,8 @@
  "reuniao": 12,
  "data_reuniao": "2026-12-18",
  "titulo": "12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico da Região Hidrográfica do Paraná",
- "versao": "0.2",
- "estado": "Versão preliminar · reunião em andamento",
+ "versao": "1.0",
+ "estado": "NT final da reunião",
  "campos": {
   "valor": "texto como na fonte",
   "valor_num": "número com ponto decimal (vazio se não numérico ou faixa)",

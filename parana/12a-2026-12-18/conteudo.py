@@ -1,7 +1,7 @@
 """Conteúdo editorial da 12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico da Região Hidrográfica do Paraná (18/12/2026, 10h).
 Reunião anterior: parana/11a-2026-11-26/ (padrão antigo, NT final 2.0 com PDF; sem deliberações formais registradas; sem simulação do ONS).
 Layout e regras em build.py (padrão build.py + conteudo.py). Páginas = páginas físicas dos PDFs, contadas desde 1.
-Versão 0.1 com INMET/INPE, CEMADEN e ONS."""
+Versão 0.1 com INMET/INPE, CEMADEN e ONS; 0.2 com notas "Como ler"; 1.0 final com PDF."""
 
 DATE_ISO = '2026-12-18'
 DATE_LONG = '18 de dezembro de 2026'
@@ -9,7 +9,7 @@ H1 = '12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico da Reg
 LEAD = 'Nota Técnica — Região Hidrográfica do Paraná'
 PAGE_TITLE = 'Paraná · 12ª Sala de Acompanhamento · Nota Técnica'
 META_DESC = '12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico da Região Hidrográfica do Paraná, 18/12/2026: Nota Técnica web com as apresentações das instituições.'
-PDFNAME = 'NT_Parana_12a_18-12-2026.pdf'
+PDFNAME = 'NT_Parana_12a_18-12-2026_FINAL.pdf'
 YOUTUBE = '<a href="https://www.youtube.com/@anagovbr" target="_blank" rel="noopener">canal da ANA no YouTube</a>'
 
 SOURCES = {
@@ -20,7 +20,7 @@ SOURCES = {
 NOT_HOSTED = {}
 INI = {'inmet': 'I', 'inpe': 'I', 'cemaden': 'C', 'ons': 'O', 'sgb': 'S', 'ana': 'A'}
 NAVL = {'inmet': 'INMET/INPE', 'inpe': 'INPE', 'cemaden': 'CEMADEN', 'ons': 'ONS', 'sgb': 'SGB', 'ana': 'ANA'}
-PENDING = 'Discussão oral, decisões e encerramento ainda não registrados.'
+PENDING = 'Reunião encerrada. Segundo a supervisão, não houve falas que modificassem o conteúdo apresentado nem deliberações formais. As observações da reunião sobre a clareza das legendas foram incorporadas como notas "Como ler" junto às figuras. Apresentações recebidas: INMET/INPE, CEMADEN e ONS.'
 
 SECTIONS = [
  ('inmet', 'INMET/INPE — chuva observada, previsão de curto prazo e prognóstico JFM/2027', [
