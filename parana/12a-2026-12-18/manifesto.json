@@ -1,0 +1,38 @@
+{
+  "publication_version": "0.1",
+  "version": "0.1",
+  "date": "2026-12-18",
+  "status": "Versão preliminar · reunião em andamento",
+  "catalog_description": "INMET/INPE, CEMADEN e ONS: dezembro chuvoso (173,3 mm até 17/12), Água Vermelha de 37% para 62% do volume útil e Paranaíba em 79% da MLT, com Itumbiara em seca severa no índice chuva–vazão. 46 figuras originais, 15 cruzamentos e 111 registros no Anexo I.",
+  "meeting": "2026-12-18 / 12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico da Região Hidrográfica do Paraná",
+  "generated_at_utc": "2026-12-18T13:01:56.749316+00:00",
+  "figure_count": 46,
+  "indicator_rows": 111,
+  "indicators_csv": "indicadores.csv",
+  "indicators_json": "indicadores.json",
+  "sources": {
+    "inmet": {
+      "institution": "INMET/INPE",
+      "filename": "REUNIAO_ANA_Parana_18122026.pptx 1.pdf",
+      "sha256": "2b8104076fa49ad76ab299c9c288567f3348a654ce03093afc54baea7b665321",
+      "pages": 14,
+      "bytes": 3102979
+    },
+    "cemaden": {
+      "institution": "CEMADEN",
+      "filename": "Apres. CEMADEN Paraná-1812226 1.pdf",
+      "sha256": "54bafb436339084c4202eb6b7c37efd7a36e95f16e57bebd6ac7145d7918e7e1",
+      "pages": 23,
+      "bytes": 5949002
+    },
+    "ons": {
+      "institution": "ONS",
+      "filename": "Apresentação ONS_Bacia do rio Paraná-20261218 1.pdf",
+      "sha256": "d25802c84ba1ede422ffff3b3fa631cae6a339790f5440f1fec8bf70abcce3af",
+      "pages": 39,
+      "bytes": 4508256
+    }
+  },
+  "missing_sources": [],
+  "not_hosted_sources": []
+}
