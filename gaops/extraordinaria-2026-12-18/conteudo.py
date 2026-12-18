@@ -350,3 +350,12 @@ def CATALOG(n_fig, n_cross, n_ind):
     return ('PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12. INPE/INMET e CEMADEN: '
             '141,6 mm na bacia até 17/12, GEFS com ≈ 81 mm em 14 dias (abaixo da climatologia) e vazões em recessão após o pico de meados de dezembro. '
             f'{n_fig} figuras originais, {n_cross} cruzamentos e {n_ind} registros no Anexo I.')
+
+# ===================== SP Águas (participação confirmada; aguardando material) =====================
+INI['spaguas'] = 'SP'; NAVL['spaguas'] = 'SP Águas'
+SPAGUAS_PLAN = ('spaguas', 'SP Águas — outorga e usos no rio Jaguari (trecho paulista)', [
+ 'A preencher com o material ou as falas aprovadas da SP Águas (antigo DAEE): outorga da captação da Ambev no rio Jaguari '
+ '(vazão outorgada e ponto), outros usuários no trecho a jusante da UHE Jaguari, posição do órgão gestor sobre a redução '
+ 'temporária e anuência prevista no art. 1º, §2º, e no art. 4º da Res. Conjunta 1.382/2015.'])
+# Para ativar quando chegar o PDF: SOURCES['spaguas'] = ('SP Águas', '<arquivo>.pdf') e
+# SECTIONS.insert(1, SPAGUAS_PLAN + ([(página, título, legenda), ...],)). Falas só com OK.
