@@ -1,4 +1,4 @@
-"""Conteúdo editorial da Reunião Extraordinária do GAOPS — Paraíba do Sul (18/12/2026).
+"""Conteúdo editorial da 2ª Reunião Extraordinária em 2026 do GAOPS — Paraíba do Sul (18/12/2026).
 Motivo: ofício da Ambev S/A — Cervejaria do Vale (Estrada do Jaguari, km 12, Jacareí/SP) pedindo redução emergencial
 de vazão no rio Jaguari até 19/12 (balsa flutuante da captação danificada na madrugada de 15/12). Não publicar o CNPJ.
 Reunião de referência: gaops/117a-2026-12-08/ (edição 0.2; final 1.0 pendente).
@@ -8,12 +8,12 @@ Layout e regras em build.py. Páginas = páginas físicas dos PDFs, contadas des
 
 DATE_ISO = '2026-12-18'
 DATE_LONG = '18 de dezembro de 2026'
-H1 = 'Reunião Extraordinária do GAOPS — 18/12/2026'
+H1 = '2ª Reunião Extraordinária em 2026 do GAOPS — 18/12/2026'
 LEAD = 'Nota Técnica — Paraíba do Sul'
-PAGE_TITLE = 'Paraíba do Sul · Reunião Extraordinária do GAOPS (18/12/2026) · Nota Técnica'
-META_DESC = ('Reunião Extraordinária do GAOPS (Paraíba do Sul), 18/12/2026: pedido da Ambev de redução '
+PAGE_TITLE = 'Paraíba do Sul · 2ª Reunião Extraordinária em 2026 do GAOPS (18/12/2026) · Nota Técnica'
+META_DESC = ('2ª Reunião Extraordinária em 2026 do GAOPS (Paraíba do Sul), 18/12/2026: pedido da Ambev de redução '
              'emergencial de vazão no rio Jaguari (Jacareí/SP) até 19/12 para reparo da captação. Nota Técnica web com as apresentações das instituições.')
-PDFNAME = 'NT_GAOPS_Extraordinaria_18-12-2026.pdf'
+PDFNAME = 'NT_GAOPS_2a_Extraordinaria_2026_18-12-2026.pdf'
 YOUTUBE = '<a href="https://www.youtube.com/@anagovbr" target="_blank" rel="noopener">canal da ANA no YouTube</a>'
 
 # chave -> (instituição, nome original). Só entram as apresentações efetivamente recebidas.
@@ -57,7 +57,7 @@ SECTIONS = [s + ([],) for s in SECTIONS_PLAN if s[0] in SOURCES]   # figuras ent
 
 EXEC_TITLE = 'TODO: manchete após as apresentações (pedido da AMBEV, redução aprovada ou não, prazo)'
 EXEC_PARAS = [
- 'A Reunião Extraordinária do GAOPS de 18/12/2026 foi convocada para avaliar o pedido emergencial da Ambev (Cervejaria do Vale, '
+ 'A 2ª Reunião Extraordinária em 2026 do GAOPS (18/12/2026) foi convocada para avaliar o pedido emergencial da Ambev (Cervejaria do Vale, '
  'Jacareí/SP) de redução da vazão no rio Jaguari até 19/12. A balsa flutuante da captação foi danificada em 15/12, com risco '
  'de parada geral da cervejaria [ofício da Ambev].',
  'Na 117ª reunião, a UHE Jaguari estava em cerca de 90% do volume útil (06/12), em alta contínua desde setembro, com defluência '
@@ -73,7 +73,7 @@ METRICS = [
 ]
 
 COMP_TITLE = 'Comparação com a 117ª reunião (08/12/2026) — previsto × observado'
-COMP_HEAD = ['Indicador', '117ª · 08/12', 'Extraordinária · 18/12', 'Leitura']
+COMP_HEAD = ['Indicador', '117ª · 08/12', '2ª Extraordinária · 18/12', 'Leitura']
 # (indicador, valor 117ª, chave fonte atual, página, valor atual, leitura). Linha só aparece com valor atual.
 PREV = [
  ('Armazenamento equivalente', '65,49% (06/12) [117ª, O, p. 5]', 'ons', None, '', ''),
