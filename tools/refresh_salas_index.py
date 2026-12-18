@@ -96,6 +96,8 @@ def main():
     html = index.read_text(encoding='utf-8')
     today = datetime.now(ZoneInfo('America/Sao_Paulo')).strftime('%d/%m/%Y')
     html = html.replace('inventariadas em 29/10/2026', 'índice atualizado em ' + today)
+    # Destaque da palavra "Extraordinária" nos títulos dos cartões (pedido da supervisão, 18/12/2026).
+    html = re.sub(r'(<h3>[^<]*?)Extraordinária', lambda m: m.group(1) + '<strong style="text-decoration:underline;text-underline-offset:3px">Extraordinária</strong>', html)
     index.write_text(html, encoding='utf-8')
     records = json.loads((ROOT / 'salas/reunioes.json').read_text(encoding='utf-8'))['records']
     gaops = [item for item in records if item['page'] == 'gaops/116a-2026-11-10/index.html']
