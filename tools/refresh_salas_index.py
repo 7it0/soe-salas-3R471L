@@ -59,8 +59,8 @@ def main():
             version = str(manifest.get('version', '')).strip()
             preparing = manifest.get('editorial_state') == 'preparation' or 'em preparação' in editorial
             if preparing:
-                state = 'Em preparação — aguardando apresentações'
-                edition = ('Versão ' + version + ' · preparação') if version else 'Edição em preparação'
+                state = manifest.get('state_label') or 'Em preparação — aguardando apresentações'
+                edition = manifest.get('edition_label') or (('Versão ' + version + ' · preparação') if version else 'Edição em preparação')
             elif 'nt final' in editorial:
                 state = 'NT final da reunião'
                 edition = 'Versão ' + version if version else 'Versão final'

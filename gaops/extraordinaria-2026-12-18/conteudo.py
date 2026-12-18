@@ -9,7 +9,7 @@ Layout e regras em build.py. Páginas = páginas físicas dos PDFs, contadas des
 DATE_ISO = '2026-12-18'
 DATE_LONG = '18 de dezembro de 2026'
 H1 = '2ª Reunião Extraordinária em 2026 do GAOPS — 18/12/2026'
-LEAD = 'Nota Técnica — Paraíba do Sul'
+LEAD = 'Nota Técnica PROVISÓRIA — Paraíba do Sul'
 PAGE_TITLE = 'Paraíba do Sul · 2ª Reunião Extraordinária em 2026 do GAOPS (18/12/2026) · Nota Técnica'
 META_DESC = ('2ª Reunião Extraordinária em 2026 do GAOPS (Paraíba do Sul), 18/12/2026: pedido da Ambev de redução '
              'emergencial de vazão no rio Jaguari (Jacareí/SP) até 19/12 para reparo da captação. Nota Técnica web com as apresentações das instituições.')
