@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:35:24.190852+00:00",
+  "updated_at": "2026-12-18T18:03:15.903461+00:00",
   "scope": "Reuniões publicadas neste repositório",
   "meetings": 22,
   "basins": 8,
@@ -93,8 +93,8 @@
       "title": "2ª Reunião Extraordinária em 2026 do GAOPS — 18/12/2026",
       "page": "gaops/extraordinaria-2026-12-18/index.html",
       "state": "PROVISÓRIA — reunião ainda não realizada",
-      "edition": "Página provisória · versão 0.1",
-      "description": "PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, com Jaguari perto de 90% do volume útil (117ª). INPE/INMET: dezembro perto da normal até 17/12 e semana 23–29/12 abaixo da média. 9 figuras originais, 10 cruzamentos e 17 registros no Anexo I.",
+      "edition": "Página provisória · versão 0.2",
+      "description": "PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12. INPE/INMET e CEMADEN: 141,6 mm na bacia até 17/12, GEFS com ≈ 81 mm em 14 dias (abaixo da climatologia) e vazões em recessão após o pico de meados de dezembro. 18 figuras originais, 16 cruzamentos e 30 registros no Anexo I.",
       "read_page": "gaops/extraordinaria-2026-12-18/index.html",
       "pdf": null,
       "csv": "gaops/extraordinaria-2026-12-18/indicadores.csv",
