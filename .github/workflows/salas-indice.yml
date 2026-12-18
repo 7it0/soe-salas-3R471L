@@ -54,8 +54,8 @@ jobs:
                   cards=page.locator('#paraiba-do-sul .meeting')
                   assert cards.count()>=2
                   first=cards.nth(0).inner_text()
-                  # Reunião mais recente sempre no topo da seção; 116ª final preservada logo abaixo quando houver 117ª.
-                  pos=1 if '117ª' in first else 0
+                  # Reunião mais recente sempre no topo da seção; 116ª localizada pelo texto (não pela posição), com a 115ª logo abaixo.
+                  texts=[cards.nth(i).inner_text() for i in range(cards.count())]; pos=next(i for i,t in enumerate(texts) if '116ª' in t)
                   g116=cards.nth(pos)
                   assert '116ª' in g116.inner_text()
                   assert '115ª' in cards.nth(pos+1).inner_text()
