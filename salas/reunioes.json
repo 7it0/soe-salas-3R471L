@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T13:10:21.099330+00:00",
+  "updated_at": "2026-12-18T13:03:50.216895+00:00",
   "scope": "Reuniões publicadas neste repositório",
-  "meetings": 20,
+  "meetings": 21,
   "basins": 8,
   "hosted_pdfs": 14,
   "records": [
@@ -116,6 +116,22 @@
       "csv": "parana/11a-2026-11-26/indicadores.csv",
       "annex": "parana/11a-2026-11-26/index.html#anexo-i",
       "date_br": "26/11/2026"
+    },
+    {
+      "group": "Paraná · Região Hidrográfica",
+      "slug": "parana",
+      "date": "2026-12-18",
+      "number": "12ª",
+      "title": "12ª Reunião em 2026 da Sala de Acompanhamento do Sistema Hídrico da Região Hidrográfica do Paraná",
+      "page": "parana/12a-2026-12-18/index.html",
+      "state": "Versão preliminar · reunião em andamento",
+      "edition": "Versão 0.1",
+      "description": "INMET/INPE, CEMADEN e ONS: dezembro chuvoso (173,3 mm até 17/12), Água Vermelha de 37% para 62% do volume útil e Paranaíba em 79% da MLT, com Itumbiara em seca severa no índice chuva–vazão. 46 figuras originais, 15 cruzamentos e 111 registros no Anexo I.",
+      "read_page": "parana/12a-2026-12-18/index.html",
+      "pdf": null,
+      "csv": "parana/12a-2026-12-18/indicadores.csv",
+      "annex": "parana/12a-2026-12-18/index.html#anexo-i",
+      "date_br": "18/12/2026"
     },
     {
       "group": "Paranapanema",
