@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T14:17:59.566507+00:00",
+  "updated_at": "2026-12-18T16:14:53.065046+00:00",
   "scope": "Reuniões publicadas neste repositório",
-  "meetings": 21,
+  "meetings": 22,
   "basins": 8,
   "hosted_pdfs": 15,
   "records": [
@@ -84,6 +84,22 @@
       "csv": "gaops/117a-2026-12-08/indicadores.csv",
       "annex": "gaops/117a-2026-12-08/index.html#anexo-i",
       "date_br": "08/12/2026"
+    },
+    {
+      "group": "Paraíba do Sul · GAOPS",
+      "slug": "paraiba-do-sul",
+      "date": "2026-12-18",
+      "number": "2ª",
+      "title": "2ª Reunião Extraordinária de 2026 do GAOPS",
+      "page": "gaops/2a-extraordinaria-2026-12-18/index.html",
+      "state": "Em preparação — aguardando apresentações",
+      "edition": "Versão 0.0 · preparação",
+      "description": "Página provisória: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, após avaria na captação em 15/12; Jaguari perto de 90% do volume útil e da defluência mínima de 4 m³/s. Apresentações aguardadas.",
+      "read_page": "gaops/2a-extraordinaria-2026-12-18/index.html",
+      "pdf": null,
+      "csv": "gaops/2a-extraordinaria-2026-12-18/indicadores.csv",
+      "annex": "gaops/2a-extraordinaria-2026-12-18/index.html#anexo-i",
+      "date_br": "18/12/2026"
     },
     {
       "group": "Paraná · Região Hidrográfica",
