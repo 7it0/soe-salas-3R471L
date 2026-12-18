@@ -260,3 +260,93 @@ def CATALOG(n_fig, n_cross, n_ind):
     return ('PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, com Jaguari perto de 90% do '
             'volume útil (117ª). INPE/INMET: dezembro perto da normal até 17/12 e semana 23–29/12 abaixo da média. '
             f'{n_fig} figuras originais, {n_cross} cruzamentos e {n_ind} registros no Anexo I.')
+
+# ===================== VERSÃO 0.2 PROVISÓRIA — CEMADEN recebido =====================
+SOURCES = {'ambev': SOURCES['ambev'], 'inpe': SOURCES['inpe'], 'cemaden': ('CEMADEN', 'Apres._CEMADEN_Paraiba_do_Sul-181226_vf.pdf')}
+PENDING = 'Apresentação do ONS e das demais instituições, discussão, decisões e encerramento ainda não registrados.'
+CEMADEN_SECTION = ('cemaden', 'CEMADEN — chuva observada, previsão de 14 dias, vazões previstas e sazonal', [
+ 'Na bacia, choveu 141,6 mm de 01 a 17/12 e 552,0 mm desde 01/10, com 18,9 mm só em 17/12 [C, p. 3]. A lâmina indica “116% da MLT”, '
+ 'que corresponde a 552,0 mm divididos pela climatologia de outubro a dezembro completa (476,0 mm), embora os dados cheguem só a 17/12. '
+ 'Em dezembro, os 141,6 mm equivalem a 67% da climatologia do mês inteiro (211,3 mm), ou a cerca de 122% da climatologia proporcional '
+ 'a 17 dias (cálculo desta NT, indicativo) [C, p. 3]. O mapa de 02 a 17/12 mostra anomalia positiva em quase toda a bacia, '
+ 'mais forte no trecho paulista [C, p. 2].',
+ 'O GEFS (rodada de 18/12, 00 UTC) prevê cerca de 81 mm na média da bacia em 14 dias (até 01/01), abaixo da climatologia do período '
+ '(cerca de 140 mm). O acumulado previsto chega a cerca de 23 mm até 20/12 e 44 mm até 24/12 (leitura aproximada do gráfico) [C, p. 6]. '
+ 'Na primeira semana (18 a 25/12), a chuva fica entre 30 e 80 mm, com anomalia próxima da normal no alto curso e negativa no médio e '
+ 'baixo curso. Na segunda semana (26/12 a 01/01), a anomalia é negativa em quase toda a bacia [C, pp. 4–5]. Para 01 a 18/01, o CFS '
+ 'indica chuva abaixo da média no Sudeste no início de janeiro, enquanto o ECMWF não mostra sinal significativo sobre a bacia [C, p. 7].',
+ 'O modelo hidrológico MHD (16/12/2026 a 15/01/2027) mostra um pico de vazão natural por volta de 17 a 19/12 em Funil (≈ 800 m³/s), '
+ 'Santa Cecília (≈ 1.050 m³/s), Paraibuna (≈ 250 m³/s) e Ilha dos Pombos, seguido de recessão até o início de janeiro. Em Santa Cecília, '
+ 'a mediana cai para cerca de 450 a 500 m³/s e se mantém acima da média climatológica (leitura aproximada dos gráficos) [C, p. 8]. '
+ 'O painel não inclui Jaguari, onde fica a captação da Ambev.',
+ 'Para janeiro–março de 2027, os conjuntos C3S, NMME e WMO não mostram sinal claro de chuva sobre a bacia [C, p. 9]. O GloFAS indica '
+ 'vazões acima do normal (percentis 75–90) em dezembro na bacia e vazões na faixa média em janeiro e fevereiro [C, p. 10]. '
+ 'A lâmina final traz a data de 15/12/2026, enquanto a capa é de 18/12/2026 [C, pp. 1, 11].'],
+ [(2,'Chuva acumulada e anomalia — 02 a 17/12/2026','Bacia destacada na elipse. Como ler: no mapa da direita, azul = chuva acima da média e laranja = abaixo, em mm.'),
+  (3,'Evolução mensal da chuva na bacia — desde dezembro de 2024','Barras: chuva mensal; linha: climatologia 2001–2024. Dezembro parcial (até 17/12) com 141,6 mm. O “116% da MLT” usa a climatologia de out–dez completa.'),
+  (4,'GEFS — chuva prevista na primeira semana (18 a 25/12)','Acumulado (esquerda) e anomalia (direita). Anomalia próxima da normal no alto curso e negativa no médio e baixo curso.'),
+  (5,'GEFS — chuva prevista na segunda semana (26/12 a 01/01)','Anomalia negativa em quase toda a bacia.'),
+  (6,'GEFS — chuva acumulada prevista em 14 dias na bacia (rodada de 18/12)','Linha preta: média do conjunto (≈ 81 mm até 01/01); linha azul: climatologia (≈ 140 mm). Linhas pontilhadas: membros do conjunto.'),
+  (7,'Tendência para a 3ª e a 4ª semanas — CFS e ECMWF','CFS com chuva abaixo da média no Sudeste no início de janeiro; ECMWF sem sinal significativo na bacia. Como ler: marrom/laranja = abaixo da média; verde = acima; branco = sem sinal.'),
+  (8,'MHD — previsão subsazonal de vazão natural, 16/12/2026 a 15/01/2027','Pico por volta de 17–19/12 e recessão até janeiro em Funil, Santa Cecília, Paraibuna e Ilha dos Pombos. Linha verde: observado; azul: mediana prevista; faixas cinza: conjunto ECMWF-S2S.'),
+  (9,'Previsão sazonal multimodelo de chuva — JFM 2027 (C3S, NMME, WMO)','Sem sinal claro sobre a bacia. Como ler: verde = tercil acima da normal; marrom/amarelo = abaixo; branco = sem categoria dominante.'),
+  (10,'GloFAS — previsão sazonal de vazões naturais (dezembro a fevereiro)','Dezembro acima do normal na bacia (azul-claro: percentis 75–90); janeiro e fevereiro na faixa média (cinza). A intensidade da cor indica a incerteza.')])
+SECTIONS = [s + ([],) for s in SECTIONS_PLAN if s[0] == 'ambev'] + [INPE_SECTION, CEMADEN_SECTION]
+
+EXEC_TITLE = 'Ambev pede redução emergencial de vazão no rio Jaguari até 19/12; INPE e CEMADEN preveem pouca chuva até o fim de dezembro e vazões em recessão após o pico de meados do mês'
+EXEC_PARAS = EXEC_PARAS[:2] + [
+ 'INPE/INMET e CEMADEN convergem: dezembro, até 17/12, está perto ou acima da normal na bacia (141,6 mm) [C, p. 3; I, p. 4], e as '
+ 'previsões indicam pouca chuva no período do pedido e no restante do mês. O GEFS prevê cerca de 81 mm em 14 dias, abaixo da '
+ 'climatologia (≈ 140 mm) [C, p. 6], e o BAM indica a semana de 23 a 29/12 abaixo da média [I, p. 9].',
+ 'O MHD do CEMADEN mostra um pico de vazão natural por volta de 17 a 19/12, seguido de recessão até janeiro [C, p. 8]. O pico coincide com '
+ 'o período da avaria na captação (15/12) e reforça a leitura de que a vazão no rio deve cair nos próximos dias. O painel não inclui Jaguari, '
+ 'e a operação do reservatório depende do ONS, cuja apresentação ainda não foi recebida.',
+ 'Página provisória: a reunião ainda não aconteceu, e as falas e decisões só entram após o encerramento.']
+METRICS = [
+ ('Prazo pedido', 'até 19/12', 'Ambev · ofício de 16/12 · vazão pretendida não informada'),
+ ('Chuva na bacia · 01–17/12', '141,6 mm', 'CEMADEN · climatologia de dezembro 211,3 mm'),
+ ('GEFS · 14 dias', '≈ 81 mm', 'CEMADEN · até 01/01 · climatologia ≈ 140 mm'),
+ ('UHE Jaguari · volume útil', '≈ 90%', '117ª · ONS · 06/12 · leitura do gráfico'),
+]
+PREV = [r for r in PREV if r[2] != 'cemaden'] + [
+ ('GEFS · 14 dias', '≈ 181 mm até 22/12, acima da climatologia (~140 mm) [117ª, C]', 'cemaden', 6, '≈ 81 mm até 01/01, abaixo da climatologia (~140 mm)', 'Mudança de sinal: chuva prevista caiu; janelas não coincidem'),
+ ('MHD · Santa Cecília', '≈ 600–700 m³/s até 04/01 [117ª, C, p. 13]', 'cemaden', 8, 'pico ≈ 1.050 m³/s em 17–19/12; ≈ 450–500 m³/s no início de janeiro', 'Pico maior que o previsto; recessão mais forte em janeiro'),
+ ('Chuva desde 01/10', '—', 'cemaden', 3, '552,0 mm (116% da climatologia out–dez completa)', 'Percentual usa a climatologia do trimestre inteiro'),
+]
+CROSS = [c for c in CROSS if c[0] != 'Anomalias set–nov: dois registros'] + [
+ ('Anomalias set–nov: dois registros', 'INPE: caixas dos mapas +112,4 / +93,0 / +44,9 mm [I, p. 3].', 'INPE: série MERGE da bacia ≈ +112 / +100 / +38 mm [I, p. 5].', 'Divergência documental', 'A caixa de dezembro (141,5 mm) coincide com o valor da bacia do CEMADEN (141,6 mm), o que sugere que as caixas se referem à bacia; confirmar'),
+ ('Chuva de dezembro', 'INPE: 141,5 mm, anomalia +27,2 mm (até 17/12) [I, p. 4].', 'CEMADEN: 141,6 mm (01–17/12); climatologia do mês 211,3 mm [C, p. 3].', 'Convergência', 'Mesmo acumulado nas duas fontes'),
+ ('Base do “116% da MLT”', 'CEMADEN: 552,0 mm de 01/10 a 17/12 [C, p. 3].', 'Climatologia out–dez completa: 476,0 mm [C, p. 3].', 'Divergência documental', 'Percentual compara 78 dias com os 92 dias do trimestre; confirmar a base com o CEMADEN'),
+ ('Chuva prevista até o fim de dezembro', 'INPE: BAM com 23–29/12 abaixo da média [I, p. 9].', 'CEMADEN: GEFS ≈ 81 mm em 14 dias, abaixo da climatologia; 2ª semana negativa [C, pp. 5–6].', 'Convergência', 'Fim de dezembro mais seco que o normal'),
+ ('Vazões após a avaria', 'Ambev: avaria em 15/12 atribuída às oscilações do rio [ofício].', 'CEMADEN: pico de vazão natural por volta de 17–19/12, seguido de recessão [C, p. 8].', 'Complementar', 'Vazões tendem a cair nos próximos dias; MHD não inclui Jaguari'),
+ ('Tendência para janeiro', 'CFS: abaixo da média no Sudeste no início de janeiro [C, p. 7].', 'ECMWF: sem sinal significativo na bacia [C, p. 7].', 'Atenção operacional', 'Modelos divergem'),
+ ('Datas da apresentação', 'CEMADEN: capa de 18/12/2026 [C, p. 1].', 'CEMADEN: lâmina final de 15/12/2026 [C, p. 11].', 'Divergência documental', 'Provável reaproveitamento da lâmina; sem efeito nos dados'),
+]
+IND = IND + [
+ ('CEMADEN','Bacia do Paraíba do Sul','Precipitação acumulada','141,6','mm','2026-12-17','01 a 17/12','observado','cemaden',3,'Climatologia de dezembro 211,3 mm'),
+ ('CEMADEN','Bacia do Paraíba do Sul','Precipitação acumulada','552,0','mm','2026-12-17','01/10 a 17/12','observado','cemaden',3,'Climatologia out–dez completa 476,0 mm'),
+ ('CEMADEN','Bacia do Paraíba do Sul','Precipitação diária','18,9','mm','2026-12-17','Diário','observado','cemaden',3,''),
+ ('CEMADEN','Bacia do Paraíba do Sul','Precipitação desde 01/10 em % da climatologia','116','% MLT','2026-12-17','01/10 a 17/12','observado','cemaden',3,'Base: climatologia out–dez completa (476,0 mm)'),
+ ('CEMADEN','Bacia do Paraíba do Sul','Climatologia de dezembro','211,3','mm','2026-12','2001–2024','historico','cemaden',3,''),
+ ('CEMADEN','Bacia do Paraíba do Sul','Chuva prevista GEFS (média do conjunto)','≈ 81','mm','2026-12-18','18/12 a 01/01','previsao','cemaden',6,'Climatologia ≈ 140 mm; leitura aproximada'),
+ ('CEMADEN','Bacia do Paraíba do Sul','Chuva prevista GEFS até 20/12','≈ 23','mm','2026-12-18','18 a 20/12','previsao','cemaden',6,'Leitura aproximada do gráfico'),
+ ('CEMADEN','UHE Santa Cecília','Vazão natural mediana prevista — pico (MHD)','≈ 1.050','m³/s','2026-12-16','17 a 19/12','previsao','cemaden',8,'Leitura aproximada do gráfico'),
+ ('CEMADEN','UHE Santa Cecília','Vazão natural mediana prevista — início de janeiro (MHD)','450 a 500','m³/s','2026-12-16','01 a 15/01','previsao','cemaden',8,'Leitura aproximada; acima da média climatológica'),
+ ('CEMADEN','UHE Funil','Vazão natural mediana prevista — pico (MHD)','≈ 800','m³/s','2026-12-16','17 a 19/12','previsao','cemaden',8,'Leitura aproximada do gráfico'),
+ ('CEMADEN','UHE Paraibuna','Vazão natural mediana prevista — pico (MHD)','≈ 250','m³/s','2026-12-16','17 a 19/12','previsao','cemaden',8,'Leitura aproximada do gráfico'),
+ ('CEMADEN','Bacia do Paraíba do Sul','Categoria de vazão GloFAS — dezembro','acima (percentis 75–90)','categoria','2026-12','Dezembro','previsao','cemaden',10,''),
+ ('CEMADEN','Bacia do Paraíba do Sul','Categoria de vazão GloFAS — janeiro e fevereiro','média (percentis 25–75)','categoria','2027-01','Jan–fev','previsao','cemaden',10,''),
+]
+ANNEX = ANNEX + [
+ ('CEMADEN — chuva e vazões', ['Item','Valor','Período','Fonte'],
+  lambda lk: [['Chuva na bacia','141,6 mm (clim. dezembro 211,3 mm)','01–17/12',lk('cemaden',3)],
+              ['Chuva desde 01/10','552,0 mm · “116% da MLT” (base out–dez completa, 476,0 mm)','01/10–17/12',lk('cemaden',3)],
+              ['GEFS 14 dias','≈ 81 mm (clim. ≈ 140 mm)','18/12–01/01',lk('cemaden',6)],
+              ['MHD Santa Cecília','pico ≈ 1.050 m³/s; ≈ 450–500 m³/s em janeiro','16/12–15/01',lk('cemaden',8)],
+              ['GloFAS','dez acima; jan–fev média','dez–fev',lk('cemaden',10)]],
+  'Leituras de gráfico marcadas com ≈. Rateios desta NT não entram no CSV como dado da fonte.'),
+]
+def CATALOG(n_fig, n_cross, n_ind):
+    return ('PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12. INPE/INMET e CEMADEN: '
+            '141,6 mm na bacia até 17/12, GEFS com ≈ 81 mm em 14 dias (abaixo da climatologia) e vazões em recessão após o pico de meados de dezembro. '
+            f'{n_fig} figuras originais, {n_cross} cruzamentos e {n_ind} registros no Anexo I.')

@@ -1,16 +1,16 @@
 {
-  "publication_version": "0.1",
-  "version": "0.1",
+  "publication_version": "0.2",
+  "version": "0.2",
   "date": "2026-12-18",
   "status": "Em preparação",
   "editorial_state": "preparation",
   "state_label": "PROVISÓRIA — reunião ainda não realizada",
-  "edition_label": "Página provisória · versão 0.1",
-  "catalog_description": "PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, com Jaguari perto de 90% do volume útil (117ª). INPE/INMET: dezembro perto da normal até 17/12 e semana 23–29/12 abaixo da média. 9 figuras originais, 10 cruzamentos e 17 registros no Anexo I.",
+  "edition_label": "Página provisória · versão 0.2",
+  "catalog_description": "PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12. INPE/INMET e CEMADEN: 141,6 mm na bacia até 17/12, GEFS com ≈ 81 mm em 14 dias (abaixo da climatologia) e vazões em recessão após o pico de meados de dezembro. 18 figuras originais, 16 cruzamentos e 30 registros no Anexo I.",
   "meeting": "2026-12-18 / 2ª Reunião Extraordinária em 2026 do GAOPS — 18/12/2026",
-  "generated_at_utc": "2026-12-18T17:34:03.122426+00:00",
-  "figure_count": 9,
-  "indicator_rows": 17,
+  "generated_at_utc": "2026-12-18T18:02:04.437177+00:00",
+  "figure_count": 18,
+  "indicator_rows": 30,
   "indicators_csv": "indicadores.csv",
   "indicators_json": "indicadores.json",
   "sources": {
@@ -28,6 +28,13 @@
       "sha256": "9364cf1dec32ac12c21e4dff8e6e4729ce5f8eebb50ed40d80d88dc90bf014ea",
       "pages": 14,
       "bytes": 4132163
+    },
+    "cemaden": {
+      "institution": "CEMADEN",
+      "filename": "Apres._CEMADEN_Paraiba_do_Sul-181226_vf.pdf",
+      "sha256": "48d4adee0e6cf14a4df62c1a35ed8bf98ac1ff2e5f5b3858699b1c342ae7aff6",
+      "pages": 11,
+      "bytes": 2213571
     }
   },
   "missing_sources": [],
