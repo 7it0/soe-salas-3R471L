@@ -1,16 +1,16 @@
 {
-  "publication_version": "0.0",
-  "version": "0.0",
+  "publication_version": "0.1",
+  "version": "0.1",
   "date": "2026-12-18",
   "status": "Em preparação",
   "editorial_state": "preparation",
   "state_label": "PROVISÓRIA — reunião ainda não realizada",
-  "edition_label": "Página provisória",
-  "catalog_description": "Página provisória: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, após avaria na captação em 15/12; Jaguari perto de 90% do volume útil e da defluência mínima de 4 m³/s. Apresentações aguardadas.",
+  "edition_label": "Página provisória · versão 0.1",
+  "catalog_description": "PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, com Jaguari perto de 90% do volume útil (117ª). INPE/INMET: dezembro perto da normal até 17/12 e semana 23–29/12 abaixo da média. 9 figuras originais, 10 cruzamentos e 17 registros no Anexo I.",
   "meeting": "2026-12-18 / 2ª Reunião Extraordinária em 2026 do GAOPS — 18/12/2026",
-  "generated_at_utc": "2026-12-18T17:29:10.024235+00:00",
-  "figure_count": 0,
-  "indicator_rows": 2,
+  "generated_at_utc": "2026-12-18T17:34:03.122426+00:00",
+  "figure_count": 9,
+  "indicator_rows": 17,
   "indicators_csv": "indicadores.csv",
   "indicators_json": "indicadores.json",
   "sources": {
@@ -21,6 +21,13 @@
       "pages": 1,
       "hosted": false,
       "note": "Ofício de usuário com dados cadastrais da empresa; citado, não hospedado nem reproduzido."
+    },
+    "inpe": {
+      "institution": "INPE/INMET",
+      "filename": "REUNIAO_ANA_GAOPS_18122026.pdf",
+      "sha256": "9364cf1dec32ac12c21e4dff8e6e4729ce5f8eebb50ed40d80d88dc90bf014ea",
+      "pages": 14,
+      "bytes": 4132163
     }
   },
   "missing_sources": [],

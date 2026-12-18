@@ -174,3 +174,89 @@ ANNEX = [
 def CATALOG(n_fig, n_cross, n_ind):
     return ('Página provisória: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, '
             'após avaria na captação em 15/12; Jaguari perto de 90% do volume útil e da defluência mínima de 4 m³/s. Apresentações aguardadas.')
+
+# ===================== VERSÃO 0.1 PROVISÓRIA — INPE/INMET recebido (18/12, antes da reunião) =====================
+SOURCES = {'ambev': SOURCES['ambev'], 'inpe': ('INPE/INMET', 'REUNIAO_ANA_GAOPS_18122026.pdf')}
+PENDING = 'Apresentações de ONS, CEMADEN e demais instituições, discussão, decisões e encerramento ainda não registrados.'
+INPE_SECTION = ('inpe', 'INPE/INMET — chuva observada, previsão de curto prazo e subsazonal, prognóstico JFM 2027', [
+ 'A capa identifica a reunião como “2ª Reunião Extraordinária em 2026 do GAOPS”, em 18/12/2026 [I, p. 1].',
+ 'O trimestre setembro–novembro fechou com anomalia positiva de chuva na bacia, a mesma leitura da 117ª. Os mapas trazem caixas com as anomalias '
+ 'de +112,4 mm em setembro, +93,0 mm em outubro, +44,9 mm em novembro e +250,3 mm no trimestre [I, p. 3]. A série MERGE da bacia mostra '
+ 'cerca de +112, +100 e +38 mm nos mesmos meses (leitura aproximada do gráfico) [I, p. 5]. A lâmina não informa se as caixas dos mapas se '
+ 'referem à bacia ou à área do mapa; os dois conjuntos foram preservados.',
+ 'Dezembro, até 17/12, tem acumulados em torno de 50 a 150 mm na bacia, com anomalia positiva no trecho paulista e próxima da normal a '
+ 'levemente negativa no trecho fluminense (leitura aproximada do mapa). As caixas do mapa indicam média de 141,5 mm e anomalia de +27,2 mm, '
+ 'com a mesma ressalva sobre a área de referência [I, p. 4]. A imagem GOES-19 de 18/12 não mostra nebulosidade organizada sobre a bacia [I, p. 6].',
+ 'Para o período do pedido da Ambev, o MONAN prevê pouca chuva no sábado (19/12), núcleos isolados de até cerca de 25–35 mm no domingo (20/12), '
+ 'mais no médio e baixo curso, e chuva fraca e dispersa na segunda-feira (21/12) (leitura aproximada dos mapas) [I, p. 8]. O BAM (referência 16/12) '
+ 'indica a semana 1 (16–22/12) próxima da normal a levemente abaixo, a semana 2 (23–29/12) abaixo da média e sinal fraco nas semanas 3 '
+ '(30/12–05/01) e 4 (06–12/01) [I, p. 9].',
+ 'Para janeiro–março de 2027, a normal climatológica na bacia fica entre 500 e 800 mm, com temperatura média entre 18 e 24 °C [I, p. 11]. '
+ 'O prognóstico multimodelo CPTEC/INMET/FUNCEME não indica categoria dominante de chuva na maior parte da bacia, com leve tendência acima '
+ 'da normal na porção mineira e fluminense, e aponta temperatura acima da normal [I, p. 12]. As previsões mensais do INMET e do BAM1.2 '
+ 'para janeiro, fevereiro e março não mostram anomalias fortes sobre a bacia [I, p. 13].'],
+ [(3,'Precipitação e anomalias — setembro a novembro de 2026','Acumulado (acima) e anomalia (abaixo) por mês e no trimestre. Bacia em contorno vermelho. As caixas “Med.” e “Anom.” não informam a área de referência. Como ler: na anomalia, verde = chuva acima da média e cinza = abaixo, em mm.'),
+  (4,'Precipitação e anomalia — parcial de dezembro (até 17/12/2026)','Anomalia positiva no trecho paulista e próxima da normal a negativa no fluminense. Corte parcial; não representa o fechamento do mês.'),
+  (5,'Evolução da anomalia de chuva na bacia — outubro/2025 a novembro/2026','Série MERGE. Três meses seguidos com anomalia positiva (set–nov/2026). Valores lidos do gráfico são aproximados.'),
+  (6,'Imagem do satélite GOES-19 — 18/12/2026','Contexto de nebulosidade no dia da reunião; não é acumulado de chuva.'),
+  (8,'Previsão para 19 a 21/12 — modelo MONAN (CPTEC/INPE)','Chuva diária prevista (mm em 24 h). Mais chuva no domingo (20/12), em núcleos isolados. Coincide com o prazo pedido pela Ambev (até 19/12) e os dias seguintes.'),
+  (9,'Previsão subsazonal de anomalia de chuva — quatro semanas (BAM, ref. 16/12)','Semana 1 próxima da normal a levemente abaixo; semana 2 abaixo da média; semanas 3 e 4 com sinal fraco. Como ler: tons de amarelo/laranja = chuva abaixo da média; azul = acima; branco = próximo da normal (mm na semana).'),
+  (11,'Normal climatológica de precipitação e temperatura — JFM','Na bacia, chuva normal entre 500 e 800 mm no trimestre e temperatura média entre 18 e 24 °C.'),
+  (12,'Prognóstico multimodelo para JFM 2027 — chuva e temperatura','Chuva sem categoria dominante na maior parte da bacia; temperatura acima da normal. Como ler: a cor indica a probabilidade (%) do tercil mais provável. Azul = acima da normal; amarelo/vermelho = abaixo; branco = as três categorias com a mesma chance. “Temp. 2m” é a temperatura do ar a 2 m do solo; vermelho = acima da normal.'),
+  (13,'Previsão sazonal mensal de anomalias de chuva — janeiro a março de 2027','Previsões do INMET (acima) e do BAM1.2 (abaixo) por mês; sem anomalias fortes sobre a bacia. Como ler: azul = acima da média; laranja/vermelho = abaixo (mm no mês).')])
+SECTIONS = [s + ([],) for s in SECTIONS_PLAN if s[0] == 'ambev'] + [INPE_SECTION]
+
+EXEC_TITLE = 'Ambev pede redução emergencial de vazão no rio Jaguari até 19/12; INPE prevê pouca chuva no período e semana de 23 a 29/12 abaixo da média'
+EXEC_PARAS = EXEC_PARAS[:2] + [
+ 'Na apresentação do INPE/INMET, dezembro (até 17/12) segue com chuva perto da normal na bacia, positiva no trecho paulista '
+ '(leitura aproximada) [I, p. 4]. Para os dias do pedido, o MONAN prevê pouca chuva em 19/12 e núcleos isolados em 20/12 [I, p. 8], '
+ 'e o BAM indica a semana de 23 a 29/12 abaixo da média [I, p. 9]. Isso reduz o risco de cheia no período do reparo, mas não altera '
+ 'o fato de Jaguari já estar perto de 90% do volume útil na 117ª.',
+ 'Página provisória: a reunião ainda não aconteceu. As apresentações do ONS e das demais instituições serão incorporadas se forem recebidas; '
+ 'por ser uma reunião extraordinária, pode não haver material novo de todas.']
+METRICS = [
+ ('Prazo pedido', 'até 19/12', 'Ambev · ofício de 16/12 · vazão pretendida não informada'),
+ ('UHE Jaguari · volume útil', '≈ 90%', '117ª · ONS · 06/12 · leitura do gráfico'),
+ ('Dezembro até 17/12 · anomalia', '+27,2 mm', 'INPE · caixa do mapa · área de referência não informada'),
+ ('BAM · 23 a 29/12', 'abaixo da média', 'INPE · ref. 16/12'),
+]
+PREV = [r for r in PREV if r[2] != 'inpe'] + [
+ ('Chuva set–nov (anomalia)', '≈ +110, +100 e +40 mm [117ª, I, p. 5]', 'inpe', 5, '≈ +112, +100 e +38 mm (série MERGE)', 'Mesmo diagnóstico; novembro consolidado'),
+ ('BAM · fim de dezembro', '117ª (ref. 06/12): semana 20–26/12 negativa [117ª, I, p. 9]', 'inpe', 9, 'Semana 23–29/12 abaixo da média (ref. 16/12)', 'Previsões convergem para fim de dezembro mais seco; janelas não coincidem'),
+ ('Chuva de dezembro', '117ª: parcial até 07/12 abaixo de 50 mm, anomalia levemente negativa [117ª, I, p. 4]', 'inpe', 4, '≈ 50–150 mm até 17/12; anomalia +27,2 mm (caixa do mapa)', 'Chuva da 2ª semana de dezembro recompôs o mês (previsto: BAM positivo nas semanas 1–2)'),
+]
+CROSS = CROSS + [
+ ('Chuva na janela do pedido', 'Ambev: pede vazão reduzida até 19/12 [ofício].', 'INPE: MONAN com pouca chuva em 19/12 e núcleos isolados em 20/12 [I, p. 8].', 'Complementar', 'Baixo risco de afluência alta no prazo do pedido (previsão)'),
+ ('Anomalias set–nov: dois registros', 'INPE: caixas dos mapas +112,4 / +93,0 / +44,9 mm [I, p. 3].', 'INPE: série MERGE da bacia ≈ +112 / +100 / +38 mm [I, p. 5].', 'Divergência documental', 'Confirmar se as caixas se referem à bacia ou à área do mapa'),
+]
+IND = IND + [
+ ('INPE/INMET','Mapa (área de referência não informada)','Anomalia de precipitação','+112,4','mm','2026-09','Mensal','observado','inpe',3,'Caixa “Anom.” do mapa'),
+ ('INPE/INMET','Mapa (área de referência não informada)','Anomalia de precipitação','+93,0','mm','2026-10','Mensal','observado','inpe',3,'Caixa “Anom.” do mapa'),
+ ('INPE/INMET','Mapa (área de referência não informada)','Anomalia de precipitação','+44,9','mm','2026-11','Mensal','observado','inpe',3,'Caixa “Anom.” do mapa'),
+ ('INPE/INMET','Mapa (área de referência não informada)','Anomalia de precipitação','+250,3','mm','2026-11-30','Set–nov/2026','observado','inpe',3,'Caixa “Anom.” do mapa'),
+ ('INPE/INMET','Bacia do Paraíba do Sul','Anomalia de precipitação (MERGE)','≈ 112','mm','2026-09','Mensal','observado','inpe',5,'Leitura aproximada do gráfico'),
+ ('INPE/INMET','Bacia do Paraíba do Sul','Anomalia de precipitação (MERGE)','≈ 100','mm','2026-10','Mensal','observado','inpe',5,'Leitura aproximada do gráfico'),
+ ('INPE/INMET','Bacia do Paraíba do Sul','Anomalia de precipitação (MERGE)','≈ 38','mm','2026-11','Mensal','observado','inpe',5,'Leitura aproximada do gráfico'),
+ ('INPE/INMET','Mapa (área de referência não informada)','Precipitação acumulada','141,5','mm','2026-12-17','01 a 17/12','observado','inpe',4,'Caixa “Med.” do mapa; parcial'),
+ ('INPE/INMET','Mapa (área de referência não informada)','Anomalia de precipitação','+27,2','mm','2026-12-17','01 a 17/12','observado','inpe',4,'Caixa “Anom.” do mapa; parcial'),
+ ('INPE/INMET','Bacia do Paraíba do Sul','Chuva diária prevista (MONAN), núcleos','≈ 25 a 35','mm','2026-12-20','20/12','previsao','inpe',8,'Núcleos isolados; leitura aproximada do mapa'),
+ ('INPE/INMET','Bacia do Paraíba do Sul','Anomalia de chuva prevista (BAM, semana 2)','abaixo da média','categoria','2026-12-16','23 a 29/12','previsao','inpe',9,'Referência 16/12'),
+ ('INPE/INMET','Bacia do Paraíba do Sul','Normal climatológica de chuva JFM','500 a 800','mm','JFM','Climatologia','historico','inpe',11,''),
+ ('INPE/INMET','Bacia do Paraíba do Sul','Normal de temperatura média JFM','18 a 24','°C','JFM','Climatologia','historico','inpe',11,''),
+ ('CPTEC/INMET/FUNCEME','Bacia do Paraíba do Sul','Tercil mais provável de chuva JFM 2027','sem categoria dominante','categoria','2026-12','JFM 2027','previsao','inpe',12,'Leve tendência acima na porção MG/RJ'),
+ ('CPTEC/INMET/FUNCEME','Bacia do Paraíba do Sul','Tercil mais provável de temperatura JFM 2027','acima da normal','categoria','2026-12','JFM 2027','previsao','inpe',12,''),
+]
+ANNEX = ANNEX + [
+ ('INPE/INMET — chuva observada e prevista', ['Item','Valor','Período','Fonte'],
+  lambda lk: [['Anomalia set / out / nov (caixas dos mapas)','+112,4 / +93,0 / +44,9 mm','2026',lk('inpe',3)],
+              ['Anomalia set / out / nov (série MERGE da bacia)','≈ +112 / +100 / +38 mm','2026',lk('inpe',5)],
+              ['Dezembro parcial (caixas do mapa)','141,5 mm · anomalia +27,2 mm','01–17/12',lk('inpe',4)],
+              ['MONAN','pouca chuva; núcleos isolados ≈ 25–35 mm em 20/12','19–21/12',lk('inpe',8)],
+              ['BAM (ref. 16/12)','S1 ≈ normal; S2 abaixo; S3–S4 sinal fraco','16/12–12/01',lk('inpe',9)],
+              ['Multimodelo JFM 2027','chuva sem categoria dominante; temperatura acima','JFM 2027',lk('inpe',12)]],
+  'Caixas “Med.” e “Anom.” sem área de referência explícita; leituras de mapa e gráfico marcadas com ≈.'),
+]
+def CATALOG(n_fig, n_cross, n_ind):
+    return ('PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari (Jacareí/SP) até 19/12, com Jaguari perto de 90% do '
+            'volume útil (117ª). INPE/INMET: dezembro perto da normal até 17/12 e semana 23–29/12 abaixo da média. '
+            f'{n_fig} figuras originais, {n_cross} cruzamentos e {n_ind} registros no Anexo I.')
