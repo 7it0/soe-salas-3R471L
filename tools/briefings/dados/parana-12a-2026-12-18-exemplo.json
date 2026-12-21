@@ -1,0 +1,199 @@
+{
+ "saida": "parana/12a-2026-12-18/briefing",
+ "rotulo": "Briefing · exemplo de formato",
+ "titulo_pagina": "Briefing · exemplo com a 12ª Sala do Paraná",
+ "descricao": "Exemplo do formato dos briefings pré-reunião das Salas SOE/ANA, feito com a 12ª Sala de Acompanhamento da RH do Paraná (18/12/2026): texto para o Teams com botão de copiar e esquema dos reservatórios colorido pelo volume útil.",
+ "data_reuniao_extenso": "12ª Sala do Paraná, 18/12/2026",
+ "titulo": "Briefing das Salas: exemplo com a 12ª Sala do Paraná",
+ "subtitulo": "Leitura rápida antes de cada reunião: como a bacia estava, o que conferir e onde aprofundar.",
+ "aviso": "A partir de janeiro, cada Sala terá um briefing assim, publicado na véspera da reunião. Este usa os dados da 12ª Sala do Paraná (18/12/2026).",
+ "como_ler": "Cada círculo é um reservatório, de montante (esquerda) para jusante (direita), até o rio Paraná. A cor e o número dentro dele são o volume útil (% VU), isto é, quanto do volume utilizável está cheio. O anel vermelho tracejado marca reservatório acima do volume de espera indicado pelo ONS (espaço reservado para amortecer cheias). Círculos cinza pequenos são usinas a fio d'água ou sem VU no painel. Ao lado do nome de cada rio está a ENA em % da MLT (média de longo termo): 100% é normal; acima disso, mais água que o normal.",
+ "fonte_esquema": "Fonte: ONS, apresentação de 18/12/2026, pp. 8, 11, 13–29 e 31; volume útil em 16/12 e ENA de dezembro até 16/12. Esquema sem escala.",
+ "texto_teams": "Olá, pessoal! A partir de janeiro, na véspera de cada Sala, vou mandar aqui um briefing curto como este, para uma leitura rápida antes da reunião. Ele também ajuda quem precisar se situar depressa se surgir alguma emergência durante as festas. Este é um exemplo feito com a 12ª Sala do Paraná (18/12). Os de janeiro seguem o mesmo formato: como a bacia estava na última reunião, pontos para conferir e links.\n\nComo a bacia estava na 12ª Sala do Paraná (18/12):\n• Dezembro chuvoso: 173,3 mm até 17/12, praticamente a média do mês inteiro (174,6 mm) (CEMADEN)\n• O Grande se recuperou: Água Vermelha passou de 37% para 62% do volume útil desde a 11ª reunião, e Furnas chegou a 83% (ONS, 16/12)\n• O Paranaíba é o ponto de atenção: ENA em 79% da MLT, Itumbiara em seca severa no índice chuva–vazão do CEMADEN e só 42 mm previstos em 14 dias (média ≈ 120 mm)\n• Tietê e Paranapanema muito acima da média (ENA de 271% e 292% da MLT); Jupiá e Porto Primavera defluindo mais de 10.000 m³/s\n• Marimbondo (77%) e Mascarenhas de Moraes (82%) acima do volume de espera indicado pelo ONS\n\nPontos para a próxima reunião (28/01):\n• O Paranaíba recuperou ou Itumbiara segue em seca no índice do CEMADEN?\n• Marimbondo e Mascarenhas voltaram para baixo do volume de espera?\n• O pass-through em Três Irmãos para deslocar plantas aquáticas terminou? Jupiá chegou a parar a geração?\n• Na semana de 30/12 a 05/01 os modelos divergiam (BAM chuvoso, CFS seco). Qual acertou?\n\nBriefing com esquema: https://7it0.github.io/soe-salas-3R471L/parana/12a-2026-12-18/briefing/\nNT da 12ª: https://7it0.github.io/soe-salas-3R471L/parana/12a-2026-12-18/\nSumário das Salas: https://7it0.github.io/soe-salas-3R471L/",
+ "pontos_principais": [
+  "Dezembro chuvoso na bacia: 173,3 mm até 17/12, praticamente a média do mês inteiro (CEMADEN).",
+  "O Grande se recuperou: Água Vermelha de 37% para 62% e Furnas em 83% do volume útil (ONS, 16/12).",
+  "O Paranaíba voltou a preocupar: ENA em 79% da MLT, Itumbiara em seca severa no índice chuva–vazão e só 42 mm previstos em 14 dias.",
+  "Tietê e Paranapanema muito acima da média (ENA de 271% e 292% da MLT); Jupiá e Porto Primavera defluem mais de 10.000 m³/s.",
+  "Marimbondo e Mascarenhas de Moraes acima do volume de espera; Furnas a 2 pontos do seu."
+ ],
+ "nota_fontes": "Este briefing vem da extração, do cruzamento e da crítica dos dados apresentados pelas instituições (INMET, CEMADEN, ONS etc.), que nem sempre convergem. Não é decisão da Sala nem publicação institucional da ANA.",
+ "links": [
+  [
+   "NT da 12ª Sala do Paraná (18/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/parana/12a-2026-12-18/"
+  ],
+  [
+   "Briefing da 1ª Sala do São Francisco (06/01/2027)",
+   "https://7it0.github.io/soe-salas-3R471L/sao-francisco/1a-2027-01-06/briefing/"
+  ],
+  [
+   "Sumário geral das Salas",
+   "https://7it0.github.io/soe-salas-3R471L/"
+  ]
+ ],
+ "esquema": {
+  "titulo": "RH Paraná · volume útil em 16/12/2026",
+  "largura": 1060,
+  "altura": 800,
+  "trechos": [
+   {
+    "d": "M120 110H330M120 210L330 110M330 110H560M560 110L820 200"
+   },
+   {
+    "d": "M120 360H560M560 360L820 200"
+   },
+   {
+    "d": "M120 520H560M560 520H820"
+   },
+   {
+    "d": "M820 200V710"
+   },
+   {
+    "d": "M600 672H820",
+    "tracejado": true
+   }
+  ],
+  "rotulos": [
+   {
+    "x": 40,
+    "y": 52,
+    "texto": "Rio Paranaíba · ENA 79% da MLT",
+    "tam": 18
+   },
+   {
+    "x": 40,
+    "y": 300,
+    "texto": "Rio Grande · ENA 146% da MLT",
+    "tam": 18
+   },
+   {
+    "x": 40,
+    "y": 464,
+    "texto": "Rio Tietê · ENA 271% da MLT",
+    "tam": 18
+   },
+   {
+    "x": 870,
+    "y": 370,
+    "texto": "Rio Paraná",
+    "tam": 18
+   },
+   {
+    "x": 870,
+    "y": 392,
+    "texto": "ENA 184% da MLT",
+    "peso": 400,
+    "tam": 15,
+    "suave": true
+   },
+   {
+    "x": 585,
+    "y": 700,
+    "texto": "Rio Paranapanema · ENA 292% da MLT",
+    "ancora": "end",
+    "tam": 16
+   }
+  ],
+  "nos": [
+   {
+    "nome": "Emborcação",
+    "x": 120,
+    "y": 110,
+    "vu": 56
+   },
+   {
+    "nome": "Nova Ponte",
+    "x": 120,
+    "y": 210,
+    "vu": 50
+   },
+   {
+    "nome": "Itumbiara",
+    "x": 330,
+    "y": 110,
+    "vu": 66
+   },
+   {
+    "nome": "São Simão",
+    "x": 560,
+    "y": 110,
+    "vu": 56
+   },
+   {
+    "nome": "Furnas",
+    "x": 120,
+    "y": 360,
+    "vu": 83
+   },
+   {
+    "nome": "Masc. de Moraes",
+    "x": 260,
+    "y": 360,
+    "vu": 82,
+    "espera": true
+   },
+   {
+    "nome": "Marimbondo",
+    "x": 410,
+    "y": 360,
+    "vu": 77,
+    "espera": true
+   },
+   {
+    "nome": "Água Vermelha",
+    "x": 560,
+    "y": 360,
+    "vu": 62
+   },
+   {
+    "nome": "Barra Bonita",
+    "x": 120,
+    "y": 520,
+    "vu": 87
+   },
+   {
+    "nome": "Promissão",
+    "x": 330,
+    "y": 520,
+    "vu": 94
+   },
+   {
+    "nome": "Três Irmãos",
+    "x": 560,
+    "y": 520,
+    "vu": 89
+   },
+   {
+    "nome": "Ilha Solteira",
+    "x": 820,
+    "y": 200,
+    "vu": 83,
+    "rotulo": "direita"
+   },
+   {
+    "nome": "Jupiá",
+    "x": 820,
+    "y": 520,
+    "vu": null,
+    "rotulo": "direita",
+    "detalhe": "defl. 10.212 m³/s"
+   },
+   {
+    "nome": "Porto Primavera",
+    "x": 820,
+    "y": 630,
+    "vu": null,
+    "rotulo": "direita",
+    "detalhe": "defl. 10.640 m³/s"
+   },
+   {
+    "nome": "Itaipu",
+    "x": 820,
+    "y": 710,
+    "vu": null,
+    "rotulo": "direita"
+   }
+  ]
+ }
+}

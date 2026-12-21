@@ -1,0 +1,18 @@
+Olá, pessoal! A partir de janeiro, na véspera de cada Sala, vou mandar aqui um briefing curto como este, para uma leitura rápida antes da reunião. Ele também ajuda quem precisar se situar depressa se surgir alguma emergência durante as festas. Este é um exemplo feito com a 12ª Sala do Paraná (18/12). Os de janeiro seguem o mesmo formato: como a bacia estava na última reunião, pontos para conferir e links.
+
+Como a bacia estava na 12ª Sala do Paraná (18/12):
+• Dezembro chuvoso: 173,3 mm até 17/12, praticamente a média do mês inteiro (174,6 mm) (CEMADEN)
+• O Grande se recuperou: Água Vermelha passou de 37% para 62% do volume útil desde a 11ª reunião, e Furnas chegou a 83% (ONS, 16/12)
+• O Paranaíba é o ponto de atenção: ENA em 79% da MLT, Itumbiara em seca severa no índice chuva–vazão do CEMADEN e só 42 mm previstos em 14 dias (média ≈ 120 mm)
+• Tietê e Paranapanema muito acima da média (ENA de 271% e 292% da MLT); Jupiá e Porto Primavera defluindo mais de 10.000 m³/s
+• Marimbondo (77%) e Mascarenhas de Moraes (82%) acima do volume de espera indicado pelo ONS
+
+Pontos para a próxima reunião (28/01):
+• O Paranaíba recuperou ou Itumbiara segue em seca no índice do CEMADEN?
+• Marimbondo e Mascarenhas voltaram para baixo do volume de espera?
+• O pass-through em Três Irmãos para deslocar plantas aquáticas terminou? Jupiá chegou a parar a geração?
+• Na semana de 30/12 a 05/01 os modelos divergiam (BAM chuvoso, CFS seco). Qual acertou?
+
+Briefing com esquema: https://7it0.github.io/soe-salas-3R471L/parana/12a-2026-12-18/briefing/
+NT da 12ª: https://7it0.github.io/soe-salas-3R471L/parana/12a-2026-12-18/
+Sumário das Salas: https://7it0.github.io/soe-salas-3R471L/

@@ -20,6 +20,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2]
 CORES = [(50, "#e8833a"), (70, "#f2c14e"), (85, "#4fb3a9"), (999, "#1f6fb2")]
 SEM_VU = "#c9cfdd"
+TOPO = 40  # faixa do título no PNG
 LEGENDA = [("#e8833a", "abaixo de 50%"), ("#f2c14e", "50 a 69%"),
            ("#4fb3a9", "70 a 84%"), ("#1f6fb2", "85% ou mais")]
 
@@ -43,12 +44,13 @@ def esquema_svg(d, tema_fixo=False):
     mute = "#4a5268" if tema_fixo else "var(--mute)"
     line = "#9aa6c8" if tema_fixo else "var(--line)"
     bg = "#ffffff" if tema_fixo else "var(--bg)"
-    w, h = e["largura"], e["altura"]
+    w, h = e["largura"], e["altura"] + (TOPO if tema_fixo else 0)
     out = [f'<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" role="img" '
            f'aria-label="{html.escape(e["titulo"])}" font-family="Inter,system-ui,sans-serif">']
     if tema_fixo:
         out.append(f'<rect width="{w}" height="{h}" fill="#ffffff"/>')
         out.append(f'<text x="24" y="34" font-size="20" font-weight="600" fill="{ink}">{html.escape(e["titulo"])}</text>')
+        out.append(f'<g transform="translate(0,{TOPO})">')
     out.append(f'<g stroke="{line}" stroke-width="4" fill="none">')
     for p in e["trechos"]:
         dash = ' stroke-dasharray="8 6"' if p.get("tracejado") else ""
@@ -75,6 +77,7 @@ def esquema_svg(d, tema_fixo=False):
         if n.get("detalhe"):
             out.append(f'<text x="{x + dx}" y="{y + dy + 20}" text-anchor="{anc}" font-size="15" fill="{mute}">{html.escape(n["detalhe"])}</text>')
     if tema_fixo:
+        out.append("</g>")
         lx, ly = 24, h - 22
         for c, t in LEGENDA + [(SEM_VU, "fio d'água / sem VU")]:
             out.append(f'<circle cx="{lx + 8}" cy="{ly - 5}" r="8" fill="{c}"/>'
@@ -90,6 +93,7 @@ def pagina(d, svg):
     leg += f'<span><i class="sw" style="background:{SEM_VU}"></i>fio d\'água ou sem volume útil informado</span>'
     if any(n.get("espera") for n in d["esquema"]["nos"]):
         leg += '<span><i class="sw" style="border:3px dashed #d62839"></i>acima do volume de espera</span>'
+    aviso = (f'<p style="margin-top:12px;background:#fff;color:#101523;border-radius:8px;padding:10px 14px;opacity:1"><strong>Exemplo de formato.</strong> {esc(d["aviso"])}</p>' if d.get("aviso") else "")
     pontos = "".join(f"<li>{esc(p)}</li>" for p in d.get("pontos_principais", []))
     links = "".join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for t, u in d.get("links", []))
     return f"""<!DOCTYPE html>
@@ -125,9 +129,9 @@ ul{{margin:0;padding-left:20px}} li{{margin:4px 0}}
 a{{color:light-dark(#1240e0,#8fa8ff)}}
 footer{{font-size:13px;color:var(--mute);text-align:center;padding:0 16px 32px}}
 </style></head><body>
-<header><div><p>SOE/ANA · Briefing pré-reunião · {esc(d["data_reuniao_extenso"])}</p>
+<header><div><p>SOE/ANA · {esc(d.get("rotulo", "Briefing pré-reunião"))} · {esc(d["data_reuniao_extenso"])}</p>
 <h1>{esc(d["titulo"])}</h1>
-<p>{esc(d["subtitulo"])}</p></div></header>
+<p>{esc(d["subtitulo"])}</p>{aviso}</div></header>
 <main>
 <section aria-labelledby="t-esq"><h2 id="t-esq">{esc(d["esquema"]["titulo"])}</h2>
 {svg}
@@ -176,7 +180,7 @@ def main(arq):
     (out / "index.html").write_text(pagina(d, esquema_svg(d)), encoding="utf-8")
     fixo = esquema_svg(d, tema_fixo=True)
     (out / "esquema.svg").write_text(fixo, encoding="utf-8")
-    png(fixo, out / "esquema.png", d["esquema"]["largura"], d["esquema"]["altura"])
+    png(fixo, out / "esquema.png", d["esquema"]["largura"], d["esquema"]["altura"] + TOPO)
     (out / "texto_teams.txt").write_text(d["texto_teams"] + "\n", encoding="utf-8")
     print("Gerado em", out)
 
