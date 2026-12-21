@@ -1,0 +1,18 @@
+Boa tarde! Amanhã (06/01), às 10h, temos a 1ª Reunião em 2027 da Sala de Acompanhamento do Sistema Hídrico do Rio São Francisco, com INMET, CEMADEN e ONS.
+
+Como a bacia estava na 12ª reunião (01/12/2026):
+• Sobradinho em ≈ 54% do volume útil, caindo desde 62,8% em 1º/11, com vazão incremental de novembro em 52% da MLT (ONS)
+• Três Marias em ≈ 74% e subindo, com vazão natural de 98% da MLT em novembro; Itaparica (Luiz Gonzaga) em ≈ 48% (ONS)
+• CEMADEN: seca hidrológica moderada no curto prazo em Sobradinho (TSI −1,29) e Xingó (−0,98); Três Marias normal (0,09)
+• Previsão de então: ~170 mm em 14 dias na bacia de Três Marias e ~45 mm na de Sobradinho (GEFS); El Niño com mais de 80% de chance de seguir até MAM/2027 (INMET)
+• Projeção do ONS para 1º/02/2027: Sobradinho entre 51,9% e 68,5% e Três Marias entre 77,5% e 83,1%
+
+Pontos para amanhã:
+• A chuva de dezembro chegou ao médio São Francisco ou ficou no alto curso? Sobradinho seguiu o cenário inferior ou o superior do ONS?
+• Defluências de janeiro: as premissas eram Três Marias entre 400 e 1.200 m³/s, Sobradinho ≈ 1.150 e Xingó ≈ 1.050 m³/s. O que foi praticado?
+• O TSI de curto prazo de Sobradinho e Xingó saiu da seca moderada?
+• Itaparica estava abaixo de 50%: como ficou depois de dezembro?
+
+Briefing com esquema: https://7it0.github.io/soe-salas-3R471L/sao-francisco/1a-2027-01-06/briefing/
+NT da 12ª: https://7it0.github.io/soe-salas-3R471L/sao-francisco/12a-2026-12-01/
+Sumário das Salas: https://7it0.github.io/soe-salas-3R471L/salas/#sao-francisco

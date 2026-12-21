@@ -1,0 +1,47 @@
+{
+ "saida": "sao-francisco/1a-2027-01-06/briefing",
+ "titulo_pagina": "Briefing · 1ª Sala do São Francisco 2027 (06/01)",
+ "descricao": "Briefing pré-reunião da 1ª Reunião em 2027 da Sala de Acompanhamento do Sistema Hídrico do Rio São Francisco, 06/01/2027, com texto para o Teams e esquema dos reservatórios.",
+ "data_reuniao_extenso": "quarta, 06/01/2027, 10h",
+ "titulo": "1ª Sala do São Francisco em 2027: Sobradinho é o ponto de atenção",
+ "subtitulo": "Leitura rápida antes da reunião: como a bacia estava na 12ª Sala (01/12/2026) e o que conferir agora.",
+ "como_ler": "Cada círculo é um reservatório, de montante (esquerda) para jusante (direita). A cor e o número dentro dele são o volume útil (% VU), isto é, quanto do volume utilizável está cheio. Círculos cinza pequenos são usinas a fio d'água, sem volume útil relevante. O texto ao lado do nome de cada trecho traz a vazão em % da MLT (média de longo termo): 100% é um mês normal; abaixo disso, mais seco que o normal.",
+ "fonte_esquema": "Fonte: ONS, apresentação da 12ª Sala (01/12/2026), pp. 7, 9–11, 18 e 19. Três Marias e Sobradinho em 1º/12; Itaparica (Luiz Gonzaga) com dados até 29/11. Esquema sem escala. Valores serão revistos na véspera se houver dado mais recente no acervo.",
+ "texto_teams": "Boa tarde! Amanhã (06/01), às 10h, temos a 1ª Reunião em 2027 da Sala de Acompanhamento do Sistema Hídrico do Rio São Francisco, com INMET, CEMADEN e ONS.\n\nComo a bacia estava na 12ª reunião (01/12/2026):\n• Sobradinho em ≈ 54% do volume útil, caindo desde 62,8% em 1º/11, com vazão incremental de novembro em 52% da MLT (ONS)\n• Três Marias em ≈ 74% e subindo, com vazão natural de 98% da MLT em novembro; Itaparica (Luiz Gonzaga) em ≈ 48% (ONS)\n• CEMADEN: seca hidrológica moderada no curto prazo em Sobradinho (TSI −1,29) e Xingó (−0,98); Três Marias normal (0,09)\n• Previsão de então: ~170 mm em 14 dias na bacia de Três Marias e ~45 mm na de Sobradinho (GEFS); El Niño com mais de 80% de chance de seguir até MAM/2027 (INMET)\n• Projeção do ONS para 1º/02/2027: Sobradinho entre 51,9% e 68,5% e Três Marias entre 77,5% e 83,1%\n\nPontos para amanhã:\n• A chuva de dezembro chegou ao médio São Francisco ou ficou no alto curso? Sobradinho seguiu o cenário inferior ou o superior do ONS?\n• Defluências de janeiro: as premissas eram Três Marias entre 400 e 1.200 m³/s, Sobradinho ≈ 1.150 e Xingó ≈ 1.050 m³/s. O que foi praticado?\n• O TSI de curto prazo de Sobradinho e Xingó saiu da seca moderada?\n• Itaparica estava abaixo de 50%: como ficou depois de dezembro?\n\nBriefing com esquema: https://7it0.github.io/soe-salas-3R471L/sao-francisco/1a-2027-01-06/briefing/\nNT da 12ª: https://7it0.github.io/soe-salas-3R471L/sao-francisco/12a-2026-12-01/\nSumário das Salas: https://7it0.github.io/soe-salas-3R471L/salas/#sao-francisco",
+ "pontos_principais": [
+  "Sobradinho é o principal ponto de atenção: ≈ 54% do volume útil em 1º/12, quase 9 pontos abaixo de 1º/11, e vazão incremental de novembro em 52% da MLT.",
+  "O alto curso está melhor: Três Marias em ≈ 74% e subindo, com vazão natural de 98% da MLT em novembro e ~170 mm previstos em 14 dias na época.",
+  "A seca depende da escala de tempo: no longo prazo o TSI do CEMADEN é normal nos três recortes; no curto prazo, Sobradinho e Xingó estão em seca moderada.",
+  "As projeções do ONS para 1º/02/2027 são de 51,9% a 68,5% em Sobradinho e 77,5% a 83,1% em Três Marias. A diferença entre cenários mostra a sensibilidade às chuvas, não uma decisão.",
+  "O El Niño deve seguir até MAM/2027 (mais de 80% de chance, INMET). É contexto, não previsão direta de chuva ou vazão na bacia."
+ ],
+ "nota_fontes": "Este briefing vem da extração, do cruzamento e da crítica dos dados apresentados pelas instituições (INMET, CEMADEN, ONS etc.) na 12ª Sala, que nem sempre convergem. Não é decisão da Sala nem publicação institucional da ANA.",
+ "links": [
+  ["NT da 12ª reunião (01/12/2026)", "https://7it0.github.io/soe-salas-3R471L/sao-francisco/12a-2026-12-01/"],
+  ["Indicadores da 12ª reunião · CSV", "https://7it0.github.io/soe-salas-3R471L/sao-francisco/12a-2026-12-01/indicadores.csv"],
+  ["Sumário geral das Salas", "https://7it0.github.io/soe-salas-3R471L/salas/#sao-francisco"]
+ ],
+ "esquema": {
+  "titulo": "Rio São Francisco · volume útil em 1º/12/2026",
+  "largura": 1060, "altura": 520,
+  "trechos": [
+   {"d": "M110 170H430"}, {"d": "M430 170L640 330"}, {"d": "M640 330H960"},
+   {"d": "M960 330V450", "tracejado": true}
+  ],
+  "rotulos": [
+   {"x": 60, "y": 90, "tam": 19, "texto": "Alto São Francisco"},
+   {"x": 60, "y": 112, "texto": "vazão natural nov.: 98% da MLT", "peso": 400, "tam": 16, "suave": true},
+   {"x": 380, "y": 90, "tam": 19, "texto": "Médio São Francisco"},
+   {"x": 380, "y": 112, "texto": "incremental Sobradinho nov.: 52% da MLT", "peso": 400, "tam": 16, "suave": true},
+   {"x": 600, "y": 250, "tam": 19, "texto": "Submédio e Baixo São Francisco"},
+   {"x": 975, "y": 462, "texto": "Foz (AL/SE)", "peso": 400, "tam": 16, "suave": true}
+  ],
+  "nos": [
+   {"nome": "Três Marias", "x": 110, "y": 170, "vu": 73.6, "detalhe": "subindo desde 69,7% (1º/11)"},
+   {"nome": "Sobradinho", "x": 430, "y": 170, "vu": 53.9, "detalhe": "caindo desde 62,8% (1º/11)"},
+   {"nome": "Itaparica (L. Gonzaga)", "x": 640, "y": 330, "vu": 48, "detalhe": "dados até 29/11"},
+   {"nome": "Moxotó / P. Afonso", "x": 800, "y": 330, "vu": null, "rotulo": "abaixo"},
+   {"nome": "Xingó", "x": 960, "y": 330, "vu": null, "rotulo": "acima"}
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+<svg viewBox="0 0 1060 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rio São Francisco · volume útil em 1º/12/2026" font-family="Inter,system-ui,sans-serif">
+<rect width="1060" height="520" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="600" fill="#101523">Rio São Francisco · volume útil em 1º/12/2026</text>
+<g stroke="#9aa6c8" stroke-width="4" fill="none">
+<path d="M110 170H430"/>
+<path d="M430 170L640 330"/>
+<path d="M640 330H960"/>
+<path d="M960 330V450" stroke-dasharray="8 6"/>
+</g>
+<text x="60" y="90" font-size="19" font-weight="600" text-anchor="start" fill="#101523">Alto São Francisco</text>
+<text x="60" y="112" font-size="16" font-weight="400" text-anchor="start" fill="#4a5268">vazão natural nov.: 98% da MLT</text>
+<text x="380" y="90" font-size="19" font-weight="600" text-anchor="start" fill="#101523">Médio São Francisco</text>
+<text x="380" y="112" font-size="16" font-weight="400" text-anchor="start" fill="#4a5268">incremental Sobradinho nov.: 52% da MLT</text>
+<text x="600" y="250" font-size="19" font-weight="600" text-anchor="start" fill="#101523">Submédio e Baixo São Francisco</text>
+<text x="975" y="462" font-size="16" font-weight="400" text-anchor="start" fill="#4a5268">Foz (AL/SE)</text>
+<circle cx="110" cy="170" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<text x="110" y="176" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">73,6%</text>
+<text x="110" y="228" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Três Marias</text>
+<text x="110" y="248" text-anchor="middle" font-size="15" fill="#4a5268">subindo desde 69,7% (1º/11)</text>
+<circle cx="430" cy="170" r="34" fill="#f2c14e" stroke="#ffffff" stroke-width="3"/>
+<text x="430" y="176" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">53,9%</text>
+<text x="430" y="228" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Sobradinho</text>
+<text x="430" y="248" text-anchor="middle" font-size="15" fill="#4a5268">caindo desde 62,8% (1º/11)</text>
+<circle cx="640" cy="330" r="34" fill="#e8833a" stroke="#ffffff" stroke-width="3"/>
+<text x="640" y="336" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">48%</text>
+<text x="640" y="388" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Itaparica (L. Gonzaga)</text>
+<text x="640" y="408" text-anchor="middle" font-size="15" fill="#4a5268">dados até 29/11</text>
+<circle cx="800" cy="330" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="800" y="367" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Moxotó / P. Afonso</text>
+<circle cx="960" cy="330" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="960" y="305" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Xingó</text>
+<circle cx="32" cy="493" r="8" fill="#e8833a"/><text x="46" y="498" font-size="14" fill="#4a5268">abaixo de 50%</text>
+<circle cx="168" cy="493" r="8" fill="#f2c14e"/><text x="182" y="498" font-size="14" fill="#4a5268">50 a 69%</text>
+<circle cx="264" cy="493" r="8" fill="#4fb3a9"/><text x="278" y="498" font-size="14" fill="#4a5268">70 a 84%</text>
+<circle cx="360" cy="493" r="8" fill="#1f6fb2"/><text x="374" y="498" font-size="14" fill="#4a5268">85% ou mais</text>
+<circle cx="480" cy="493" r="8" fill="#c9cfdd"/><text x="494" y="498" font-size="14" fill="#4a5268">fio d&#x27;água / sem VU</text>
+</svg>
