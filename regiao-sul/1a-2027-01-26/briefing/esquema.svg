@@ -1,0 +1,65 @@
+<svg viewBox="0 0 1060 870" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Região Sul · volume útil em 15/12/2026" font-family="Inter,system-ui,sans-serif">
+<rect width="1060" height="870" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="600" fill="#101523">Região Sul · volume útil em 15/12/2026</text>
+<g transform="translate(0,40)">
+<g stroke="#9aa6c8" stroke-width="4" fill="none">
+<path d="M110 160H330H560H800"/>
+<path d="M330 260L330 160"/>
+<path d="M110 430H330H560H800H960"/>
+<path d="M330 520L330 430"/>
+<path d="M560 520L560 430"/>
+<path d="M110 700H330H560"/>
+</g>
+<text x="40" y="70" font-size="18" font-weight="600" text-anchor="start" fill="#101523">Rio Iguaçu · ENA 199% da MLT</text>
+<text x="40" y="340" font-size="18" font-weight="600" text-anchor="start" fill="#101523">Rio Uruguai · ENA 196% da MLT</text>
+<text x="40" y="610" font-size="18" font-weight="600" text-anchor="start" fill="#101523">Rio Jacuí · ENA 168% da MLT</text>
+<circle cx="110" cy="160" r="34" fill="#1f6fb2" stroke="#ffffff" stroke-width="3"/>
+<text x="110" y="166" text-anchor="middle" font-size="18" font-weight="600" fill="#ffffff">92%</text>
+<text x="110" y="218" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">G. B. Munhoz</text>
+<circle cx="330" cy="160" r="34" fill="#1f6fb2" stroke="#ffffff" stroke-width="3"/>
+<text x="330" y="166" text-anchor="middle" font-size="18" font-weight="600" fill="#ffffff">85%</text>
+<text x="330" y="114" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Segredo</text>
+<circle cx="330" cy="260" r="34" fill="#1f6fb2" stroke="#ffffff" stroke-width="3"/>
+<text x="330" y="266" text-anchor="middle" font-size="18" font-weight="600" fill="#ffffff">102%</text>
+<text x="376" y="266" text-anchor="start" font-size="18" font-weight="600" fill="#101523">Santa Clara</text>
+<circle cx="560" cy="160" r="34" fill="#1f6fb2" stroke="#ffffff" stroke-width="3"/>
+<text x="560" y="166" text-anchor="middle" font-size="18" font-weight="600" fill="#ffffff">88%</text>
+<text x="560" y="218" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Salto Santiago</text>
+<circle cx="800" cy="160" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="825" y="166" text-anchor="start" font-size="18" font-weight="600" fill="#101523">Baixo Iguaçu</text>
+<circle cx="110" cy="430" r="34" fill="#1f6fb2" stroke="#ffffff" stroke-width="3"/>
+<text x="110" y="436" text-anchor="middle" font-size="18" font-weight="600" fill="#ffffff">90%</text>
+<text x="110" y="488" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Barra Grande</text>
+<circle cx="330" cy="430" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<text x="330" y="436" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">79%</text>
+<text x="330" y="384" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Machadinho</text>
+<circle cx="330" cy="520" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<text x="330" y="526" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">73%</text>
+<text x="376" y="526" text-anchor="start" font-size="18" font-weight="600" fill="#101523">Campos Novos</text>
+<circle cx="560" cy="430" r="34" fill="#f2c14e" stroke="#ffffff" stroke-width="3"/>
+<text x="560" y="436" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">55%</text>
+<text x="560" y="384" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Itá</text>
+<circle cx="560" cy="520" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<text x="560" y="526" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">75%</text>
+<text x="606" y="526" text-anchor="start" font-size="18" font-weight="600" fill="#101523">Passo Fundo</text>
+<circle cx="800" cy="430" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="800" y="467" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">São Borja</text>
+<text x="800" y="487" text-anchor="middle" font-size="15" fill="#4a5268">pico ≈ 10,5 m</text>
+<circle cx="960" cy="430" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="960" y="467" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Uruguaiana</text>
+<text x="960" y="487" text-anchor="middle" font-size="15" fill="#4a5268">pico ≈ 10 m</text>
+<circle cx="110" cy="700" r="34" fill="#1f6fb2" stroke="#ffffff" stroke-width="3"/>
+<text x="110" y="706" text-anchor="middle" font-size="18" font-weight="600" fill="#ffffff">107%</text>
+<text x="110" y="758" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Ernestina</text>
+<circle cx="330" cy="700" r="34" fill="#f2c14e" stroke="#ffffff" stroke-width="3"/>
+<text x="330" y="706" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">63%</text>
+<text x="330" y="654" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Passo Real</text>
+<circle cx="560" cy="700" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="585" y="706" text-anchor="start" font-size="18" font-weight="600" fill="#101523">Dona Francisca</text>
+</g>
+<circle cx="32" cy="843" r="8" fill="#e8833a"/><text x="46" y="848" font-size="14" fill="#4a5268">abaixo de 50%</text>
+<circle cx="168" cy="843" r="8" fill="#f2c14e"/><text x="182" y="848" font-size="14" fill="#4a5268">50 a 69%</text>
+<circle cx="264" cy="843" r="8" fill="#4fb3a9"/><text x="278" y="848" font-size="14" fill="#4a5268">70 a 84%</text>
+<circle cx="360" cy="843" r="8" fill="#1f6fb2"/><text x="374" y="848" font-size="14" fill="#4a5268">85% ou mais</text>
+<circle cx="480" cy="843" r="8" fill="#c9cfdd"/><text x="494" y="848" font-size="14" fill="#4a5268">fio d&#x27;água / sem VU</text>
+</svg>

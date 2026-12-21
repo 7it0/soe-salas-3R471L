@@ -1,0 +1,193 @@
+{
+ "saida": "parana/1a-2027-01-28/briefing",
+ "titulo_pagina": "Briefing · 1ª Sala da RH Paraná 2027 (28/01)",
+ "descricao": "Briefing pré-reunião da 1ª Reunião em 2027 da Sala de Acompanhamento da Região Hidrográfica do Paraná, 28/01/2027, com texto para o Teams e esquema dos reservatórios.",
+ "data_reuniao_extenso": "quinta, 28/01/2027, 10h",
+ "titulo": "1ª Sala do Paraná em 2027: Paranaíba é o ponto de atenção",
+ "subtitulo": "Leitura rápida antes da reunião: como a RH Paraná estava na 12ª Sala (18/12/2026) e o que conferir agora.",
+ "como_ler": "Cada círculo é um reservatório, de montante (esquerda) para jusante (direita), até o rio Paraná. A cor e o número dentro dele são o volume útil (% VU), isto é, quanto do volume utilizável está cheio. O anel vermelho tracejado marca reservatório acima do volume de espera indicado pelo ONS (espaço reservado para amortecer cheias). Círculos cinza pequenos são usinas a fio d'água ou sem VU no painel. Ao lado do nome de cada rio está a ENA em % da MLT (média de longo termo): 100% é normal; acima disso, mais água que o normal.",
+ "fonte_esquema": "Fonte: ONS, apresentação de 18/12/2026, pp. 8, 11, 13–29 e 31; volume útil em 16/12 e ENA de dezembro até 16/12. Esquema sem escala.",
+ "texto_teams": "Boa tarde! Amanhã (28/01), às 10h, temos a 1ª Reunião em 2027 da Sala de Acompanhamento da RH Paraná, com INMET/INPE, CEMADEN e ONS.\n\nComo a bacia estava na 12ª reunião (18/12/2026):\n• Dezembro chuvoso: 173,3 mm até 17/12, praticamente a média do mês inteiro (CEMADEN)\n• O Grande se recuperou: Água Vermelha de 37% para 62% do volume útil e Furnas em 83% (ONS, 16/12)\n• O Paranaíba é o ponto de atenção: ENA em 79% da MLT, Itumbiara em seca severa no índice chuva–vazão e só 42 mm previstos em 14 dias\n• Tietê e Paranapanema muito acima da média (ENA de 271% e 292% da MLT)\n• Marimbondo (77%) e Mascarenhas de Moraes (82%) acima do volume de espera indicado\n\nPontos para amanhã:\n• O Paranaíba recuperou ou Itumbiara segue em seca?\n• Marimbondo e Mascarenhas voltaram para baixo do volume de espera?\n• O pass-through em Três Irmãos terminou? Jupiá parou a geração?\n• Qual modelo acertou a semana de 30/12 a 05/01 (BAM chuvoso, CFS seco)?\n\nBriefing com esquema: https://7it0.github.io/soe-salas-3R471L/parana/1a-2027-01-28/briefing/\nNT da 12ª: https://7it0.github.io/soe-salas-3R471L/parana/12a-2026-12-18/\nSumário das Salas: https://7it0.github.io/soe-salas-3R471L/",
+ "pontos_principais": [
+  "Dezembro chuvoso na bacia: 173,3 mm até 17/12, praticamente a média do mês inteiro (CEMADEN).",
+  "O Grande se recuperou: Água Vermelha de 37% para 62% e Furnas em 83% do volume útil (ONS, 16/12).",
+  "O Paranaíba voltou a preocupar: ENA em 79% da MLT, Itumbiara em seca severa no índice chuva–vazão e só 42 mm previstos em 14 dias.",
+  "Tietê e Paranapanema muito acima da média (ENA de 271% e 292% da MLT); Jupiá e Porto Primavera defluem mais de 10.000 m³/s.",
+  "Marimbondo e Mascarenhas de Moraes acima do volume de espera; Furnas a 2 pontos do seu."
+ ],
+ "nota_fontes": "Este briefing vem da extração, do cruzamento e da crítica dos dados apresentados pelas instituições (INMET, CEMADEN, ONS etc.), que nem sempre convergem. Não é decisão da Sala nem publicação institucional da ANA. Na véspera, os valores são revistos se houver dado mais recente no acervo.",
+ "links": [
+  [
+   "NT da 12ª reunião (18/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/parana/12a-2026-12-18/"
+  ],
+  [
+   "Sumário geral das Salas",
+   "https://7it0.github.io/soe-salas-3R471L/"
+  ]
+ ],
+ "esquema": {
+  "titulo": "RH Paraná · volume útil em 16/12/2026",
+  "largura": 1060,
+  "altura": 800,
+  "trechos": [
+   {
+    "d": "M120 110H330M120 210L330 110M330 110H560M560 110L820 200"
+   },
+   {
+    "d": "M120 360H560M560 360L820 200"
+   },
+   {
+    "d": "M120 520H560M560 520H820"
+   },
+   {
+    "d": "M820 200V710"
+   },
+   {
+    "d": "M600 672H820",
+    "tracejado": true
+   }
+  ],
+  "rotulos": [
+   {
+    "x": 40,
+    "y": 52,
+    "texto": "Rio Paranaíba · ENA 79% da MLT",
+    "tam": 18
+   },
+   {
+    "x": 40,
+    "y": 300,
+    "texto": "Rio Grande · ENA 146% da MLT",
+    "tam": 18
+   },
+   {
+    "x": 40,
+    "y": 464,
+    "texto": "Rio Tietê · ENA 271% da MLT",
+    "tam": 18
+   },
+   {
+    "x": 870,
+    "y": 370,
+    "texto": "Rio Paraná",
+    "tam": 18
+   },
+   {
+    "x": 870,
+    "y": 392,
+    "texto": "ENA 184% da MLT",
+    "peso": 400,
+    "tam": 15,
+    "suave": true
+   },
+   {
+    "x": 585,
+    "y": 700,
+    "texto": "Rio Paranapanema · ENA 292% da MLT",
+    "ancora": "end",
+    "tam": 16
+   }
+  ],
+  "nos": [
+   {
+    "nome": "Emborcação",
+    "x": 120,
+    "y": 110,
+    "vu": 56
+   },
+   {
+    "nome": "Nova Ponte",
+    "x": 120,
+    "y": 210,
+    "vu": 50
+   },
+   {
+    "nome": "Itumbiara",
+    "x": 330,
+    "y": 110,
+    "vu": 66
+   },
+   {
+    "nome": "São Simão",
+    "x": 560,
+    "y": 110,
+    "vu": 56
+   },
+   {
+    "nome": "Furnas",
+    "x": 120,
+    "y": 360,
+    "vu": 83
+   },
+   {
+    "nome": "Masc. de Moraes",
+    "x": 260,
+    "y": 360,
+    "vu": 82,
+    "espera": true
+   },
+   {
+    "nome": "Marimbondo",
+    "x": 410,
+    "y": 360,
+    "vu": 77,
+    "espera": true
+   },
+   {
+    "nome": "Água Vermelha",
+    "x": 560,
+    "y": 360,
+    "vu": 62
+   },
+   {
+    "nome": "Barra Bonita",
+    "x": 120,
+    "y": 520,
+    "vu": 87
+   },
+   {
+    "nome": "Promissão",
+    "x": 330,
+    "y": 520,
+    "vu": 94
+   },
+   {
+    "nome": "Três Irmãos",
+    "x": 560,
+    "y": 520,
+    "vu": 89
+   },
+   {
+    "nome": "Ilha Solteira",
+    "x": 820,
+    "y": 200,
+    "vu": 83,
+    "rotulo": "direita"
+   },
+   {
+    "nome": "Jupiá",
+    "x": 820,
+    "y": 520,
+    "vu": null,
+    "rotulo": "direita",
+    "detalhe": "defl. 10.212 m³/s"
+   },
+   {
+    "nome": "Porto Primavera",
+    "x": 820,
+    "y": 630,
+    "vu": null,
+    "rotulo": "direita",
+    "detalhe": "defl. 10.640 m³/s"
+   },
+   {
+    "nome": "Itaipu",
+    "x": 820,
+    "y": 710,
+    "vu": null,
+    "rotulo": "direita"
+   }
+  ]
+ }
+}

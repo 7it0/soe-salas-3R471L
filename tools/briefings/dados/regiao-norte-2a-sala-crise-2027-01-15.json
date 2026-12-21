@@ -1,0 +1,161 @@
+{
+ "saida": "regiao-norte/2a-sala-crise-2027-01-15/briefing",
+ "titulo_pagina": "Briefing · 2ª Sala de Crise da Região Norte (15/01)",
+ "descricao": "Briefing pré-reunião da 2ª Reunião da Sala de Crise da Região Norte, 15/01/2027, com texto para o Teams e esquema dos rios e reservatórios.",
+ "data_reuniao_extenso": "sexta, 15/01/2027, 15h",
+ "titulo": "2ª Sala de Crise do Norte: seca ainda severa nos rios da Amazônia",
+ "subtitulo": "Leitura rápida antes da reunião: como a Região Norte estava na 1ª Sala de Crise (04/12/2026) e o que conferir agora.",
+ "como_ler": "Cada círculo é um reservatório, de montante para jusante, e a cor e o número dentro dele são o volume útil (% VU), isto é, quanto do volume utilizável está cheio. Círculos cinza pequenos são usinas a fio d'água, reservatórios sem VU informado ou postos de medição. Nos postos, o número abaixo do nome é a cota (nível do rio na régua, em cm), que não é comparável entre postos.",
+ "fonte_esquema": "Fontes: ONS (Balbina, EAR Norte), CEMADEN e CENSIPAM (cotas), 1ª Sala de Crise de 04/12/2026; Tucuruí da 12ª Sala do Tocantins (17/12/2026). Esquema sem escala.",
+ "texto_teams": "Boa tarde! Amanhã (15/01), às 15h, temos a 2ª Reunião da Sala de Crise da Região Norte.\n\nComo a região estava na 1ª Sala de Crise (04/12/2026):\n• Rio Branco em seca excepcional: Boa Vista com 14 cm e 95% de Roraima em seca grave (CEMADEN)\n• Manaus com 15,84 m e anomalia extrema; TSI de curto prazo entre −2,2 e −3,3 nos principais rios (Negro, Solimões, Purus, Amazonas)\n• 52 municípios do Amazonas em emergência e 86% do Acre em seca grave\n• Balbina em 30% do volume útil e EAR do Norte em 50% (ONS); Tucuruí em 34,58% em 17/12 (Sala do Tocantins)\n• Floração de cianobactérias no rio Bacajá, nos 40 km finais (Norte Energia)\n\nPontos para amanhã:\n• A chuva prevista para dezembro (86 a 142 mm em 14 dias) fez os rios subirem?\n• Boa Vista e Manaus saíram dos níveis críticos?\n• Balbina e Tucuruí recuperaram volume útil?\n• A floração no Bacajá terminou?\n\nBriefing com esquema: https://7it0.github.io/soe-salas-3R471L/regiao-norte/2a-sala-crise-2027-01-15/briefing/\nNT da 1ª Sala de Crise: https://7it0.github.io/soe-salas-3R471L/regiao-norte/1a-sala-crise-2026-12-04/\nSumário das Salas: https://7it0.github.io/soe-salas-3R471L/",
+ "pontos_principais": [
+  "Seca severa a excepcional nos principais rios: TSI de curto prazo entre −2,2 e −3,3 (CEMADEN).",
+  "Boa Vista com 14 cm (7% da MLT) e Manaus com 15,84 m, ambos em anomalia extrema.",
+  "Balbina em 30% do volume útil e EAR do Norte em 50% (ONS).",
+  "Floração de cianobactérias nos 40 km finais do rio Bacajá (Norte Energia).",
+  "52 municípios do Amazonas em emergência; 95% de Roraima e 86% do Acre em seca grave."
+ ],
+ "nota_fontes": "Este briefing vem da extração, do cruzamento e da crítica dos dados apresentados pelas instituições (INMET, CEMADEN, ONS etc.), que nem sempre convergem. Não é decisão da Sala nem publicação institucional da ANA. Na véspera, os valores são revistos se houver dado mais recente no acervo.",
+ "links": [
+  [
+   "NT da 1ª Sala de Crise (04/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/regiao-norte/1a-sala-crise-2026-12-04/"
+  ],
+  [
+   "NT da 12ª Sala do Tocantins (17/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/tocantins/12a-2026-12-17/"
+  ],
+  [
+   "Sumário geral das Salas",
+   "https://7it0.github.io/soe-salas-3R471L/"
+  ]
+ ],
+ "esquema": {
+  "titulo": "Região Norte · reservatórios e cotas em dez/2026",
+  "largura": 1060,
+  "altura": 600,
+  "trechos": [
+   {
+    "d": "M80 300H1000"
+   },
+   {
+    "d": "M430 120V300"
+   },
+   {
+    "d": "M300 120L430 300",
+    "tracejado": true
+   },
+   {
+    "d": "M480 480L560 300"
+   },
+   {
+    "d": "M700 480V300"
+   },
+   {
+    "d": "M820 480V300"
+   },
+   {
+    "d": "M960 480V300",
+    "tracejado": true
+   }
+  ],
+  "rotulos": [
+   {
+    "x": 80,
+    "y": 270,
+    "texto": "Solimões → Amazonas",
+    "tam": 18
+   },
+   {
+    "x": 990,
+    "y": 270,
+    "texto": "Foz",
+    "ancora": "end",
+    "peso": 400,
+    "tam": 15,
+    "suave": true
+   }
+  ],
+  "nos": [
+   {
+    "nome": "Tabatinga",
+    "x": 80,
+    "y": 300,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": "360 cm"
+   },
+   {
+    "nome": "Boa Vista (rio Branco)",
+    "x": 430,
+    "y": 120,
+    "vu": null,
+    "rotulo": "direita",
+    "detalhe": "14 cm · seca excepcional"
+   },
+   {
+    "nome": "Balbina",
+    "x": 300,
+    "y": 120,
+    "vu": 30,
+    "rotulo": "acima"
+   },
+   {
+    "nome": "Manaus · 1.584 cm",
+    "x": 430,
+    "y": 300,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": ""
+   },
+   {
+    "nome": "Sto. Antônio / Jirau",
+    "x": 480,
+    "y": 480,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": "rio Madeira"
+   },
+   {
+    "nome": "Óbidos · 48 cm",
+    "x": 620,
+    "y": 300,
+    "vu": null,
+    "rotulo": "acima",
+    "detalhe": ""
+   },
+   {
+    "nome": "Belo Monte",
+    "x": 700,
+    "y": 480,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": "Xingu · Bacajá"
+   },
+   {
+    "nome": "Santarém · 117 cm",
+    "x": 820,
+    "y": 300,
+    "vu": null,
+    "rotulo": "acima",
+    "detalhe": ""
+   },
+   {
+    "nome": "São Manoel",
+    "x": 820,
+    "y": 480,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": "Teles Pires"
+   },
+   {
+    "nome": "Tucuruí",
+    "x": 960,
+    "y": 480,
+    "vu": 34.58,
+    "rotulo": "esquerda",
+    "detalhe": ""
+   }
+  ]
+ }
+}

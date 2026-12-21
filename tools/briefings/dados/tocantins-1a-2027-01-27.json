@@ -1,0 +1,104 @@
+{
+ "saida": "tocantins/1a-2027-01-27/briefing",
+ "titulo_pagina": "Briefing · 1ª Sala do Tocantins 2027 (27/01)",
+ "descricao": "Briefing pré-reunião da 1ª Reunião em 2027 da Sala de Acompanhamento do Sistema Hídrico do Rio Tocantins, 27/01/2027, com texto para o Teams e esquema dos reservatórios.",
+ "data_reuniao_extenso": "quarta, 27/01/2027, 10h",
+ "titulo": "1ª Sala do Tocantins em 2027: Tucuruí e Serra da Mesa baixos",
+ "subtitulo": "Leitura rápida antes da reunião: como o Tocantins estava na 12ª Sala (17/12/2026) e o que conferir agora.",
+ "como_ler": "Cada círculo é um reservatório, de montante para jusante, e a cor e o número dentro dele são o volume útil (% VU), isto é, quanto do volume utilizável está cheio. Círculos cinza pequenos são usinas a fio d'água, reservatórios sem VU informado ou postos de medição. Ao lado do nome de cada usina, a vazão natural de dezembro em % da MLT (média de longo termo): 100% é normal; abaixo, mais seco.",
+ "fonte_esquema": "Fonte: ONS, apresentação da 12ª Sala (17/12/2026). Esquema sem escala.",
+ "texto_teams": "Boa tarde! Amanhã (27/01), às 10h, temos a 1ª Reunião em 2027 da Sala de Acompanhamento do Sistema Hídrico do Rio Tocantins, com INMET/INPE, CEMADEN e ONS.\n\nComo a bacia estava na 12ª reunião (17/12/2026):\n• Dezembro seco: 57,9 mm no Tocantins até 16/12, para uma média de 195 mm no mês; desde outubro, 73% da climatologia (CEMADEN)\n• Tucuruí em 34,58% do volume útil, com curva de referência de ≈ 30% no fim de dezembro; Serra da Mesa em 40,51%, com projeção de 40% em 31/12 (ONS)\n• Vazões naturais de dezembro em ≈ 34–36% da MLT em Serra da Mesa e Estreito (ONS)\n• Seca hidrológica no TSI-12 do CEMADEN em Tucuruí (−1,33), Araguatins (−1,28) e Conceição do Araguaia (−1,40)\n• Previsão de então: só 35 a 49 mm em 14 dias (GEFS) e JFM abaixo da normal no norte da bacia (INMET)\n\nPontos para amanhã:\n• Janeiro trouxe a chuva que faltou em dezembro?\n• Tucuruí ficou acima da curva de referência? Serra da Mesa segue perto de 40%?\n• Serra da Mesa manteve a defluência mínima de 300 m³/s?\n\nBriefing com esquema: https://7it0.github.io/soe-salas-3R471L/tocantins/1a-2027-01-27/briefing/\nNT da 12ª: https://7it0.github.io/soe-salas-3R471L/tocantins/12a-2026-12-17/\nSumário das Salas: https://7it0.github.io/soe-salas-3R471L/",
+ "pontos_principais": [
+  "Dezembro seco: 57,9 mm até 16/12, menos de um terço da média do mês (CEMADEN).",
+  "Tucuruí em 34,58% e Serra da Mesa em 40,51% do volume útil (ONS, 17/12).",
+  "Vazões naturais de dezembro em ≈ 34–36% da MLT em Serra da Mesa e Estreito.",
+  "Previsão de então: 35 a 49 mm em 14 dias e trimestre JFM abaixo da normal no norte da bacia."
+ ],
+ "nota_fontes": "Este briefing vem da extração, do cruzamento e da crítica dos dados apresentados pelas instituições (INMET, CEMADEN, ONS etc.), que nem sempre convergem. Não é decisão da Sala nem publicação institucional da ANA. Na véspera, os valores são revistos se houver dado mais recente no acervo.",
+ "links": [
+  [
+   "NT da 12ª reunião (17/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/tocantins/12a-2026-12-17/"
+  ],
+  [
+   "Sumário geral das Salas",
+   "https://7it0.github.io/soe-salas-3R471L/"
+  ]
+ ],
+ "esquema": {
+  "titulo": "Tocantins · volume útil em 17/12/2026",
+  "largura": 1060,
+  "altura": 480,
+  "trechos": [
+   {
+    "d": "M110 200H900"
+   },
+   {
+    "d": "M820 380V200"
+   }
+  ],
+  "rotulos": [
+   {
+    "x": 60,
+    "y": 90,
+    "texto": "Rio Tocantins",
+    "tam": 19
+   },
+   {
+    "x": 835,
+    "y": 420,
+    "texto": "Rio Araguaia",
+    "peso": 400,
+    "tam": 15,
+    "suave": true
+   }
+  ],
+  "nos": [
+   {
+    "nome": "Serra da Mesa",
+    "x": 110,
+    "y": 200,
+    "vu": 40.51,
+    "detalhe": "VN dez.: 34% da MLT"
+   },
+   {
+    "nome": "Cana Brava / Peixe",
+    "x": 290,
+    "y": 200,
+    "vu": null,
+    "detalhe": "fio d'água"
+   },
+   {
+    "nome": "Lajeado",
+    "x": 480,
+    "y": 200,
+    "vu": null,
+    "detalhe": "fio d'água"
+   },
+   {
+    "nome": "Estreito",
+    "x": 680,
+    "y": 200,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": "VN dez.: 36% da MLT"
+   },
+   {
+    "nome": "Conceição do Araguaia",
+    "x": 820,
+    "y": 380,
+    "vu": null,
+    "rotulo": "esquerda",
+    "detalhe": "TSI-12 −1,40"
+   },
+   {
+    "nome": "Tucuruí",
+    "x": 900,
+    "y": 200,
+    "vu": 34.58,
+    "rotulo": "abaixo",
+    "detalhe": "ref. fim dez.: ≈ 30%"
+   }
+  ]
+ }
+}

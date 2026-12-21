@@ -1,0 +1,49 @@
+<svg viewBox="0 0 1060 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Região Norte · reservatórios e cotas em dez/2026" font-family="Inter,system-ui,sans-serif">
+<rect width="1060" height="640" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="600" fill="#101523">Região Norte · reservatórios e cotas em dez/2026</text>
+<g transform="translate(0,40)">
+<g stroke="#9aa6c8" stroke-width="4" fill="none">
+<path d="M80 300H1000"/>
+<path d="M430 120V300"/>
+<path d="M300 120L430 300" stroke-dasharray="8 6"/>
+<path d="M480 480L560 300"/>
+<path d="M700 480V300"/>
+<path d="M820 480V300"/>
+<path d="M960 480V300" stroke-dasharray="8 6"/>
+</g>
+<text x="80" y="270" font-size="18" font-weight="600" text-anchor="start" fill="#101523">Solimões → Amazonas</text>
+<text x="990" y="270" font-size="15" font-weight="400" text-anchor="end" fill="#4a5268">Foz</text>
+<circle cx="80" cy="300" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="80" y="337" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Tabatinga</text>
+<text x="80" y="357" text-anchor="middle" font-size="15" fill="#4a5268">360 cm</text>
+<circle cx="430" cy="120" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="455" y="126" text-anchor="start" font-size="18" font-weight="600" fill="#101523">Boa Vista (rio Branco)</text>
+<text x="455" y="146" text-anchor="start" font-size="15" fill="#4a5268">14 cm · seca excepcional</text>
+<circle cx="300" cy="120" r="34" fill="#e8833a" stroke="#ffffff" stroke-width="3"/>
+<text x="300" y="126" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">30%</text>
+<text x="300" y="74" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Balbina</text>
+<circle cx="430" cy="300" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="430" y="337" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Manaus · 1.584 cm</text>
+<circle cx="480" cy="480" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="480" y="517" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Sto. Antônio / Jirau</text>
+<text x="480" y="537" text-anchor="middle" font-size="15" fill="#4a5268">rio Madeira</text>
+<circle cx="620" cy="300" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="620" y="275" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Óbidos · 48 cm</text>
+<circle cx="700" cy="480" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="700" y="517" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Belo Monte</text>
+<text x="700" y="537" text-anchor="middle" font-size="15" fill="#4a5268">Xingu · Bacajá</text>
+<circle cx="820" cy="300" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="820" y="275" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Santarém · 117 cm</text>
+<circle cx="820" cy="480" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="820" y="517" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">São Manoel</text>
+<text x="820" y="537" text-anchor="middle" font-size="15" fill="#4a5268">Teles Pires</text>
+<circle cx="960" cy="480" r="34" fill="#e8833a" stroke="#ffffff" stroke-width="3"/>
+<text x="960" y="486" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">34,6%</text>
+<text x="914" y="486" text-anchor="end" font-size="18" font-weight="600" fill="#101523">Tucuruí</text>
+</g>
+<circle cx="32" cy="613" r="8" fill="#e8833a"/><text x="46" y="618" font-size="14" fill="#4a5268">abaixo de 50%</text>
+<circle cx="168" cy="613" r="8" fill="#f2c14e"/><text x="182" y="618" font-size="14" fill="#4a5268">50 a 69%</text>
+<circle cx="264" cy="613" r="8" fill="#4fb3a9"/><text x="278" y="618" font-size="14" fill="#4a5268">70 a 84%</text>
+<circle cx="360" cy="613" r="8" fill="#1f6fb2"/><text x="374" y="618" font-size="14" fill="#4a5268">85% ou mais</text>
+<circle cx="480" cy="613" r="8" fill="#c9cfdd"/><text x="494" y="618" font-size="14" fill="#4a5268">fio d&#x27;água / sem VU</text>
+</svg>

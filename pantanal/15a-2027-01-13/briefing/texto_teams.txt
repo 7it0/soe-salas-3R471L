@@ -1,0 +1,16 @@
+Boa tarde! Amanhã (13/01), às 15h, temos a 15ª Reunião de Avaliação das Condições Hidrometeorológicas da Bacia do Alto Paraguai (Pantanal), com INMET/INPE, CEMADEN, SGB e ONS.
+
+Como a bacia estava na 14ª reunião (03/12/2026):
+• Cheia localizada em Porto Murtinho: 569–573 cm, com subida de 358 cm em 14 dias; Miranda subiu 337 cm (SGB)
+• Ladário em 103 cm, com média do mês em 54% da MLT e seca hidrológica persistente (TSI-12 −1,50, CEMADEN)
+• Manso em 69,7% do volume útil, com defluência de 101 m³/s (mínima de 80 m³/s) (ONS)
+• Previsão de então: ~92 mm em 14 dias na bacia e ~69 mm na sub-bacia de Ladário (GEFS); GloFAS indicava 140 cm em Ladário e 715 cm em Porto Murtinho
+
+Pontos para amanhã:
+• Porto Murtinho chegou perto dos 715 cm previstos? Como está a situação da cidade?
+• Ladário começou a subir com a chuva de dezembro ou segue em seca?
+• Manso: a simulação indicava 70,8% ao fim do horizonte. O que foi observado?
+
+Briefing com esquema: https://7it0.github.io/soe-salas-3R471L/pantanal/15a-2027-01-13/briefing/
+NT da 14ª: https://7it0.github.io/soe-salas-3R471L/pantanal/14a-2026-12-03/
+Sumário das Salas: https://7it0.github.io/soe-salas-3R471L/

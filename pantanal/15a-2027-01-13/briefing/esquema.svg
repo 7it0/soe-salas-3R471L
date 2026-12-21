@@ -1,0 +1,40 @@
+<svg viewBox="0 0 1060 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alto Paraguai · Manso e cotas em 03/12/2026" font-family="Inter,system-ui,sans-serif">
+<rect width="1060" height="600" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="600" fill="#101523">Alto Paraguai · Manso e cotas em 03/12/2026</text>
+<g transform="translate(0,40)">
+<g stroke="#9aa6c8" stroke-width="4" fill="none">
+<path d="M120 160L330 160L330 330"/>
+<path d="M120 330H330H600H850"/>
+<path d="M720 470V330"/>
+<path d="M850 330V470"/>
+</g>
+<text x="60" y="90" font-size="18" font-weight="600" text-anchor="start" fill="#101523">Rio Manso → rio Cuiabá</text>
+<text x="60" y="290" font-size="18" font-weight="600" text-anchor="start" fill="#101523">Rio Paraguai</text>
+<circle cx="120" cy="160" r="34" fill="#f2c14e" stroke="#ffffff" stroke-width="3"/>
+<text x="120" y="166" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">69,7%</text>
+<text x="120" y="218" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Manso</text>
+<text x="120" y="238" text-anchor="middle" font-size="15" fill="#4a5268">defl. 101 m³/s</text>
+<circle cx="330" cy="160" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="355" y="166" text-anchor="start" font-size="18" font-weight="600" fill="#101523">Cuiabá</text>
+<text x="355" y="186" text-anchor="start" font-size="15" fill="#4a5268">123 cm</text>
+<circle cx="120" cy="330" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="120" y="367" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Cáceres</text>
+<text x="120" y="387" text-anchor="middle" font-size="15" fill="#4a5268">180 cm</text>
+<circle cx="600" cy="330" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="600" y="367" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Ladário</text>
+<text x="600" y="387" text-anchor="middle" font-size="15" fill="#4a5268">103 cm · seca</text>
+<circle cx="720" cy="470" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="695" y="476" text-anchor="end" font-size="18" font-weight="600" fill="#101523">Miranda</text>
+<text x="695" y="496" text-anchor="end" font-size="15" fill="#4a5268">704 cm · +337 cm</text>
+<circle cx="850" cy="330" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="875" y="336" text-anchor="start" font-size="18" font-weight="600" fill="#101523">Porto Murtinho</text>
+<text x="875" y="356" text-anchor="start" font-size="15" fill="#4a5268">569 cm · cheia</text>
+<circle cx="850" cy="470" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="850" y="507" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Foz do Apa</text>
+</g>
+<circle cx="32" cy="573" r="8" fill="#e8833a"/><text x="46" y="578" font-size="14" fill="#4a5268">abaixo de 50%</text>
+<circle cx="168" cy="573" r="8" fill="#f2c14e"/><text x="182" y="578" font-size="14" fill="#4a5268">50 a 69%</text>
+<circle cx="264" cy="573" r="8" fill="#4fb3a9"/><text x="278" y="578" font-size="14" fill="#4a5268">70 a 84%</text>
+<circle cx="360" cy="573" r="8" fill="#1f6fb2"/><text x="374" y="578" font-size="14" fill="#4a5268">85% ou mais</text>
+<circle cx="480" cy="573" r="8" fill="#c9cfdd"/><text x="494" y="578" font-size="14" fill="#4a5268">fio d&#x27;água / sem VU</text>
+</svg>

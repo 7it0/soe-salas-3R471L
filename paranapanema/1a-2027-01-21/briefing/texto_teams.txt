@@ -1,0 +1,17 @@
+Boa tarde! Amanhã (21/01), às 15h, temos a 1ª Reunião em 2027 da Sala de Acompanhamento do Sistema Hídrico do Rio Paranapanema, com INPE/INMET, CEMADEN e ONS.
+
+Como a bacia estava na 12ª reunião (10/12/2026):
+• Energia armazenada na bacia em 81% e ENA em 235% da MLT (ONS)
+• Jurumirim 80,8%, Chavantes 79,2%, Capivara 82,6% e Mauá 93,3% do volume útil
+• TSI-3 em excesso excepcional (2,37 a 2,55) e nenhum dos 285 municípios em seca (CEMADEN)
+• Volume de espera mais baixo a partir de 26/12: Jurumirim 85%, Chavantes 75% e Capivara 83,4%. Chavantes já estava acima
+• Previsão de então: ≈ 158 mm em 14 dias (GEFS) e BAM com janeiro e fevereiro abaixo da média
+
+Pontos para amanhã:
+• Chavantes e Capivara foram trazidos para o volume de espera? Com quais defluências?
+• O janeiro mais seco previsto pelo BAM se confirmou?
+• Houve cheia em Capivara/Jataizinho (pico previsto de 420 cm, GloFAS)?
+
+Briefing com esquema: https://7it0.github.io/soe-salas-3R471L/paranapanema/1a-2027-01-21/briefing/
+NT da 12ª: https://7it0.github.io/soe-salas-3R471L/paranapanema/12a-2026-12-10/
+Sumário das Salas: https://7it0.github.io/soe-salas-3R471L/

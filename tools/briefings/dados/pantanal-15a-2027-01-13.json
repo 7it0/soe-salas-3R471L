@@ -1,0 +1,116 @@
+{
+ "saida": "pantanal/15a-2027-01-13/briefing",
+ "titulo_pagina": "Briefing · 15ª Avaliação do Pantanal (13/01)",
+ "descricao": "Briefing pré-reunião da 15ª Reunião de Avaliação das Condições Hidrometeorológicas da Bacia do Alto Paraguai (Pantanal), 13/01/2027, com texto para o Teams e esquema da bacia.",
+ "data_reuniao_extenso": "quarta, 13/01/2027, 15h",
+ "titulo": "15ª do Pantanal: cheia em Porto Murtinho, seca em Ladário",
+ "subtitulo": "Leitura rápida antes da reunião: como o Alto Paraguai estava na 14ª (03/12/2026) e o que conferir agora.",
+ "como_ler": "Cada círculo é um reservatório, de montante para jusante, e a cor e o número dentro dele são o volume útil (% VU), isto é, quanto do volume utilizável está cheio. Círculos cinza pequenos são usinas a fio d'água, reservatórios sem VU informado ou postos de medição. Nos postos de medição, o número abaixo do nome é a cota (nível do rio na régua, em cm). A cota não é comparável entre postos: cada régua tem seu próprio zero.",
+ "fonte_esquema": "Fontes: ONS (Manso) e SGB/CEMADEN (cotas), 14ª reunião de 03/12/2026. Esquema sem escala.",
+ "texto_teams": "Boa tarde! Amanhã (13/01), às 15h, temos a 15ª Reunião de Avaliação das Condições Hidrometeorológicas da Bacia do Alto Paraguai (Pantanal), com INMET/INPE, CEMADEN, SGB e ONS.\n\nComo a bacia estava na 14ª reunião (03/12/2026):\n• Cheia localizada em Porto Murtinho: 569–573 cm, com subida de 358 cm em 14 dias; Miranda subiu 337 cm (SGB)\n• Ladário em 103 cm, com média do mês em 54% da MLT e seca hidrológica persistente (TSI-12 −1,50, CEMADEN)\n• Manso em 69,7% do volume útil, com defluência de 101 m³/s (mínima de 80 m³/s) (ONS)\n• Previsão de então: ~92 mm em 14 dias na bacia e ~69 mm na sub-bacia de Ladário (GEFS); GloFAS indicava 140 cm em Ladário e 715 cm em Porto Murtinho\n\nPontos para amanhã:\n• Porto Murtinho chegou perto dos 715 cm previstos? Como está a situação da cidade?\n• Ladário começou a subir com a chuva de dezembro ou segue em seca?\n• Manso: a simulação indicava 70,8% ao fim do horizonte. O que foi observado?\n\nBriefing com esquema: https://7it0.github.io/soe-salas-3R471L/pantanal/15a-2027-01-13/briefing/\nNT da 14ª: https://7it0.github.io/soe-salas-3R471L/pantanal/14a-2026-12-03/\nSumário das Salas: https://7it0.github.io/soe-salas-3R471L/",
+ "pontos_principais": [
+  "Dois extremos na mesma bacia: cheia em Porto Murtinho (569–573 cm) e seca hidrológica persistente em Ladário (103 cm; TSI-12 −1,50).",
+  "Miranda e Porto Murtinho subiram mais de 3 m em 14 dias (SGB).",
+  "Manso em 69,7% do volume útil, com defluência de 101 m³/s; simulação do ONS chegava a 70,8%.",
+  "Previsão de então: ~92 mm em 14 dias na bacia (GEFS), com Porto Murtinho podendo chegar a 715 cm (GloFAS)."
+ ],
+ "nota_fontes": "Este briefing vem da extração, do cruzamento e da crítica dos dados apresentados pelas instituições (INMET, CEMADEN, ONS etc.), que nem sempre convergem. Não é decisão da Sala nem publicação institucional da ANA. Na véspera, os valores são revistos se houver dado mais recente no acervo.",
+ "links": [
+  [
+   "NT da 14ª reunião (03/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/pantanal/14a-2026-12-03/"
+  ],
+  [
+   "Sumário geral das Salas",
+   "https://7it0.github.io/soe-salas-3R471L/"
+  ]
+ ],
+ "esquema": {
+  "titulo": "Alto Paraguai · Manso e cotas em 03/12/2026",
+  "largura": 1060,
+  "altura": 560,
+  "trechos": [
+   {
+    "d": "M120 160L330 160L330 330"
+   },
+   {
+    "d": "M120 330H330H600H850"
+   },
+   {
+    "d": "M720 470V330"
+   },
+   {
+    "d": "M850 330V470"
+   }
+  ],
+  "rotulos": [
+   {
+    "x": 60,
+    "y": 90,
+    "texto": "Rio Manso → rio Cuiabá",
+    "tam": 18
+   },
+   {
+    "x": 60,
+    "y": 290,
+    "texto": "Rio Paraguai",
+    "tam": 18
+   }
+  ],
+  "nos": [
+   {
+    "nome": "Manso",
+    "x": 120,
+    "y": 160,
+    "vu": 69.7,
+    "detalhe": "defl. 101 m³/s"
+   },
+   {
+    "nome": "Cuiabá",
+    "x": 330,
+    "y": 160,
+    "vu": null,
+    "rotulo": "direita",
+    "detalhe": "123 cm"
+   },
+   {
+    "nome": "Cáceres",
+    "x": 120,
+    "y": 330,
+    "vu": null,
+    "detalhe": "180 cm"
+   },
+   {
+    "nome": "Ladário",
+    "x": 600,
+    "y": 330,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": "103 cm · seca"
+   },
+   {
+    "nome": "Miranda",
+    "x": 720,
+    "y": 470,
+    "vu": null,
+    "rotulo": "esquerda",
+    "detalhe": "704 cm · +337 cm"
+   },
+   {
+    "nome": "Porto Murtinho",
+    "x": 850,
+    "y": 330,
+    "vu": null,
+    "rotulo": "direita",
+    "detalhe": "569 cm · cheia"
+   },
+   {
+    "nome": "Foz do Apa",
+    "x": 850,
+    "y": 470,
+    "vu": null,
+    "rotulo": "abaixo"
+   }
+  ]
+ }
+}

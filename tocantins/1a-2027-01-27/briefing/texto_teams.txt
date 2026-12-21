@@ -1,0 +1,17 @@
+Boa tarde! Amanhã (27/01), às 10h, temos a 1ª Reunião em 2027 da Sala de Acompanhamento do Sistema Hídrico do Rio Tocantins, com INMET/INPE, CEMADEN e ONS.
+
+Como a bacia estava na 12ª reunião (17/12/2026):
+• Dezembro seco: 57,9 mm no Tocantins até 16/12, para uma média de 195 mm no mês; desde outubro, 73% da climatologia (CEMADEN)
+• Tucuruí em 34,58% do volume útil, com curva de referência de ≈ 30% no fim de dezembro; Serra da Mesa em 40,51%, com projeção de 40% em 31/12 (ONS)
+• Vazões naturais de dezembro em ≈ 34–36% da MLT em Serra da Mesa e Estreito (ONS)
+• Seca hidrológica no TSI-12 do CEMADEN em Tucuruí (−1,33), Araguatins (−1,28) e Conceição do Araguaia (−1,40)
+• Previsão de então: só 35 a 49 mm em 14 dias (GEFS) e JFM abaixo da normal no norte da bacia (INMET)
+
+Pontos para amanhã:
+• Janeiro trouxe a chuva que faltou em dezembro?
+• Tucuruí ficou acima da curva de referência? Serra da Mesa segue perto de 40%?
+• Serra da Mesa manteve a defluência mínima de 300 m³/s?
+
+Briefing com esquema: https://7it0.github.io/soe-salas-3R471L/tocantins/1a-2027-01-27/briefing/
+NT da 12ª: https://7it0.github.io/soe-salas-3R471L/tocantins/12a-2026-12-17/
+Sumário das Salas: https://7it0.github.io/soe-salas-3R471L/

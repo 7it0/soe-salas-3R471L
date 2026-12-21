@@ -1,0 +1,40 @@
+<svg viewBox="0 0 1060 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Paraíba do Sul · volume útil em 17/12/2026" font-family="Inter,system-ui,sans-serif">
+<rect width="1060" height="580" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="600" fill="#101523">Paraíba do Sul · volume útil em 17/12/2026</text>
+<g transform="translate(0,40)">
+<g stroke="#9aa6c8" stroke-width="4" fill="none">
+<path d="M110 200H960"/>
+<path d="M445 380V200"/>
+<path d="M780 200V400"/>
+<path d="M780 400H960" stroke-dasharray="8 6"/>
+</g>
+<text x="60" y="80" font-size="20" font-weight="600" text-anchor="start" fill="#101523">Armazenamento equivalente: 70,06%</text>
+<text x="60" y="106" font-size="16" font-weight="400" text-anchor="start" fill="#4a5268">vazão natural de dezembro: 192% a 212% da MLT; Santa Cecília 327%</text>
+<circle cx="110" cy="200" r="34" fill="#f2c14e" stroke="#ffffff" stroke-width="3"/>
+<text x="110" y="206" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">60,5%</text>
+<text x="110" y="258" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Paraibuna</text>
+<circle cx="330" cy="200" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<text x="330" y="206" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">78,7%</text>
+<text x="330" y="258" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Santa Branca</text>
+<circle cx="445" cy="380" r="34" fill="#1f6fb2" stroke="#ffffff" stroke-width="3"/>
+<text x="445" y="386" text-anchor="middle" font-size="18" font-weight="600" fill="#ffffff">98,3%</text>
+<text x="491" y="386" text-anchor="start" font-size="18" font-weight="600" fill="#101523">Jaguari</text>
+<text x="491" y="406" text-anchor="start" font-size="15" fill="#4a5268">defl. 8 m³/s</text>
+<circle cx="560" cy="200" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<text x="560" y="206" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">70,2%</text>
+<text x="560" y="154" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Funil</text>
+<circle cx="780" cy="200" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="780" y="175" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Santa Cecília · 993 m³/s</text>
+<circle cx="960" cy="200" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="960" y="237" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Ilha dos Pombos</text>
+<text x="960" y="257" text-anchor="middle" font-size="15" fill="#4a5268">defl. 1.557 m³/s</text>
+<circle cx="960" cy="400" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<text x="960" y="406" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">84,7%</text>
+<text x="960" y="354" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Lajes (Light)</text>
+</g>
+<circle cx="32" cy="553" r="8" fill="#e8833a"/><text x="46" y="558" font-size="14" fill="#4a5268">abaixo de 50%</text>
+<circle cx="168" cy="553" r="8" fill="#f2c14e"/><text x="182" y="558" font-size="14" fill="#4a5268">50 a 69%</text>
+<circle cx="264" cy="553" r="8" fill="#4fb3a9"/><text x="278" y="558" font-size="14" fill="#4a5268">70 a 84%</text>
+<circle cx="360" cy="553" r="8" fill="#1f6fb2"/><text x="374" y="558" font-size="14" fill="#4a5268">85% ou mais</text>
+<circle cx="480" cy="553" r="8" fill="#c9cfdd"/><text x="494" y="558" font-size="14" fill="#4a5268">fio d&#x27;água / sem VU</text>
+</svg>

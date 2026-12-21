@@ -1,0 +1,38 @@
+<svg viewBox="0 0 1060 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Paranapanema · volume útil em 10/12/2026" font-family="Inter,system-ui,sans-serif">
+<rect width="1060" height="520" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="600" fill="#101523">Paranapanema · volume útil em 10/12/2026</text>
+<g transform="translate(0,40)">
+<g stroke="#9aa6c8" stroke-width="4" fill="none">
+<path d="M110 200H330H560H780H960"/>
+<path d="M780 380V200"/>
+</g>
+<text x="60" y="90" font-size="19" font-weight="600" text-anchor="start" fill="#101523">Rio Paranapanema · ENA 235% da MLT</text>
+<text x="800" y="445" font-size="15" font-weight="400" text-anchor="start" fill="#4a5268">Rio Tibagi</text>
+<circle cx="110" cy="200" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<text x="110" y="206" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">80,8%</text>
+<text x="110" y="258" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Jurumirim</text>
+<text x="110" y="278" text-anchor="middle" font-size="15" fill="#4a5268">espera: 85%</text>
+<circle cx="330" cy="200" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<circle cx="330" cy="200" r="41" fill="none" stroke="#d62839" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="330" y="206" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">79,2%</text>
+<text x="330" y="258" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Chavantes</text>
+<text x="330" y="278" text-anchor="middle" font-size="15" fill="#4a5268">espera: 75%</text>
+<circle cx="560" cy="200" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="560" y="237" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Salto Grande / Canoas</text>
+<text x="560" y="257" text-anchor="middle" font-size="15" fill="#4a5268">fio d&#x27;água</text>
+<circle cx="780" cy="200" r="34" fill="#4fb3a9" stroke="#ffffff" stroke-width="3"/>
+<text x="780" y="206" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">82,6%</text>
+<text x="780" y="154" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Capivara</text>
+<circle cx="780" cy="380" r="34" fill="#1f6fb2" stroke="#ffffff" stroke-width="3"/>
+<text x="780" y="386" text-anchor="middle" font-size="18" font-weight="600" fill="#ffffff">93,3%</text>
+<text x="734" y="386" text-anchor="end" font-size="18" font-weight="600" fill="#101523">Mauá</text>
+<circle cx="960" cy="200" r="13" fill="#c9cfdd" stroke="#ffffff" stroke-width="3"/>
+<text x="960" y="237" text-anchor="middle" font-size="18" font-weight="600" fill="#101523">Taquaruçu / Rosana</text>
+<text x="960" y="257" text-anchor="middle" font-size="15" fill="#4a5268">fio d&#x27;água</text>
+</g>
+<circle cx="32" cy="493" r="8" fill="#e8833a"/><text x="46" y="498" font-size="14" fill="#4a5268">abaixo de 50%</text>
+<circle cx="168" cy="493" r="8" fill="#f2c14e"/><text x="182" y="498" font-size="14" fill="#4a5268">50 a 69%</text>
+<circle cx="264" cy="493" r="8" fill="#4fb3a9"/><text x="278" y="498" font-size="14" fill="#4a5268">70 a 84%</text>
+<circle cx="360" cy="493" r="8" fill="#1f6fb2"/><text x="374" y="498" font-size="14" fill="#4a5268">85% ou mais</text>
+<circle cx="480" cy="493" r="8" fill="#c9cfdd"/><text x="494" y="498" font-size="14" fill="#4a5268">fio d&#x27;água / sem VU</text>
+</svg>

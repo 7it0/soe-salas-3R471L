@@ -1,0 +1,121 @@
+{
+ "saida": "gaops/118a-2027-01-12/briefing",
+ "titulo_pagina": "Briefing · 118ª Reunião do GAOPS (12/01)",
+ "descricao": "Briefing pré-reunião da 118ª Reunião do GAOPS (Paraíba do Sul), 12/01/2027, com texto para o Teams e esquema dos reservatórios coloridos pelo volume útil.",
+ "data_reuniao_extenso": "terça, 12/01/2027, 15h",
+ "titulo": "118ª do GAOPS: Jaguari quase cheio e reservatórios em alta",
+ "subtitulo": "Leitura rápida antes da reunião: como o Paraíba do Sul estava na 2ª Extraordinária (18/12/2026) e o que conferir agora.",
+ "como_ler": "Cada círculo é um reservatório, de montante para jusante, e a cor e o número dentro dele são o volume útil (% VU), isto é, quanto do volume utilizável está cheio. Círculos cinza pequenos são usinas a fio d'água, reservatórios sem VU informado ou postos de medição. O armazenamento equivalente soma Paraibuna, Santa Branca, Jaguari e Funil num só número. A vazão natural de dezembro está em % da MLT (média de longo termo): 100% é normal.",
+ "fonte_esquema": "Fonte: ANA, dados de 17/12/2026 apresentados na 2ª Reunião Extraordinária do GAOPS (18/12/2026). Esquema sem escala.",
+ "texto_teams": "Boa tarde! Amanhã (12/01), às 15h, temos a 118ª Reunião do GAOPS (Paraíba do Sul), com INPE/INMET, CEMADEN e ONS.\n\nComo a bacia estava na 2ª Extraordinária (18/12/2026, dados ANA de 17/12):\n• Armazenamento equivalente em 70,06%, contra 65,49% na 117ª (06/12)\n• Jaguari em 98,27% do volume útil, com afluência de 97 e defluência de 8 m³/s; transposição Jaguari–Atibainha parada (0 m³/s)\n• Paraibuna 60,55%, Santa Branca 78,67%, Funil 70,16% e Lajes 84,70%\n• Vazões naturais de dezembro muito acima da média: 192% a 212% da MLT nos reservatórios e 327% em Santa Cecília\n• Previsão de então: pouca chuva até o fim de dezembro e vazões em recessão para 450–500 m³/s em Santa Cecília no início de janeiro (CEMADEN)\n\nPontos para amanhã:\n• Como terminou o pedido da Ambev de reduzir a vazão no Jaguari? A captação voltou ao normal?\n• Jaguari chegou a verter? Qual a defluência praticada desde 18/12?\n• A recessão prevista para janeiro se confirmou em Santa Cecília?\n• Curva de segurança 2027 proposta pelo ONS: houve avaliação da ANA?\n\nBriefing com esquema: https://7it0.github.io/soe-salas-3R471L/gaops/118a-2027-01-12/briefing/\nPágina da 2ª Extraordinária: https://7it0.github.io/soe-salas-3R471L/gaops/extraordinaria-2026-12-18/\nSumário das Salas: https://7it0.github.io/soe-salas-3R471L/",
+ "pontos_principais": [
+  "Armazenamento equivalente em 70,06% em 17/12, subindo desde ~40% em setembro.",
+  "Jaguari praticamente cheio (98,27%) com defluência de 8 m³/s, no centro do pedido emergencial da Ambev de 16/12.",
+  "Vazões naturais de dezembro entre 192% e 212% da MLT nos reservatórios e 327% em Santa Cecília (ANA).",
+  "Para o fim de dezembro, INPE/INMET e CEMADEN previam pouca chuva e recessão das vazões.",
+  "Ficam pendentes da 117ª as decisões do encerramento e a confirmação da curva de segurança vigente em 2026."
+ ],
+ "nota_fontes": "Este briefing vem da extração, do cruzamento e da crítica dos dados apresentados pelas instituições (INMET, CEMADEN, ONS etc.), que nem sempre convergem. Não é decisão da Sala nem publicação institucional da ANA. Na véspera, os valores são revistos se houver dado mais recente no acervo.",
+ "links": [
+  [
+   "Página da 2ª Extraordinária (18/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/gaops/extraordinaria-2026-12-18/"
+  ],
+  [
+   "NT da 117ª (08/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/gaops/117a-2026-12-08/"
+  ],
+  [
+   "Sumário geral das Salas",
+   "https://7it0.github.io/soe-salas-3R471L/"
+  ]
+ ],
+ "esquema": {
+  "titulo": "Paraíba do Sul · volume útil em 17/12/2026",
+  "largura": 1060,
+  "altura": 540,
+  "trechos": [
+   {
+    "d": "M110 200H960"
+   },
+   {
+    "d": "M445 380V200"
+   },
+   {
+    "d": "M780 200V400"
+   },
+   {
+    "d": "M780 400H960",
+    "tracejado": true
+   }
+  ],
+  "rotulos": [
+   {
+    "x": 60,
+    "y": 80,
+    "texto": "Armazenamento equivalente: 70,06%",
+    "tam": 20
+   },
+   {
+    "x": 60,
+    "y": 106,
+    "texto": "vazão natural de dezembro: 192% a 212% da MLT; Santa Cecília 327%",
+    "peso": 400,
+    "tam": 16,
+    "suave": true
+   }
+  ],
+  "nos": [
+   {
+    "nome": "Paraibuna",
+    "x": 110,
+    "y": 200,
+    "vu": 60.55
+   },
+   {
+    "nome": "Santa Branca",
+    "x": 330,
+    "y": 200,
+    "vu": 78.67
+   },
+   {
+    "nome": "Jaguari",
+    "x": 445,
+    "y": 380,
+    "vu": 98.27,
+    "rotulo": "direita",
+    "detalhe": "defl. 8 m³/s"
+   },
+   {
+    "nome": "Funil",
+    "x": 560,
+    "y": 200,
+    "vu": 70.16,
+    "rotulo": "acima"
+   },
+   {
+    "nome": "Santa Cecília · 993 m³/s",
+    "x": 780,
+    "y": 200,
+    "vu": null,
+    "rotulo": "acima",
+    "detalhe": ""
+   },
+   {
+    "nome": "Ilha dos Pombos",
+    "x": 960,
+    "y": 200,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": "defl. 1.557 m³/s"
+   },
+   {
+    "nome": "Lajes (Light)",
+    "x": 960,
+    "y": 400,
+    "vu": 84.7,
+    "rotulo": "acima"
+   }
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "saida": "regiao-sul/1a-2027-01-26/briefing",
+ "titulo_pagina": "Briefing · 1ª Sala de Crise da Região Sul 2027 (26/01)",
+ "descricao": "Briefing pré-reunião da 1ª Reunião em 2027 da Sala de Crise da Região Sul, 26/01/2027, com texto para o Teams e esquema dos reservatórios.",
+ "data_reuniao_extenso": "terça, 26/01/2027, 10h",
+ "titulo": "1ª Sala de Crise do Sul em 2027: cheia no rio Uruguai",
+ "subtitulo": "Leitura rápida antes da reunião: como a Região Sul estava na 11ª Sala (15/12/2026) e o que conferir agora.",
+ "como_ler": "Cada círculo é um reservatório, de montante para jusante, e a cor e o número dentro dele são o volume útil (% VU), isto é, quanto do volume utilizável está cheio. Círculos cinza pequenos são usinas a fio d'água, reservatórios sem VU informado ou postos de medição. Valores acima de 100% indicam reservatório operando acima do nível máximo normal. Ao lado do nome de cada rio está a ENA em % da MLT (média de longo termo): 100% é normal.",
+ "fonte_esquema": "Fontes: ONS (volume útil e ENA) e SGB (níveis), 11ª Sala de 15/12/2026. Esquema sem escala.",
+ "texto_teams": "Boa tarde! Amanhã (26/01), às 10h, temos a 1ª Reunião em 2027 da Sala de Crise da Região Sul, com INMET, CEMADEN, ONS e SGB.\n\nComo a região estava na 11ª reunião (15/12/2026):\n• Rio Uruguai acima da cota de inundação em São Borja, com pico previsto de ≈ 10,5 m, e cheia prevista em Uruguaiana (≈ 10 m) (SGB)\n• ENA muito acima da média: Taquari-Antas 235%, Iguaçu 199%, Uruguai 196% e Jacuí 168% da MLT (ONS)\n• Iguaçu cheio: Foz do Areia (G. B. Munhoz) 92%, Salto Santiago 88% e Santa Clara 102%; no Uruguai, Barra Grande 90% e Itá 55%\n• Previsão de então: 148 a 178 mm em 14 dias nas bacias do Sul (GEFS)\n\nPontos para amanhã:\n• Como evoluíram as cheias de São Borja e Uruguaiana?\n• Os reservatórios do Iguaçu e do Jacuí continuam acima de 90%? Houve vertimento?\n• O prognóstico de JFM (chuva próxima ou acima da normal no PR e SC) se confirma?\n\nBriefing com esquema: https://7it0.github.io/soe-salas-3R471L/regiao-sul/1a-2027-01-26/briefing/\nNT da 11ª: https://7it0.github.io/soe-salas-3R471L/regiao-sul/11a-2026-12-15/\nSumário das Salas: https://7it0.github.io/soe-salas-3R471L/",
+ "pontos_principais": [
+  "Cheia no rio Uruguai: São Borja acima da inundação (pico previsto ≈ 10,5 m) e Uruguaiana com cheia prevista (SGB).",
+  "ENA entre 146% e 235% da MLT em todas as bacias do Sul (ONS).",
+  "Iguaçu praticamente cheio (85% a 102%); Itá é o mais baixo do Uruguai, com 55%.",
+  "Previsão de então: 148 a 178 mm em 14 dias (GEFS)."
+ ],
+ "nota_fontes": "Este briefing vem da extração, do cruzamento e da crítica dos dados apresentados pelas instituições (INMET, CEMADEN, ONS etc.), que nem sempre convergem. Não é decisão da Sala nem publicação institucional da ANA. Na véspera, os valores são revistos se houver dado mais recente no acervo.",
+ "links": [
+  [
+   "NT da 11ª reunião (15/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/regiao-sul/11a-2026-12-15/"
+  ],
+  [
+   "Sumário geral das Salas",
+   "https://7it0.github.io/soe-salas-3R471L/"
+  ]
+ ],
+ "esquema": {
+  "titulo": "Região Sul · volume útil em 15/12/2026",
+  "largura": 1060,
+  "altura": 830,
+  "trechos": [
+   {
+    "d": "M110 160H330H560H800"
+   },
+   {
+    "d": "M330 260L330 160"
+   },
+   {
+    "d": "M110 430H330H560H800H960"
+   },
+   {
+    "d": "M330 520L330 430"
+   },
+   {
+    "d": "M560 520L560 430"
+   },
+   {
+    "d": "M110 700H330H560"
+   }
+  ],
+  "rotulos": [
+   {
+    "x": 40,
+    "y": 70,
+    "texto": "Rio Iguaçu · ENA 199% da MLT",
+    "tam": 18
+   },
+   {
+    "x": 40,
+    "y": 340,
+    "texto": "Rio Uruguai · ENA 196% da MLT",
+    "tam": 18
+   },
+   {
+    "x": 40,
+    "y": 610,
+    "texto": "Rio Jacuí · ENA 168% da MLT",
+    "tam": 18
+   }
+  ],
+  "nos": [
+   {
+    "nome": "G. B. Munhoz",
+    "x": 110,
+    "y": 160,
+    "vu": 92
+   },
+   {
+    "nome": "Segredo",
+    "x": 330,
+    "y": 160,
+    "vu": 85,
+    "rotulo": "acima"
+   },
+   {
+    "nome": "Santa Clara",
+    "x": 330,
+    "y": 260,
+    "vu": 102,
+    "rotulo": "direita"
+   },
+   {
+    "nome": "Salto Santiago",
+    "x": 560,
+    "y": 160,
+    "vu": 88
+   },
+   {
+    "nome": "Baixo Iguaçu",
+    "x": 800,
+    "y": 160,
+    "vu": null,
+    "rotulo": "direita"
+   },
+   {
+    "nome": "Barra Grande",
+    "x": 110,
+    "y": 430,
+    "vu": 90
+   },
+   {
+    "nome": "Machadinho",
+    "x": 330,
+    "y": 430,
+    "vu": 79,
+    "rotulo": "acima"
+   },
+   {
+    "nome": "Campos Novos",
+    "x": 330,
+    "y": 520,
+    "vu": 73,
+    "rotulo": "direita"
+   },
+   {
+    "nome": "Itá",
+    "x": 560,
+    "y": 430,
+    "vu": 55,
+    "rotulo": "acima"
+   },
+   {
+    "nome": "Passo Fundo",
+    "x": 560,
+    "y": 520,
+    "vu": 75,
+    "rotulo": "direita"
+   },
+   {
+    "nome": "São Borja",
+    "x": 800,
+    "y": 430,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": "pico ≈ 10,5 m"
+   },
+   {
+    "nome": "Uruguaiana",
+    "x": 960,
+    "y": 430,
+    "vu": null,
+    "rotulo": "abaixo",
+    "detalhe": "pico ≈ 10 m"
+   },
+   {
+    "nome": "Ernestina",
+    "x": 110,
+    "y": 700,
+    "vu": 107,
+    "rotulo": "abaixo"
+   },
+   {
+    "nome": "Passo Real",
+    "x": 330,
+    "y": 700,
+    "vu": 63,
+    "rotulo": "acima"
+   },
+   {
+    "nome": "Dona Francisca",
+    "x": 560,
+    "y": 700,
+    "vu": null,
+    "rotulo": "direita"
+   }
+  ]
+ }
+}

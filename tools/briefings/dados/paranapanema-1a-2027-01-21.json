@@ -1,0 +1,103 @@
+{
+ "saida": "paranapanema/1a-2027-01-21/briefing",
+ "titulo_pagina": "Briefing · 1ª Sala do Paranapanema 2027 (21/01)",
+ "descricao": "Briefing pré-reunião da 1ª Reunião em 2027 da Sala de Acompanhamento do Sistema Hídrico do Rio Paranapanema, 21/01/2027, com texto para o Teams e esquema dos reservatórios.",
+ "data_reuniao_extenso": "quinta, 21/01/2027, 15h",
+ "titulo": "1ª Sala do Paranapanema em 2027: reservatórios cheios e volume de espera",
+ "subtitulo": "Leitura rápida antes da reunião: como o Paranapanema estava na 12ª Sala (10/12/2026) e o que conferir agora.",
+ "como_ler": "Cada círculo é um reservatório, de montante para jusante, e a cor e o número dentro dele são o volume útil (% VU), isto é, quanto do volume utilizável está cheio. Círculos cinza pequenos são usinas a fio d'água, reservatórios sem VU informado ou postos de medição. O anel vermelho tracejado marca reservatório acima do volume de espera que passou a valer em 26/12 (espaço reservado para amortecer cheias).",
+ "fonte_esquema": "Fonte: ONS, apresentação da 12ª Sala (10/12/2026); volume de espera a partir de 26/12. Esquema sem escala.",
+ "texto_teams": "Boa tarde! Amanhã (21/01), às 15h, temos a 1ª Reunião em 2027 da Sala de Acompanhamento do Sistema Hídrico do Rio Paranapanema, com INPE/INMET, CEMADEN e ONS.\n\nComo a bacia estava na 12ª reunião (10/12/2026):\n• Energia armazenada na bacia em 81% e ENA em 235% da MLT (ONS)\n• Jurumirim 80,8%, Chavantes 79,2%, Capivara 82,6% e Mauá 93,3% do volume útil\n• TSI-3 em excesso excepcional (2,37 a 2,55) e nenhum dos 285 municípios em seca (CEMADEN)\n• Volume de espera mais baixo a partir de 26/12: Jurumirim 85%, Chavantes 75% e Capivara 83,4%. Chavantes já estava acima\n• Previsão de então: ≈ 158 mm em 14 dias (GEFS) e BAM com janeiro e fevereiro abaixo da média\n\nPontos para amanhã:\n• Chavantes e Capivara foram trazidos para o volume de espera? Com quais defluências?\n• O janeiro mais seco previsto pelo BAM se confirmou?\n• Houve cheia em Capivara/Jataizinho (pico previsto de 420 cm, GloFAS)?\n\nBriefing com esquema: https://7it0.github.io/soe-salas-3R471L/paranapanema/1a-2027-01-21/briefing/\nNT da 12ª: https://7it0.github.io/soe-salas-3R471L/paranapanema/12a-2026-12-10/\nSumário das Salas: https://7it0.github.io/soe-salas-3R471L/",
+ "pontos_principais": [
+  "Bacia muito úmida: ENA em 235% da MLT e TSI-3 em excesso excepcional (2,37 a 2,55).",
+  "Reservatórios entre 79% e 93% do volume útil, com energia armazenada de 81%.",
+  "O volume de espera mais baixo a partir de 26/12 deixava Chavantes acima do limite (79,2% contra 75%).",
+  "Previsão de então: chuva acima da média em dezembro e abaixo em janeiro e fevereiro (BAM)."
+ ],
+ "nota_fontes": "Este briefing vem da extração, do cruzamento e da crítica dos dados apresentados pelas instituições (INMET, CEMADEN, ONS etc.), que nem sempre convergem. Não é decisão da Sala nem publicação institucional da ANA. Na véspera, os valores são revistos se houver dado mais recente no acervo.",
+ "links": [
+  [
+   "NT da 12ª reunião (10/12/2026)",
+   "https://7it0.github.io/soe-salas-3R471L/paranapanema/12a-2026-12-10/"
+  ],
+  [
+   "Sumário geral das Salas",
+   "https://7it0.github.io/soe-salas-3R471L/"
+  ]
+ ],
+ "esquema": {
+  "titulo": "Paranapanema · volume útil em 10/12/2026",
+  "largura": 1060,
+  "altura": 480,
+  "trechos": [
+   {
+    "d": "M110 200H330H560H780H960"
+   },
+   {
+    "d": "M780 380V200"
+   }
+  ],
+  "rotulos": [
+   {
+    "x": 60,
+    "y": 90,
+    "texto": "Rio Paranapanema · ENA 235% da MLT",
+    "tam": 19
+   },
+   {
+    "x": 800,
+    "y": 445,
+    "texto": "Rio Tibagi",
+    "peso": 400,
+    "tam": 15,
+    "suave": true
+   }
+  ],
+  "nos": [
+   {
+    "nome": "Jurumirim",
+    "x": 110,
+    "y": 200,
+    "vu": 80.8,
+    "detalhe": "espera: 85%"
+   },
+   {
+    "nome": "Chavantes",
+    "x": 330,
+    "y": 200,
+    "vu": 79.2,
+    "espera": true,
+    "detalhe": "espera: 75%"
+   },
+   {
+    "nome": "Salto Grande / Canoas",
+    "x": 560,
+    "y": 200,
+    "vu": null,
+    "detalhe": "fio d'água"
+   },
+   {
+    "nome": "Capivara",
+    "x": 780,
+    "y": 200,
+    "vu": 82.6,
+    "rotulo": "acima",
+    "detalhe": ""
+   },
+   {
+    "nome": "Mauá",
+    "x": 780,
+    "y": 380,
+    "vu": 93.3,
+    "rotulo": "esquerda"
+   },
+   {
+    "nome": "Taquaruçu / Rosana",
+    "x": 960,
+    "y": 200,
+    "vu": null,
+    "detalhe": "fio d'água"
+   }
+  ]
+ }
+}
