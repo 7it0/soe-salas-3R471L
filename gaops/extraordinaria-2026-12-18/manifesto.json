@@ -1,16 +1,13 @@
 {
-  "publication_version": "0.4",
-  "version": "0.4",
+  "publication_version": "1.0",
+  "version": "1.0",
   "date": "2026-12-18",
-  "status": "Em preparação",
-  "editorial_state": "preparation",
-  "state_label": "PROVISÓRIA — reunião em andamento",
-  "edition_label": "Página provisória · versão 0.4",
-  "catalog_description": "PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari até 19/12. ANA: Jaguari em 98,27% do volume útil (afluência 97, defluência 8 m³/s) e equivalente em 70,06% em 17/12. INPE/INMET e CEMADEN: pouca chuva até o fim de dezembro. 19 figuras originais, 17 cruzamentos e 47 registros no Anexo I.",
+  "status": "NT final da reunião",
+  "catalog_description": "NT final: Jaguari estava a 16 cm da soleira (98,89% do volume útil) em 18/12, com vertimento estimado para 19/12 — o fim do prazo de vazão reduzida pedido pela Ambev. O vertimento foi confirmado depois. Equivalente em 70,06% (17/12) e pouca chuva prevista até o fim de dezembro. 20 figuras originais, 16 cruzamentos e 59 registros no Anexo I.",
   "meeting": "2026-12-18 / 2ª Reunião Extraordinária em 2026 do GAOPS — 18/12/2026",
-  "generated_at_utc": "2026-12-18T18:32:25.343137+00:00",
-  "figure_count": 19,
-  "indicator_rows": 47,
+  "generated_at_utc": "2026-12-23T11:17:22.038461+00:00",
+  "figure_count": 20,
+  "indicator_rows": 59,
   "indicators_csv": "indicadores.csv",
   "indicators_json": "indicadores.json",
   "sources": {
@@ -21,6 +18,13 @@
       "pages": 1,
       "hosted": false,
       "note": "Ofício de usuário com dados cadastrais da empresa; citado, não hospedado nem reproduzido."
+    },
+    "folha": {
+      "institution": "ANA — Folha de condução da UHE Jaguari, 18/12/2026, 15h (tendência calculada pela CORSH)",
+      "filename": "Folha_de_conducao_Jaguari_2026-12-18.pdf",
+      "sha256": "05e55b77a4f0d36917f4ffb2cb9178b43998d12cecbc1264648cad9049e86509",
+      "pages": 1,
+      "bytes": 131313
     },
     "ana": {
       "institution": "ANA — Acompanhamento do Sistema Hidráulico Paraíba do Sul (boletim de 18/12/2026)",

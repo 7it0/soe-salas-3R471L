@@ -13,7 +13,7 @@ LEAD = 'Nota Técnica PROVISÓRIA — Paraíba do Sul'
 PAGE_TITLE = 'Paraíba do Sul · 2ª Reunião Extraordinária em 2026 do GAOPS (18/12/2026) · Nota Técnica'
 META_DESC = ('2ª Reunião Extraordinária em 2026 do GAOPS (Paraíba do Sul), 18/12/2026: pedido da Ambev de redução '
              'emergencial de vazão no rio Jaguari (Jacareí/SP) até 19/12 para reparo da captação. Nota Técnica web com as apresentações das instituições.')
-PDFNAME = 'NT_GAOPS_2a_Extraordinaria_2026_18-12-2026.pdf'
+PDFNAME = 'NT_GAOPS_2a_Extraordinaria_2026_18-12-2026_FINAL.pdf'
 YOUTUBE = '<a href="https://www.youtube.com/@anagovbr" target="_blank" rel="noopener">canal da ANA no YouTube</a>'
 
 # chave -> (instituição, nome original). Só entram as apresentações efetivamente recebidas.
@@ -490,3 +490,105 @@ FOLLOW = [
  ('ONS / Axia Energia · Jaguari', 'Informar a afluência prevista, a data estimada de enchimento de Jaguari (98,27% em 17/12) e a condição de vertimento.'),
  ('ANA', REGULACAO.split(' Esta NT')[0]),
 ]
+
+# ===================== VERSÃO 1.0 FINAL — folha de condução da UHE Jaguari (apresentada na reunião) e desfecho =====================
+# Folha de condução apresentada na própria reunião extraordinária (18/12, dados até 14h). Desfecho informado pela supervisão
+# em 22/12/2026: Jaguari verteu. Sem data/hora de início nem vazão vertida informadas: registrar sem inventar.
+LEAD = 'Nota Técnica — Paraíba do Sul'
+SOURCES = {'ambev': SOURCES['ambev'], 'folha': ('ANA — Folha de condução da UHE Jaguari, 18/12/2026, 15h (tendência calculada pela CORSH)', 'Folha_de_conducao_Jaguari_2026-12-18.pdf'),
+           'ana': SOURCES['ana'], 'inpe': SOURCES['inpe'], 'cemaden': SOURCES['cemaden']}
+INI['folha'] = 'F'; NAVL['folha'] = 'Folha de condução'
+PENDING = ('A folha de condução da UHE Jaguari, apresentada na reunião, foi incorporada. O ONS, a SP Águas e a Ambev não enviaram material '
+           'em separado. Falas individuais do encerramento não foram transcritas; a decisão sobre o pedido cabe à ANA, por regulação.')
+DESFECHO = ('Registro posterior (22/12/2026): a UHE Jaguari verteu, como indicava a folha de condução. A informação foi repassada pela '
+            'supervisão desta NT; a data e a hora do início do vertimento e a vazão vertida não foram informadas e devem ser confirmadas '
+            'nos dados do ONS.')
+FOLHA_SECTION = ('folha', 'Folha de condução da UHE Jaguari — faltavam 16 cm para verter (18/12, 14h)', [
+ 'A folha apresentada na reunião mostra o reservatório de Jaguari no nível 622,84 m às 14h de 18/12, com 98,89% do volume útil, '
+ 'a 16 cm da soleira do vertedouro (623,00 m). No ritmo das últimas 24 horas, cerca de 13 cm por dia, o nível chegaria à soleira '
+ 'no sábado, 19/12, por volta das 19h. A tendência foi calculada pela CORSH por extrapolação simples, com afluência média de 24 horas '
+ 'constante de 92,5 m³/s; não é previsão hidrológica, e chuva na cabeceira poderia antecipar a data [F, p. 1].',
+ 'A folha registra pouca margem de manobra. Voltar a defluência a 27 m³/s adiaria a chegada à soleira em cerca de 8 horas e, com a '
+ 'afluência daquele momento, não evitaria o vertimento. Uma das válvulas só pode operar em 4 m³/s, por dano mecânico, e a outra está '
+ 'indisponível; só a turbina regula a vazão. Acima de 623,00 m o vertimento é livre, e a vazão deixa de poder ser reduzida a pedido [F, p. 1].',
+ 'O gráfico de defluência mostra a vazão estável entre 26 e 27 m³/s de 10/12 até a noite de 15/12, quando foi reduzida a pedido da Ambev '
+ 'para valores perto da mínima de 4 m³/s, com uma subida breve em 17/12 (leitura aproximada do gráfico). O prazo pedido pela Ambev para '
+ 'a vazão reduzida, 19/12, coincidia com a data estimada de chegada à soleira [F, p. 1].',
+ 'A folha cita um caso anterior em sentido inverso: em novembro de 2024, com nível baixo, a defluência mínima subiu para 6 m³/s até 04/12, '
+ 'e o agente pediu que a empresa mudasse o ponto de captação. As fontes da folha são a base horária de Dados Abertos do ONS (operativa, '
+ 'não consistida), consultada em 18/12/2026, as FSAR-H 11688-2026, 11137-2026, 5167-2023, 7115-2024 e 7154-2024 e a carta da Ambev de 16/12/2026 [F, p. 1].',
+ DESFECHO],
+ [(1, 'UHE Jaguari: faltam 16 cm para verter — nível e defluência, 08 a 18/12/2026', 'Folha de condução apresentada na reunião (dados até 14h de 18/12). Acima: nível do reservatório, soleira do vertedouro em 623,00 m e tendência das últimas 24 h até cerca de 19h de 19/12. Abaixo: defluência, com a redução a pedido da Ambev na noite de 15/12 e a mínima de 4 m³/s. A tendência é extrapolação simples, não previsão hidrológica.')])
+SECTIONS = [s + ([],) for s in SECTIONS_PLAN if s[0] == 'ambev'] + [FOLHA_SECTION, ANA_SECTION, INPE_SECTION, CEMADEN_SECTION]
+
+EXEC_TITLE = 'Jaguari verteu, como indicava a folha de condução apresentada na reunião: o reservatório estava a 16 cm da soleira em 18/12, e a margem para manter a vazão reduzida pedida pela Ambev se esgotava em 19/12'
+EXEC_PARAS = [
+ EXEC_PARAS[0],
+ 'A folha de condução apresentada na reunião mostrou Jaguari em 622,84 m às 14h de 18/12, com 98,89% do volume útil, a 16 cm da soleira '
+ 'do vertedouro (623,00 m). No ritmo das 24 horas anteriores, o nível chegaria à soleira por volta das 19h de 19/12, o mesmo dia em que '
+ 'terminava o prazo pedido pela Ambev [F, p. 1]. O cálculo desta NT a partir do boletim de 17/12 (98,27%) já indicava enchimento por volta de 19/12 [A, p. 1].',
+ 'A margem de manobra era pequena: voltar a 27 m³/s adiaria a chegada à soleira em cerca de 8 horas, sem evitar o vertimento; uma válvula '
+ 'está limitada a 4 m³/s e a outra indisponível, de modo que só a turbina regula a vazão; e acima de 623,00 m o vertimento é livre, sem '
+ 'possibilidade de redução a pedido [F, p. 1].',
+ 'INPE/INMET e CEMADEN previam pouca chuva até o fim de dezembro (GEFS ≈ 81 mm em 14 dias, abaixo da climatologia de ≈ 140 mm) [C, p. 6; I, p. 9], '
+ 'mas a afluência a Jaguari ainda estava em cerca de 92,5 m³/s na média de 24 horas [F, p. 1], e o armazenamento equivalente subia (70,06% em 17/12) [A, p. 1].',
+ DESFECHO,
+ REGULACAO]
+METRICS = [
+ ('Jaguari · nível (18/12, 14h)', '622,84 m', 'Folha de condução · soleira 623,00 m · faltavam 16 cm'),
+ ('Jaguari · volume útil', '98,89%', 'Folha de condução · 18/12, 14h · 98,27% em 17/12 (ANA)'),
+ ('Chegada estimada à soleira', '19/12, ≈ 19h', 'Extrapolação da CORSH · afluência média 92,5 m³/s'),
+ ('Desfecho', 'verteu', 'Informado em 22/12/2026 · início e vazão a confirmar com o ONS'),
+]
+PREV = [r for r in PREV if not r[0].startswith('Jaguari · volume')] + [
+ ('Jaguari · volume útil', '≈ 90% (06/12) [117ª, O, p. 11]', 'folha', 1, '98,89% (18/12, 14h); 98,27% em 17/12', 'Praticamente cheio; vertimento confirmado depois'),
+]
+CROSS_PARAS = ['Confronto dos dados apresentados com o pedido da Ambev, com a 117ª e com o desfecho informado em 22/12. As leituras registram '
+               'dados e pontos de atenção, sem recomendar manobras. ' + REGULACAO.split(' Esta NT')[0]]
+CROSS = [(t, a, b, k, l) for t, a, b, k, l in CROSS if t not in ('Jaguari: espaço para reter',)] + [
+ ('Jaguari: data do enchimento', 'Cálculo desta NT (boletim de 17/12): ≈ 1,8 dia, por volta de 19/12 [A, p. 1].',
+  'Folha de condução: soleira por volta das 19h de 19/12, com afluência média de 92,5 m³/s [F, p. 1].', 'Convergência', 'Duas estimativas independentes apontavam o mesmo dia'),
+ ('Previsto × ocorrido', 'Folha de condução: vertimento não evitável com a afluência de 18/12 [F, p. 1].',
+  'Registro de 22/12/2026: Jaguari verteu (informado pela supervisão; início e vazão a confirmar).', 'Convergência', 'Desfecho confirmou a leitura da reunião'),
+ ('Prazo da Ambev × soleira', 'Ambev: vazão reduzida a princípio até 19/12 [ofício].',
+  'Folha: chegada à soleira por volta das 19h de 19/12; acima de 623,00 m não há redução a pedido [F, p. 1].', 'Atenção operacional', 'O prazo pedido coincidia com o limite físico da redução'),
+ ('Capacidade de regulação', 'Folha: uma válvula limitada a 4 m³/s e outra indisponível; só a turbina regula [F, p. 1].',
+  'Res. Conjunta 1.382/2015: mínima de 4 m³/s em Jaguari.', 'Atenção operacional', 'Restrição de equipamento reduzia as opções de operação'),
+ ('Chuva prevista × afluência', 'INPE/CEMADEN: pouca chuva até o fim de dezembro [I, p. 9; C, p. 6].',
+  'Folha: afluência média de 24 h ainda em 92,5 m³/s em 18/12 [F, p. 1].', 'Diferença de escala', 'A recessão prevista não chegou a tempo de evitar o enchimento'),
+]
+CROSS = [c for c in CROSS if c[4] != 'A confirmar na reunião' and '(a apresentar)' not in c[1] + c[2]]
+FOLLOW = [
+ ('ONS / Axia Energia · Jaguari', 'Informar a data e a hora do início do vertimento, a vazão vertida máxima e a duração, para registro no acompanhamento da Sala.'),
+ ('Ambev', 'Informar a situação da captação após o vertimento e a conclusão do reparo da balsa.'),
+ ('Axia Energia', 'Informar o prazo de reparo da válvula limitada a 4 m³/s e da válvula indisponível de Jaguari.'),
+ ('ANA', REGULACAO.split(' Esta NT')[0]),
+]
+IND = IND + [
+ ('ANA (folha de condução)','UHE Jaguari','Nível do reservatório','622,84','m','2026-12-18','14h','observado','folha',1,'Base horária ONS, operativa, não consistida'),
+ ('ANA (folha de condução)','UHE Jaguari','Volume útil','98,89','%','2026-12-18','14h','observado','folha',1,''),
+ ('ANA (folha de condução)','UHE Jaguari','Cota da soleira do vertedouro','623,00','m','2026-12-18','Fixo','cadastro','folha',1,'Acima dessa cota o vertimento é livre'),
+ ('ANA (folha de condução)','UHE Jaguari','Distância até a soleira','16','cm','2026-12-18','14h','observado','folha',1,''),
+ ('ANA (folha de condução)','UHE Jaguari','Ritmo de subida do nível','13','cm/dia','2026-12-18','Últimas 24 h','observado','folha',1,''),
+ ('ANA (folha de condução)','UHE Jaguari','Afluência média','92,5','m³/s','2026-12-18','Últimas 24 h','observado','folha',1,'Mantida constante na extrapolação'),
+ ('ANA (folha de condução)','UHE Jaguari','Chegada estimada à soleira','19/12/2026, ≈ 19h','data','2026-12-18','Extrapolação','simulacao','folha',1,'Cálculo da CORSH; não é previsão hidrológica'),
+ ('ANA (folha de condução)','UHE Jaguari','Adiamento com defluência de 27 m³/s','≈ 8','h','2026-12-18','Extrapolação','simulacao','folha',1,'Não evitaria o vertimento'),
+ ('ANA (folha de condução)','UHE Jaguari','Defluência antes da redução','26 a 27','m³/s','2026-12-15','10 a 15/12','observado','folha',1,'Reduzida na noite de 15/12 a pedido da Ambev'),
+ ('ANA (folha de condução)','UHE Jaguari','Vazão máxima de uma das válvulas','4','m³/s','2026-12-18','Restrição','restricao','folha',1,'Dano mecânico; a outra válvula está indisponível'),
+ ('ANA (folha de condução)','UHE Jaguari','Defluência mínima no caso de nov/2024','6','m³/s','2024-12-04','Nov–dez/2024','historico','folha',1,'Nível baixo; pedido de mudança do ponto de captação'),
+ ('Supervisão da NT','UHE Jaguari','Vertimento','ocorreu','evento','2026-12-22','Informado em 22/12','observado','folha',1,'Início e vazão vertida não informados; confirmar com o ONS'),
+]
+ANNEX = ANNEX + [
+ ('UHE Jaguari — folha de condução (18/12/2026, 14h) e desfecho', ['Item','Valor','Fonte'],
+  lambda lk: [['Nível do reservatório','622,84 m',lk('folha',1)],['Volume útil','98,89%',lk('folha',1)],
+              ['Soleira do vertedouro','623,00 m (faltavam 16 cm)',lk('folha',1)],['Ritmo de subida','≈ 13 cm/dia (últimas 24 h)',lk('folha',1)],
+              ['Afluência média de 24 h','92,5 m³/s',lk('folha',1)],['Chegada estimada à soleira','19/12, ≈ 19h (extrapolação)',lk('folha',1)],
+              ['Defluência de 27 m³/s','adiaria ≈ 8 h; não evitaria o vertimento',lk('folha',1)],
+              ['Válvulas','uma limitada a 4 m³/s; outra indisponível',lk('folha',1)],
+              ['Desfecho','vertimento informado em 22/12/2026','supervisão da NT']],
+  'Tendência e efeito da turbina calculados pela CORSH por extrapolação simples; não é previsão hidrológica. Início e vazão do vertimento a confirmar com o ONS.'),
+]
+def CATALOG(n_fig, n_cross, n_ind):
+    return ('NT final: Jaguari estava a 16 cm da soleira (98,89% do volume útil) em 18/12, com vertimento estimado para 19/12 — o fim do prazo '
+            'de vazão reduzida pedido pela Ambev. O vertimento foi confirmado depois. Equivalente em 70,06% (17/12) e pouca chuva prevista até o fim de dezembro. '
+            f'{n_fig} figuras originais, {n_cross} cruzamentos e {n_ind} registros no Anexo I.')
