@@ -592,3 +592,53 @@ def CATALOG(n_fig, n_cross, n_ind):
     return ('NT final: Jaguari estava a 16 cm da soleira (98,89% do volume útil) em 18/12, com vertimento estimado para 19/12 — o fim do prazo '
             'de vazão reduzida pedido pela Ambev. O vertimento foi confirmado depois. Equivalente em 70,06% (17/12) e pouca chuva prevista até o fim de dezembro. '
             f'{n_fig} figuras originais, {n_cross} cruzamentos e {n_ind} registros no Anexo I.')
+
+# ===================== VERSÃO 1.1 — registros posteriores ponderados e reservatório homônimo =====================
+# Notas repassadas pelo usuário em 23/12 (texto de buscador com links de agregador e redes sociais). Ponderação:
+# - represasbrasil.com.br (agregador) não abriu na verificação; Instagram/Facebook não são fonte oficial.
+# - Portal dos Mananciais (Sabesp) e SAR/ANA não exibiram os valores na verificação (páginas dinâmicas).
+# Os valores entram como "informação não oficial, a confirmar", nunca como dado observado da Sala.
+HOMONIMO = ('Atenção ao nome: a UHE Jaguari desta NT fica no rio Jaguari, afluente do Paraíba do Sul, entre Jacareí e São José dos Campos (SP). '
+            'O reservatório Jaguari-Jacareí, do Sistema Cantareira, é outro: fica nos rios Jaguari e Jacareí, na bacia do Piracicaba, '
+            'entre Bragança Paulista, Vargem, Joanópolis e Piracaia. Os dois se ligam pela transposição Jaguari–Atibainha (PBS/SC), '
+            'que estava em 0,00 m³/s em 17/12 [A, p. 1]. Notícias que falam em “represa do Jaguari” podem se referir a qualquer um dos dois.')
+DESFECHO = ('Registro posterior (22 e 23/12/2026): a supervisão desta NT informou que a UHE Jaguari verteu. Informações não oficiais, '
+            'repassadas em 23/12 a partir de um agregador de níveis e de redes sociais, indicam que o reservatório chegou a 100,14% do volume útil, '
+            'na cota de 623,02 m (2 cm acima da soleira), com vertimento desde 20/12/2026. A data é coerente com a estimativa da folha de condução '
+            '(chegada à soleira por volta das 19h de 19/12, com afluência constante); a cota e a data devem ser confirmadas nos dados do ONS ou da ANA.')
+FOLHA_SECTION = (FOLHA_SECTION[0], FOLHA_SECTION[1], FOLHA_SECTION[2][:-1] + [DESFECHO, HOMONIMO], FOLHA_SECTION[3])
+SECTIONS = [s + ([],) for s in SECTIONS_PLAN if s[0] == 'ambev'] + [FOLHA_SECTION, ANA_SECTION, INPE_SECTION, CEMADEN_SECTION]
+EXEC_TITLE = ('Jaguari verteu, como indicava a folha de condução apresentada na reunião: o reservatório estava a 16 cm da soleira em 18/12, '
+              'e informações ainda não oficiais situam o início do vertimento em 20/12')
+EXEC_PARAS = EXEC_PARAS[:4] + [DESFECHO, HOMONIMO, REGULACAO]
+METRICS = METRICS[:3] + [('Desfecho', 'verteu', 'Início em 20/12 e cota de 623,02 m segundo fontes não oficiais · a confirmar com ONS/ANA')]
+CROSS = [c for c in CROSS if c[0] != 'Previsto × ocorrido'] + [
+ ('Previsto × ocorrido', 'Folha de condução: soleira por volta das 19h de 19/12; vertimento não evitável com a afluência de 18/12 [F, p. 1].',
+  'Informação não oficial (23/12): 100,14% do volume útil, cota 623,02 m, vertimento desde 20/12.', 'Convergência', 'Atraso de menos de um dia em relação à extrapolação; confirmar com dados oficiais'),
+ ('Reservatório homônimo', 'UHE Jaguari (rio Jaguari, bacia do Paraíba do Sul, Jacareí/SJC): objeto desta NT.',
+  'Jaguari-Jacareí (Sistema Cantareira, bacia do Piracicaba): segundo fontes não oficiais, 74,35% do volume útil em 22/12, sem vertimento.', 'Atenção de leitura', 'Não confundir; ligados pela transposição PBS/SC (0,00 m³/s em 17/12)'),
+]
+FOLLOW = [f for f in FOLLOW if not f[0].startswith('ONS / Axia')] + [
+ ('ONS / ANA · Jaguari', 'Confirmar com dados oficiais a data e a hora do início do vertimento (informado como 20/12), a cota máxima atingida (informada como 623,02 m), a vazão vertida máxima e a duração.'),
+]
+IND = [r for r in IND if r[2] != 'Vertimento'] + [
+ ('Fonte não oficial','UHE Jaguari (bacia do Paraíba do Sul)','Início do vertimento','20/12/2026','data','2026-12-20','Evento','observado','folha',1,'Agregador e redes sociais, repassado em 23/12; confirmar com ONS/ANA'),
+ ('Fonte não oficial','UHE Jaguari (bacia do Paraíba do Sul)','Volume útil no vertimento','100,14','%','2026-12-20','Evento','observado','folha',1,'Cota 623,02 m; confirmar com ONS/ANA'),
+ ('Fonte não oficial','Jaguari-Jacareí (Sistema Cantareira)','Volume útil','74,35','%','2026-12-22','Diário','observado','folha',1,'Reservatório homônimo, outra bacia; cota 839,58 m; sem vertimento; confirmar no Portal dos Mananciais'),
+]
+ANNEX = [a for a in ANNEX if not a[0].startswith('UHE Jaguari — folha')] + [
+ ('UHE Jaguari — folha de condução (18/12/2026, 14h) e desfecho', ['Item','Valor','Fonte'],
+  lambda lk: [['Nível do reservatório','622,84 m',lk('folha',1)],['Volume útil','98,89%',lk('folha',1)],
+              ['Soleira do vertedouro','623,00 m (faltavam 16 cm)',lk('folha',1)],['Ritmo de subida','≈ 13 cm/dia (últimas 24 h)',lk('folha',1)],
+              ['Afluência média de 24 h','92,5 m³/s',lk('folha',1)],['Chegada estimada à soleira','19/12, ≈ 19h (extrapolação)',lk('folha',1)],
+              ['Defluência de 27 m³/s','adiaria ≈ 8 h; não evitaria o vertimento',lk('folha',1)],
+              ['Válvulas','uma limitada a 4 m³/s; outra indisponível',lk('folha',1)],
+              ['Desfecho','vertimento; início informado como 20/12, cota 623,02 m (100,14%)','não oficial; a confirmar']],
+  'Tendência e efeito da turbina calculados pela CORSH por extrapolação simples; não é previsão hidrológica.'),
+ ('Registros posteriores e fontes externas (não oficiais, a confirmar)', ['Reservatório','Informação','Situação da fonte','Link'],
+  lambda lk: [['<strong>UHE Jaguari</strong> — bacia do Paraíba do Sul (Jacareí/SJC)','100,14% do volume útil, cota 623,02 m; vertimento desde 20/12/2026','Agregador e redes sociais; agregador não abriu na verificação de 23/12',
+               '<a href="https://represasbrasil.com.br/nivel-represa/jaguari/" target="_blank" rel="noopener">Represas Brasil</a> · <a href="https://www.instagram.com/p/DhQmLGBlfMn/" target="_blank" rel="noopener">Instagram</a>'],
+              ['<strong>Jaguari-Jacareí</strong> — Sistema Cantareira, bacia do Piracicaba (homônimo)','74,35% do volume útil, cota 839,58 m, em 22/12/2026; sem vertimento','Portal oficial; valores não exibidos na verificação (página dinâmica)',
+               '<a href="https://mananciais.sabesp.com.br/sistemas/cantareira" target="_blank" rel="noopener">Portal dos Mananciais (Sabesp)</a> · <a href="https://www.ana.gov.br/sar/outros-sistemas-hidricos/cantareira" target="_blank" rel="noopener">SAR/ANA — Cantareira</a>']],
+  'Nenhum desses valores foi apresentado na reunião. Entram como contexto e só devem ser usados após confirmação nos dados oficiais do ONS, da ANA ou da Sabesp.'),
+]
