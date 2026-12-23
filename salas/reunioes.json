@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T10:27:30.748288+00:00",
+  "updated_at": "2026-12-23T11:19:19.088866+00:00",
   "scope": "Reuniões publicadas neste repositório",
   "meetings": 22,
   "basins": 8,
-  "hosted_pdfs": 15,
+  "hosted_pdfs": 16,
   "records": [
     {
       "group": "Alto Paraguai · Pantanal",
@@ -92,11 +92,11 @@
       "number": "2ª",
       "title": "2ª Reunião Extraordinária em 2026 do GAOPS — 18/12/2026",
       "page": "gaops/extraordinaria-2026-12-18/index.html",
-      "state": "PROVISÓRIA — reunião em andamento",
-      "edition": "Página provisória · versão 0.4",
-      "description": "PROVISÓRIA: pedido emergencial da Ambev de redução de vazão no rio Jaguari até 19/12. ANA: Jaguari em 98,27% do volume útil (afluência 97, defluência 8 m³/s) e equivalente em 70,06% em 17/12. INPE/INMET e CEMADEN: pouca chuva até o fim de dezembro. 19 figuras originais, 17 cruzamentos e 47 registros no Anexo I.",
+      "state": "NT final da reunião",
+      "edition": "Versão 1.0",
+      "description": "NT final: Jaguari estava a 16 cm da soleira (98,89% do volume útil) em 18/12, com vertimento estimado para 19/12 — o fim do prazo de vazão reduzida pedido pela Ambev. O vertimento foi confirmado depois. Equivalente em 70,06% (17/12) e pouca chuva prevista até o fim de dezembro. 20 figuras originais, 16 cruzamentos e 59 registros no Anexo I.",
       "read_page": "gaops/extraordinaria-2026-12-18/index.html",
-      "pdf": null,
+      "pdf": "gaops/extraordinaria-2026-12-18/documentos/NT_GAOPS_2a_Extraordinaria_2026_18-12-2026_FINAL.pdf",
       "csv": "gaops/extraordinaria-2026-12-18/indicadores.csv",
       "annex": "gaops/extraordinaria-2026-12-18/index.html#anexo-i",
       "date_br": "18/12/2026"
